@@ -388,3 +388,27 @@ test('the train travels only on a city change and medals stay still', async ({ p
         expect(await medal.evaluate(el => el.closest('li').getAnimations({ subtree: true }).length)).toBe(0);
     }
 });
+
+test('phone visitors can scan roles before tapping and read the profile without sideways scrolling', async ({ browser }) => {
+    const page = await browser.newPage({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
+    await page.goto('/');
+    await page.evaluate(() => document.fonts.ready);
+    await expect(page.locator('figure img')).toBeInViewport({ ratio: 1 });
+    await expect(page.locator('main a[href^="mailto:"]').first()).toBeInViewport({ ratio: 1 });
+    for (const card of await page.locator('#expertise > div > ul > li').all()) {
+        await expect(card.getByText(/^services\//)).toBeVisible();
+        const example = card.locator('div[aria-hidden="true"] > .bg-canvas');
+        await expect(example).toBeVisible();
+        expect(await example.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+    }
+    await page.locator('nav a[href="#work"]').tap();
+    const nodes = page.getByRole('group', { name: 'Career map' }).getByRole('button');
+    for (const [i, title] of (await page.locator('#work-history [id$="-role"]').allTextContents()).entries()) {
+        await expect(nodes.nth(i).getByText(title.trim(), { exact: true })).toBeVisible();
+    }
+    await nodes.nth(1).tap();
+    await page.getByRole('button', { name: 'Close role details' }).tap();
+    await expect(nodes.nth(1)).toBeFocused();
+    expect(await page.locator('#about [role=region]').evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+    await page.close();
+});

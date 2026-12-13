@@ -1,7 +1,7 @@
 <!doctype html>
 <html
     lang="en-US"
-    class="scroll-pt-24 sm:text-[length:106.25%] scroll-smooth bg-canvas scheme-dark motion-reduce:scroll-auto print:bg-white print:scheme-light"
+    class="scroll-pt-24 max-sm:scroll-pt-16 sm:text-[length:106.25%] scroll-smooth bg-canvas scheme-dark motion-reduce:scroll-auto print:bg-white print:scheme-light"
 >
     <head>
         <meta charset="UTF-8" />
@@ -216,11 +216,16 @@
             aria-hidden="true"
         ></div>
 
-        <header class="sticky top-3 z-50 mx-auto -mb-[4.25rem] w-[min(100%-1.5rem,72rem)] print:hidden">
+        <header
+            class="sticky top-3 z-50 max-sm:top-1 max-sm:w-[calc(100%-0.5rem)] mx-auto -mb-[4.25rem] w-[min(100%-1.5rem,72rem)] print:hidden"
+        >
             <div
-                class="flex h-14 items-center justify-between gap-1 rounded-full border border-line bg-surface/80 pr-2 pl-2 shadow-lg shadow-black/30 backdrop-blur-md md:pr-4"
+                class="flex h-14 items-center justify-between gap-1 max-sm:gap-0 max-sm:pr-1 max-sm:bg-surface/95 rounded-full border border-line bg-surface/80 pr-2 pl-2 shadow-lg shadow-black/30 backdrop-blur-md md:pr-4"
             >
-                <a class="flex shrink-0 items-center gap-3 font-bold tracking-tight text-ink" href="#top">
+                <a
+                    class="flex shrink-0 items-center gap-3 font-bold max-sm:size-11 max-sm:justify-center tracking-tight text-ink"
+                    href="#top"
+                >
                     <span class="grid size-9 place-items-center rounded-full bg-accent text-canvas" aria-hidden="true">
                         <!-- Same "Code K" mark as public/favicon.svg, inked with currentColor. -->
                         <svg class="size-9" viewBox="0 0 64 64">
@@ -237,8 +242,10 @@
                     <span class="sr-only md:not-sr-only">Konstantinos Lianos</span>
                 </a>
                 <!-- Every link stays visible, so there is no menu state and no script. -->
-                <nav class="min-w-0 overflow-x-auto [&_a:focus-visible]:outline-offset-[-2px]" aria-label="Sections">
-                    <ul class="flex items-center text-xs font-medium sm:font-mono sm:text-sm">
+                <nav class="min-w-0 overflow-x-auto [&_a:focus-visible]:outline-offset-[-2px] max-sm:flex-1" aria-label="Sections">
+                    <ul
+                        class="flex items-center text-xs font-medium sm:font-mono sm:text-sm max-sm:[&_li]:grow max-sm:[&_a]:justify-center max-sm:[&_a]:active:bg-accent/10 max-sm:text-[clamp(0.75rem,3.55vw,0.9375rem)] max-sm:[&_a]:px-1 max-sm:[&_a]:min-h-12"
+                    >
                         <li>
                             <a
                                 class="flex min-h-11 items-center rounded-full px-1 text-muted hover:text-accent min-[360px]:px-1.5 sm:px-3"
@@ -281,7 +288,10 @@
 
         <main id="main" tabindex="-1" class="outline-none">
             <!-- ─────────────────────────────  Hero  ───────────────────────────── -->
-            <section aria-labelledby="intro-heading" class="relative isolate overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-14">
+            <section
+                aria-labelledby="intro-heading"
+                class="relative isolate overflow-hidden pt-24 pb-10 max-sm:pt-23 max-sm:pb-6 lg:pt-28 lg:pb-14"
+            >
                 <div class="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
                     <div class="absolute -top-40 -left-32 size-[36rem] animate-drift rounded-full bg-accent/5 blur-3xl"></div>
                     <div
@@ -366,8 +376,10 @@
                     </svg>
                 </div>
 
-                <div class="mx-auto grid max-w-6xl items-center gap-7 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-12">
-                    <div class="flex gap-6">
+                <div
+                    class="mx-auto grid max-w-6xl items-center gap-7 max-sm:grid-cols-[minmax(0,1fr)_clamp(4.5rem,22vw,7rem)] max-sm:gap-x-2 max-sm:gap-y-0 max-sm:px-4 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-12"
+                >
+                    <div class="flex gap-6 max-sm:contents">
                         <!-- Editor gutter. contain-size keeps it from adding height: it stretches to the column and clips the spare numbers. -->
                         <ol
                             class="hidden w-10 shrink-0 overflow-hidden border-r border-line pr-4 text-right font-mono text-sm/[2.25rem] text-line contain-size select-none sm:block print:hidden"
@@ -410,28 +422,32 @@
                             <li>35</li>
                             <li>36</li>
                         </ol>
-                        <div class="min-w-0">
+                        <div class="min-w-0 max-sm:contents">
                             <p class="animate-rise font-mono text-sm text-muted [animation-delay:50ms] print:hidden">
                                 <span class="text-accent">~/klianos</span> <span aria-hidden="true">❯</span> whoami
                             </p>
                             <h1
                                 id="intro-heading"
-                                class="mt-3 animate-rise text-[clamp(2.5rem,11vw,4rem)] leading-[0.98] font-extrabold tracking-tight [animation-delay:100ms] lg:text-[min(6vw,4.75rem)] print:text-5xl"
+                                class="mt-3 animate-rise text-[clamp(2.5rem,11vw,4rem)] max-sm:mt-1 max-sm:text-[clamp(2rem,9.5vw,3.5rem)] leading-[0.98] font-extrabold tracking-tight [animation-delay:100ms] lg:text-[min(6vw,4.75rem)] print:text-5xl"
                             >
                                 Konstantinos<br />Lianos<span
                                     class="ml-2 inline-block h-[0.78em] w-[0.09em] translate-y-[0.06em] animate-blink bg-accent align-baseline print:hidden"
                                     aria-hidden="true"
                                 ></span>
                             </h1>
-                            <p class="mt-4 animate-rise text-xl/7 text-pretty lg:text-2xl/8 font-semibold text-ink [animation-delay:200ms]">
+                            <p
+                                class="max-sm:col-span-full mt-4 animate-rise text-xl/7 text-pretty lg:text-2xl/8 font-semibold text-ink [animation-delay:200ms]"
+                            >
                                 <span class="font-mono text-base text-accent print:hidden">//</span> Angular modernization and performance
                                 consultant
                             </p>
-                            <p class="mt-3 max-w-xl animate-rise text-base/7 sm:text-lg/8 text-muted [animation-delay:300ms]">
+                            <p
+                                class="max-sm:col-span-full mt-3 max-w-xl animate-rise text-base/7 max-sm:mt-2 max-sm:leading-6 max-sm:text-pretty sm:text-lg/8 text-muted [animation-delay:300ms]"
+                            >
                                 I help teams upgrade legacy Angular applications, speed up slow interfaces and simplify complex frontend
                                 code.
                             </p>
-                            <p class="mt-4 text-pretty font-medium text-ink">
+                            <p class="max-sm:col-span-full mt-4 text-pretty font-medium text-ink max-sm:mt-3 max-sm:leading-6">
                                 <span class="text-accent">10+ years</span> in software development<span class="hidden sm:inline"> · </span
                                 ><br class="sm:hidden" />Contract work worldwide through
                                 <a
@@ -442,18 +458,20 @@
                                     >Quokka L.P.</a
                                 >
                             </p>
-                            <div class="mt-5 flex animate-rise flex-wrap items-center gap-x-3 gap-y-2 [animation-delay:400ms] print:hidden">
+                            <div
+                                class="mt-5 flex animate-rise flex-wrap items-center gap-x-3 gap-y-2 max-sm:col-span-full max-sm:mt-4 max-sm:justify-between max-sm:gap-x-1 [animation-delay:400ms] print:hidden"
+                            >
                                 <a
-                                    class="rounded-full bg-accent px-6 py-3 font-semibold text-canvas transition hover:bg-accent-hover"
+                                    class="rounded-full bg-accent px-6 py-3 font-semibold text-canvas max-sm:w-full max-sm:text-center transition hover:bg-accent-hover"
                                     href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
                                     >Discuss your project</a
                                 >
                                 <a
-                                    class="rounded-full border border-line px-5 py-3 font-mono text-sm text-ink transition hover:border-accent/60 hover:text-accent"
+                                    class="rounded-full border border-line px-5 py-3 font-mono max-sm:flex max-sm:min-h-11 max-sm:items-center max-sm:justify-center max-sm:gap-1 max-sm:px-2 max-sm:py-2 max-sm:font-sans max-sm:font-medium max-sm:flex-1 max-sm:whitespace-nowrap text-sm text-ink transition hover:border-accent/60 hover:text-accent"
                                     href="#work"
                                     >View experience <span class="text-accent" aria-hidden="true">→</span></a
                                 >
-                                <div class="flex gap-1">
+                                <div class="flex gap-1 max-sm:gap-0">
                                     <a
                                         class="flex size-11 items-center justify-center rounded-full text-ink transition hover:bg-elevated hover:text-accent"
                                         href="https://wa.me/306972260029?text=Hi%20Konstantinos%2C%20I%27d%20like%20to%20talk%20about%20my%20Angular%20app."
@@ -488,7 +506,9 @@
                                             /></svg
                                     ></a>
                                 </div>
-                                <p class="mt-3 flex animate-rise items-center gap-2 font-mono text-sm text-muted [animation-delay:300ms]">
+                                <p
+                                    class="mt-3 flex animate-rise items-center gap-2 font-mono max-sm:mt-1 max-sm:w-full max-sm:justify-center max-sm:text-xs text-sm text-muted [animation-delay:300ms]"
+                                >
                                     <svg
                                         class="size-4 text-accent print:hidden"
                                         viewBox="0 0 24 24"
@@ -507,11 +527,13 @@
                             </div>
                         </div>
                     </div>
-                    <figure class="relative mx-auto w-full max-w-48 animate-rise [animation-delay:300ms] lg:max-w-none print:hidden">
+                    <figure
+                        class="relative mx-auto w-full max-w-48 animate-rise max-sm:col-start-2 max-sm:row-start-1 max-sm:row-span-2 [animation-delay:300ms] lg:max-w-none print:hidden"
+                    >
                         <div class="absolute -inset-6 -z-10 rounded-[3rem] bg-accent/5 blur-2xl" aria-hidden="true"></div>
                         <div class="overflow-hidden rounded-3xl border border-line bg-surface shadow-xl shadow-black/40">
                             <div
-                                class="flex items-center justify-between border-b border-line px-4 py-2.5 font-mono text-xs text-muted print:hidden"
+                                class="flex max-sm:hidden items-center justify-between border-b border-line px-4 py-2.5 font-mono text-xs text-muted print:hidden"
                             >
                                 <span class="flex items-center gap-2">
                                     <svg
@@ -532,7 +554,7 @@
                                 </span>
                                 <span class="hidden lg:inline">400 × 500</span>
                             </div>
-                            <div class="p-3">
+                            <div class="p-3 max-sm:p-0">
                                 <div class="relative overflow-hidden rounded-[1.4rem] p-0.5">
                                     <div class="absolute top-1/2 -left-2/5 -mt-[90%] aspect-square w-[180%]" aria-hidden="true">
                                         <!-- Centred without translate, which Chrome < 104 lacks: a 180% square sits 40% left of the
@@ -558,9 +580,11 @@
             </section>
 
             <!-- ──────────────────────────  Experience  ────────────────────────── -->
-            <section id="work" aria-labelledby="work-heading" class="border-t border-line bg-surface py-10 md:py-16">
+            <section id="work" aria-labelledby="work-heading" class="border-t border-line bg-surface py-10 md:py-16 max-sm:py-6">
                 <div class="mx-auto max-w-6xl px-3 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 px-3 md:px-0">
+                    <div
+                        class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 px-3 md:px-0 max-sm:gap-y-1 max-sm:px-1 max-sm:gap-x-2"
+                    >
                         <div>
                             <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
                                 <svg
@@ -578,7 +602,9 @@
                                 </svg>
                                 work.log
                             </p>
-                            <h2 id="work-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Experience</h2>
+                            <h2 id="work-heading" class="mt-4 text-4xl font-bold tracking-tight max-sm:mt-1 max-sm:text-3xl md:text-5xl">
+                                Experience
+                            </h2>
                         </div>
                         <p class="font-mono text-sm text-muted tabular-nums">2010 – Present <span class="print:hidden">· 9 roles</span></p>
                     </div>
@@ -588,17 +614,17 @@
                         id="work-view"
                         role="group"
                         aria-label="Experience view"
-                        class="mt-5 w-fit rounded-full border border-line bg-surface p-1 text-sm font-medium print:hidden [&_button]:cursor-pointer [&_button]:min-h-11 [&_button]:rounded-full [&_button]:px-4 [&_button]:text-muted [&_button:hover]:text-accent [&_button[aria-pressed=true]]:bg-accent [&_button[aria-pressed=true]]:text-canvas [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-accent"
+                        class="mt-5 w-fit rounded-full max-sm:mt-3 max-sm:flex max-sm:w-full max-sm:[&_button]:flex-1 max-sm:[&_button]:px-1 border border-line bg-surface p-1 text-sm font-medium print:hidden [&_button]:cursor-pointer [&_button]:min-h-11 [&_button]:rounded-full [&_button]:px-4 [&_button]:text-muted [&_button:hover]:text-accent [&_button[aria-pressed=true]]:bg-accent [&_button[aria-pressed=true]]:text-canvas [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-accent"
                     >
                         <button aria-pressed="true">Timeline</button><button aria-pressed="false">Interactive map</button>
                     </div>
                     <template id="career-node">
                         <button
-                            class="flex size-full flex-col justify-center rounded-2xl border border-line bg-elevated px-3 py-5 sm:py-3 text-left shadow-lg hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-linear-to-br aria-pressed:from-accent/15 aria-pressed:to-canvas/40 aria-pressed:text-accent aria-pressed:ring-4 aria-pressed:ring-accent/10 sm:px-[8%]"
+                            class="flex size-full flex-col justify-center max-sm:grid max-sm:grid-cols-[1.25rem_1fr_auto] max-sm:items-center max-sm:gap-x-2 max-sm:px-2.5 max-sm:py-2.5 max-sm:active:border-accent rounded-2xl border border-line bg-elevated px-3 py-5 sm:py-3 text-left shadow-lg hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-linear-to-br aria-pressed:from-accent/15 aria-pressed:to-canvas/40 aria-pressed:text-accent aria-pressed:ring-4 aria-pressed:ring-accent/10 sm:px-[8%]"
                             aria-controls="role-panel"
                         >
                             <svg
-                                class="size-6 transition-opacity sm:size-7"
+                                class="size-6 transition-opacity sm:size-7 max-sm:size-5"
                                 viewBox="0 0 24 24"
                                 fill="none"
                                 stroke="currentColor"
@@ -609,13 +635,14 @@
                             >
                                 <path />
                             </svg>
-                            <span class="absolute top-3 right-3 flex items-center gap-1.5 font-mono text-xs text-accent"
+                            <span class="absolute top-3 right-3 flex items-center max-sm:hidden gap-1.5 font-mono text-xs text-accent"
                                 ><span class="relative size-1.5 rounded-full bg-accent"
                                     ><span class="absolute inset-0 animate-ping rounded-full bg-accent motion-reduce:hidden"></span></span
                                 >Now</span
                             >
-                            <b class="mt-1 leading-tight tracking-tight sm:mt-2 sm:text-lg lg:text-base xl:text-lg"></b>
-                            <span class="mt-1 font-mono text-xs text-muted tabular-nums"></span>
+                            <b class="mt-1 leading-tight tracking-tight sm:mt-2 max-sm:mt-0 sm:text-lg lg:text-base xl:text-lg"></b>
+                            <span data-years class="mt-1 font-mono text-xs text-muted tabular-nums max-sm:mt-0"></span>
+                            <span data-role-title class="col-span-2 col-start-2 mt-0.5 text-sm/5 text-muted sm:hidden"></span>
                         </button>
                     </template>
                     <template id="role-heading">
@@ -626,7 +653,7 @@
                     <!-- The module inserts this view only after the native work history is ready to use. -->
                     <template id="career-map">
                         <div
-                            class="mt-7 print:hidden [&_button]:cursor-pointer [&_button]:scroll-mt-24 [&_button]:transition [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-accent forced-colors:[&_button:focus-visible]:outline-[Highlight]"
+                            class="mt-7 print:hidden [&_button]:cursor-pointer max-sm:mt-3 [&_button]:scroll-mt-24 [&_button]:transition [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-accent forced-colors:[&_button:focus-visible]:outline-[Highlight]"
                         >
                             <!-- Keep the map and dock in one fixed row so long role descriptions scroll inside the panel. -->
                             <div
@@ -635,7 +662,7 @@
                                 <div
                                     role="group"
                                     aria-label="Career map"
-                                    class="relative grid min-w-0 gap-y-[1.9375rem] bg-canvas bg-[radial-gradient(var(--color-line)_1px,transparent_1px)] bg-size-[18px_18px] p-4 sm:grid-cols-3 sm:grid-rows-3 sm:content-center sm:gap-x-[7%] sm:gap-y-14 sm:p-[5%]"
+                                    class="relative grid min-w-0 gap-y-[1.9375rem] max-sm:gap-y-3 max-sm:p-2.5 bg-canvas bg-[radial-gradient(var(--color-line)_1px,transparent_1px)] bg-size-[18px_18px] p-4 sm:grid-cols-3 sm:grid-rows-3 sm:content-center sm:gap-x-[7%] sm:gap-y-14 sm:p-[5%]"
                                 >
                                     <svg
                                         aria-hidden="true"
@@ -647,11 +674,11 @@
                                 <div data-dock class="hidden min-w-0 border-l border-line lg:block"></div>
                                 <dialog
                                     aria-label="Role details"
-                                    class="fixed inset-x-0 top-auto bottom-0 mx-auto h-[88vh] max-h-[88dvh] w-full max-w-xl rounded-t-3xl border border-line bg-surface text-ink backdrop:bg-canvas/80 open:animate-select print:hidden"
+                                    class="fixed inset-x-0 top-auto bottom-0 mx-auto h-[88vh] max-h-[88dvh] max-sm:h-[90dvh] max-sm:max-h-[90dvh] w-full max-w-xl rounded-t-3xl border border-line bg-surface text-ink backdrop:bg-canvas/80 open:animate-select print:hidden"
                                 ></dialog>
-                                <div id="role-panel" class="flex h-full min-w-0 flex-col">
+                                <div id="role-panel" class="flex h-full min-w-0 flex-col max-sm:flex-col-reverse">
                                     <div
-                                        class="flex items-center gap-2 border-b border-line px-4 py-2 font-mono text-xs text-muted sm:px-5 [&_button]:grid [&_button]:size-11 [&_button]:place-items-center [&_button]:rounded-xl [&_button]:border [&_button]:border-line [&_button:hover]:border-accent/50 [&_button:hover]:text-accent"
+                                        class="flex items-center gap-2 border-b border-line px-4 py-2 font-mono max-sm:border-b-0 max-sm:border-t max-sm:pb-[max(0.5rem,env(safe-area-inset-bottom))] max-sm:[&_button]:size-12 max-sm:[&_button]:active:bg-accent/10 text-xs text-muted sm:px-5 [&_button]:grid [&_button]:size-11 [&_button]:place-items-center [&_button]:rounded-xl [&_button]:border [&_button]:border-line [&_button:hover]:border-accent/50 [&_button:hover]:text-accent"
                                     >
                                         <span class="mr-auto tabular-nums" role="status"></span>
                                         <button aria-label="Previous role">
@@ -695,7 +722,7 @@
                                         role="region"
                                         aria-label="Selected role"
                                         tabindex="0"
-                                        class="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-6 wrap-anywhere focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:px-6 [scrollbar-width:thin]"
+                                        class="min-h-0 flex-1 overflow-y-auto overscroll-contain max-sm:pt-5 px-5 pb-6 wrap-anywhere focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:px-6 [scrollbar-width:thin]"
                                     >
                                         <svg
                                             aria-hidden="true"
@@ -703,7 +730,7 @@
                                             fill="none"
                                             stroke="currentColor"
                                             stroke-linejoin="round"
-                                            class="my-2 h-28 w-full text-accent sm:h-32"
+                                            class="my-2 h-28 w-full text-accent max-sm:hidden sm:h-32"
                                         >
                                             <defs>
                                                 <g id="circuit" opacity=".45">
@@ -1322,9 +1349,9 @@
             </section>
 
             <!-- ───────────────────────────  Expertise  ────────────────────────── -->
-            <section id="expertise" aria-labelledby="expertise-heading" class="border-t border-line py-10 md:py-16">
-                <div class="mx-auto max-w-6xl px-5 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+            <section id="expertise" aria-labelledby="expertise-heading" class="border-t border-line py-10 md:py-16 max-sm:py-6">
+                <div class="mx-auto max-w-6xl px-5 md:px-8 max-sm:px-4">
+                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 max-sm:gap-x-1 max-sm:gap-y-1">
                         <div>
                             <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
                                 <svg
@@ -1344,15 +1371,24 @@
                                 </svg>
                                 skills.json
                             </p>
-                            <h2 id="expertise-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">What I do</h2>
+                            <h2
+                                id="expertise-heading"
+                                class="mt-4 text-4xl font-bold tracking-tight max-sm:mt-1 max-sm:text-3xl md:text-5xl"
+                            >
+                                What I do
+                            </h2>
                         </div>
-                        <a href="#stack" class="inline-flex min-h-11 items-center font-mono text-sm text-accent hover:underline"
+                        <a
+                            href="#stack"
+                            class="inline-flex min-h-11 items-center font-mono text-sm text-accent hover:underline max-sm:text-xs"
                             >View tech stack ↓</a
                         >
                     </div>
 
                     <!-- Services: each one opened as a module, with a small picture of the work -->
-                    <ul class="mt-6 grid gap-4 md:grid-cols-2">
+                    <ul
+                        class="mt-6 grid gap-4 md:grid-cols-2 max-sm:mt-3 max-sm:gap-3 max-sm:[&_h3+p]:mt-1 max-sm:[&>li>div>p]:leading-6 max-sm:[&>li>div]:px-4"
+                    >
                         <!-- Architecture -->
                         <li
                             class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
@@ -1375,9 +1411,9 @@
                                     I merged dozens of UI repositories into one workspace with shared CI for tests, linting and incremental
                                     builds.
                                 </p>
-                                <div class="mt-auto hidden pt-5 md:block print:hidden" aria-hidden="true">
+                                <div class="mt-auto hidden pt-5 max-sm:block max-sm:pt-4 md:block print:hidden!" aria-hidden="true">
                                     <pre
-                                        class="rounded-xl border border-line bg-canvas p-3 font-mono text-xs/5 text-ink"
+                                        class="rounded-xl border border-line bg-canvas p-3 font-mono text-xs/5 text-ink max-sm:p-2 max-sm:whitespace-pre-wrap"
                                     ><code><span class="text-accent">workspace/</span>            <span class="text-muted">// Nx</span>
 ├── apps/
 │   └── shell/        <span class="text-muted">// routes</span>
@@ -1417,8 +1453,10 @@
                                     I led the upgrade of IUCLID for the European Chemicals Agency and migrated its tests to Jest and
                                     WebdriverIO.
                                 </p>
-                                <div class="hidden md:block mt-auto pt-5 print:hidden" aria-hidden="true">
-                                    <div class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-[0.8125rem]/6">
+                                <div class="mt-auto hidden pt-5 max-sm:block max-sm:pt-4 md:block print:hidden!" aria-hidden="true">
+                                    <div
+                                        class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-[0.8125rem]/6 max-sm:[&>p]:py-1"
+                                    >
                                         <p class="border-b border-line px-3 py-3 text-xs text-muted">package.json</p>
                                         <p class="px-3 py-2 text-muted"><span class="mr-2 select-none">−</span>"@angular/core": "^6"</p>
                                         <p class="bg-accent/10 px-3 py-2 text-accent">
@@ -1459,7 +1497,7 @@
                                     I reduced load times for complex forms by loading controls on demand and caching data with IndexedDB.
                                 </p>
                                 <!-- A network waterfall: chunks arrive one after another instead of all at once. -->
-                                <div class="hidden md:block mt-auto pt-5 print:hidden" aria-hidden="true">
+                                <div class="mt-auto hidden pt-5 max-sm:block max-sm:pt-4 md:block print:hidden!" aria-hidden="true">
                                     <div class="rounded-xl border border-line bg-canvas p-3 font-mono text-xs/5">
                                         <p class="mb-2.5 flex justify-between text-muted"><span>network</span><span>waterfall</span></p>
                                         <div class="space-y-2">
@@ -1523,7 +1561,7 @@
                                     I helped hire and mentor new developers on the IUCLID team.
                                 </p>
                                 <!-- The standards a team ends up keeping, shown as pull-request checks. -->
-                                <div class="mt-auto hidden pt-5 md:block print:hidden" aria-hidden="true">
+                                <div class="mt-auto hidden pt-5 max-sm:block max-sm:pt-4 md:block print:hidden!" aria-hidden="true">
                                     <div class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-xs/5">
                                         <p class="flex items-center gap-2 border-b border-line px-4 py-2 text-ink">
                                             <svg
@@ -1565,13 +1603,20 @@
                 </div>
             </section>
 
-            <section id="stack" aria-labelledby="stack-heading" class="border-t border-line bg-surface py-10 md:py-16">
-                <div class="mx-auto max-w-6xl px-5 md:px-8">
+            <section id="stack" aria-labelledby="stack-heading" class="border-t border-line bg-surface py-10 md:py-16 max-sm:py-6">
+                <div class="mx-auto max-w-6xl px-5 md:px-8 max-sm:px-4">
                     <p class="font-mono text-sm text-accent print:hidden">stack.json</p>
-                    <h2 id="stack-heading" class="mt-3 text-4xl font-bold tracking-tight md:text-5xl">Tech stack</h2>
-                    <p class="mt-5 text-lg text-muted">My core tools are <strong class="text-ink">Angular, TypeScript and Nx</strong>.</p>
-                    <div class="mt-6 rounded-3xl border border-line bg-elevated p-5 font-mono text-sm md:p-8">
-                        <div class="grid gap-6 md:grid-cols-2">
+                    <h2 id="stack-heading" class="mt-3 text-4xl font-bold tracking-tight max-sm:mt-1 max-sm:text-3xl md:text-5xl">
+                        Tech stack
+                    </h2>
+                    <p class="mt-5 text-lg text-muted max-sm:mt-2 max-sm:text-base">
+                        My core tools are <strong class="text-ink">Angular, TypeScript and Nx</strong>.
+                    </p>
+                    <div
+                        class="mt-6 rounded-3xl border border-line bg-elevated p-5 font-mono max-sm:mt-4 max-sm:p-3 max-sm:[&_ul]:mt-1 max-sm:[&_ul]:gap-1 max-sm:[&_a]:px-2 max-sm:[&_a]:text-[0.8125rem] max-sm:[&>div]:gap-3 text-sm md:p-8"
+                    >
+                        <p class="text-muted" aria-hidden="true">{</p>
+                        <div class="mt-3 grid gap-6 pl-4 max-sm:mt-1 max-sm:pl-2 md:grid-cols-2 md:pl-6">
                             <div>
                                 <h3 class="text-sm font-normal">
                                     <span class="text-string">"frontend"</span>
@@ -1745,12 +1790,15 @@
                                 </ul>
                             </div>
                         </div>
+                        <p class="mt-3 text-muted max-sm:mt-1" aria-hidden="true">}</p>
                     </div>
                 </div>
             </section>
             <!-- ─────────────────────────────  About  ──────────────────────────── -->
-            <section id="about" aria-labelledby="about-heading" class="border-t border-line py-10 md:py-16">
-                <div class="mx-auto grid max-w-6xl items-start gap-x-16 gap-y-12 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_28rem]">
+            <section id="about" aria-labelledby="about-heading" class="border-t border-line py-10 md:py-16 max-sm:py-6">
+                <div
+                    class="mx-auto grid max-w-6xl items-start gap-x-16 gap-y-12 max-sm:gap-y-4 max-sm:px-4 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_28rem]"
+                >
                     <div>
                         <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
                             <svg
@@ -1768,12 +1816,16 @@
                             </svg>
                             about.md
                         </p>
-                        <h2 id="about-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">About</h2>
-                        <p class="mt-6 max-w-2xl text-2xl/9 font-semibold tracking-tight text-ink md:text-3xl/10">
+                        <h2 id="about-heading" class="mt-4 text-4xl font-bold tracking-tight max-sm:mt-1 max-sm:text-3xl md:text-5xl">
+                            About
+                        </h2>
+                        <p
+                            class="mt-6 max-w-2xl text-2xl/9 max-sm:mt-3 max-sm:text-xl/7 font-semibold tracking-tight text-ink md:text-3xl/10"
+                        >
                             My work sits where architecture meets performance: designing systems that scale,
                             <span class="text-accent">then making them fast.</span>
                         </p>
-                        <div class="mt-6 max-w-2xl space-y-4 text-lg/8 text-muted">
+                        <div class="mt-6 max-w-2xl space-y-4 text-lg/8 max-sm:mt-3 max-sm:text-base/6 text-muted">
                             <p>
                                 I work alongside engineering teams to untangle legacy code, mentor developers and hire new colleagues. I
                                 help teams turn architectural decisions into automated checks and code review practices they can keep using
@@ -1786,16 +1838,16 @@
                     >
                         <div class="flex border-b border-line font-mono text-xs print:hidden">
                             <span class="border-b-2 border-accent px-4 py-3 text-ink">konstantinos.ts</span>
-                            <span class="px-4 py-3 text-muted">engineer.d.ts</span>
+                            <span class="px-4 py-3 text-muted max-sm:hidden">engineer.d.ts</span>
                         </div>
                         <div
                             tabindex="0"
                             role="region"
                             aria-label="Code-style profile summary"
-                            class="flex overflow-x-auto py-5 font-mono text-[0.6875rem]/6 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:text-[0.8125rem]/7"
+                            class="flex overflow-x-auto py-5 font-mono max-sm:px-3 max-sm:py-3 max-sm:text-[0.8125rem]/5 text-[0.6875rem]/6 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:text-[0.8125rem]/7"
                         >
                             <ol
-                                class="shrink-0 pr-2 pl-3 text-right text-muted select-none sm:pr-4 sm:pl-5 print:hidden"
+                                class="shrink-0 pr-2 pl-3 text-right max-sm:hidden text-muted select-none sm:pr-4 sm:pl-5 print:hidden"
                                 aria-hidden="true"
                             >
                                 <li>1</li>
@@ -1810,7 +1862,7 @@
                                 <li>10</li>
                             </ol>
                             <pre
-                                class="pr-3 text-ink sm:pr-5 print:pl-4"
+                                class="pr-3 text-ink sm:pr-5 print:pl-4 max-sm:whitespace-pre-wrap max-sm:wrap-anywhere max-sm:min-w-0 max-sm:pr-0"
                             ><code><span class="text-keyword">export const</span> konstantinos = {
   role: <span class="text-string">'Software architect'</span>,
   experience: <span class="text-string">'10+ years'</span>,
@@ -1835,9 +1887,9 @@
             </section>
 
             <!-- ──────────────────────  Education & extras  ────────────────────── -->
-            <section id="education" aria-labelledby="education-heading" class="border-t border-line bg-surface py-10 md:py-16">
-                <div class="mx-auto max-w-6xl px-5 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+            <section id="education" aria-labelledby="education-heading" class="border-t border-line bg-surface py-10 md:py-16 max-sm:py-6">
+                <div class="mx-auto max-w-6xl px-5 md:px-8 max-sm:px-4">
+                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 max-sm:gap-x-1 max-sm:gap-y-1">
                         <div>
                             <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
                                 <svg
@@ -1855,7 +1907,11 @@
                                 </svg>
                                 education.md
                             </p>
-                            <h2 id="education-heading" data-copy="heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">
+                            <h2
+                                id="education-heading"
+                                data-copy="heading"
+                                class="mt-4 text-4xl font-bold tracking-tight max-sm:mt-1 max-sm:text-3xl md:text-5xl"
+                            >
                                 Education
                             </h2>
                         </div>
@@ -1864,10 +1920,10 @@
                         </p>
                     </div>
 
-                    <div class="mt-10 overflow-hidden rounded-3xl border border-line bg-surface print:break-inside-avoid">
+                    <div class="mt-10 overflow-hidden rounded-3xl max-sm:mt-4 border border-line bg-surface print:break-inside-avoid">
                         <div data-universities class="grid min-[681px]:grid-cols-2 border-b border-line">
                             <div
-                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
+                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 max-sm:p-2.5 max-sm:[&_a]:text-base/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
                             >
                                 <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
                                     ><img
@@ -1888,7 +1944,7 @@
                                 </div>
                             </div>
                             <div
-                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
+                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 max-sm:p-2.5 max-sm:[&_a]:text-base/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
                             >
                                 <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
                                     ><img src="/images/education/lse.svg" alt="" class="object-contain size-[44px] md:size-[54px]"
@@ -1990,7 +2046,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="mt-5 grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+                    <div class="mt-5 grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] max-sm:mt-3 max-sm:gap-3">
                         <div class="overflow-hidden rounded-3xl border border-line bg-surface pb-3 print:break-inside-avoid">
                             <div
                                 class="flex flex-wrap justify-between gap-x-2 border-b border-line px-4 py-2.5 font-mono text-xs text-muted md:px-5 print:hidden"
@@ -1998,7 +2054,9 @@
                                 <span lang="en">i18n/locales.json</span
                                 ><span class="hidden text-accent" data-copy="switch">Translate education</span>
                             </div>
-                            <h3 class="mx-5 mt-4 mb-2 text-2xl font-bold tracking-tight" data-copy="languages">Languages</h3>
+                            <h3 class="mx-5 mt-4 mb-2 text-2xl max-sm:mt-2 max-sm:text-xl font-bold tracking-tight" data-copy="languages">
+                                Languages
+                            </h3>
                             <ul class="space-y-1 px-3">
                                 <li>
                                     <button
@@ -2056,7 +2114,9 @@
                             >
                                 <span lang="en">honors.spec.ts</span><span class="text-accent" lang="en">✓ PASS</span>
                             </div>
-                            <h3 class="mx-5 mt-4 mb-2 text-2xl font-bold tracking-tight" data-copy="awards">Honors &amp; awards</h3>
+                            <h3 class="mx-5 mt-4 mb-2 text-2xl max-sm:mt-2 max-sm:text-xl font-bold tracking-tight" data-copy="awards">
+                                Honors &amp; awards
+                            </h3>
                             <ul class="grid gap-y-3 px-4 pb-4 sm:grid-cols-3">
                                 <li class="flex items-center gap-4 font-medium leading-snug sm:block sm:px-1 sm:text-center lg:text-[16px]">
                                     <img
@@ -2065,7 +2125,7 @@
                                         width="84"
                                         height="98"
                                         src="/images/education/code.svg"
-                                        class="w-[60px] shrink-0 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
+                                        class="w-[60px] shrink-0 max-sm:w-10 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
                                     />
                                     <div><span lang="en">Deloitte’s Boot Camp</span></div>
                                 </li>
@@ -2076,7 +2136,7 @@
                                         width="84"
                                         height="98"
                                         src="/images/education/cap.svg"
-                                        class="w-[60px] shrink-0 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
+                                        class="w-[60px] shrink-0 max-sm:w-10 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
                                     />
                                     <div>
                                         <span data-copy="scholarship">Attainment Scholarship</span
@@ -2090,7 +2150,7 @@
                                         width="84"
                                         height="98"
                                         src="/images/education/heart.svg"
-                                        class="w-[60px] shrink-0 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
+                                        class="w-[60px] shrink-0 max-sm:w-10 sm:mx-auto sm:mb-2 sm:w-[84px] print:hidden"
                                     />
                                     <div><span data-copy="hours">Official Volunteering Hours</span></div>
                                 </li>
@@ -2102,7 +2162,7 @@
             </section>
 
             <!-- ────────────────────────────  Contact  ─────────────────────────── -->
-            <section id="contact" aria-labelledby="contact-heading" class="px-3 py-10 md:py-16">
+            <section id="contact" aria-labelledby="contact-heading" class="px-3 py-10 md:py-16 max-sm:py-6">
                 <div
                     class="relative isolate mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-line bg-surface shadow-xl shadow-black/30 print:shadow-none"
                 >
@@ -2136,22 +2196,24 @@
                         <span>bash</span>
                     </div>
 
-                    <div class="grid items-center gap-12 px-6 py-12 md:px-10 md:py-20 lg:grid-cols-[minmax(0,1fr)_26rem] print:py-6">
-                        <div class="min-w-0">
-                            <p class="font-mono text-sm text-muted print:hidden">
+                    <div
+                        class="grid items-center gap-12 px-6 py-12 max-sm:gap-3 max-sm:px-4 max-sm:py-5 md:px-10 md:py-20 lg:grid-cols-[minmax(0,1fr)_26rem] print:py-6"
+                    >
+                        <div class="min-w-0 max-sm:contents">
+                            <p class="font-mono text-sm text-muted print:hidden max-sm:hidden">
                                 <span class="text-accent">~/klianos</span> <span aria-hidden="true">❯</span> ./contact.sh
                             </p>
                             <h2
                                 id="contact-heading"
-                                class="mt-4 text-[clamp(2.75rem,10vw,6rem)] leading-none font-extrabold tracking-tight print:text-3xl"
+                                class="mt-4 text-[clamp(2.75rem,10vw,6rem)] max-sm:mt-0 max-sm:text-4xl leading-none font-extrabold tracking-tight print:text-3xl"
                             >
                                 Let's talk
                             </h2>
-                            <p class="mt-6 max-w-2xl text-lg/8 text-pretty text-muted">
+                            <p class="mt-6 max-w-2xl text-lg/8 text-pretty text-muted max-sm:mt-0 max-sm:text-base/6">
                                 Need help upgrading Angular, speeding up an application or planning your frontend architecture?
                             </p>
                             <a
-                                class="mt-8 inline-flex max-w-full items-center gap-3 rounded-full bg-accent px-6 py-3 font-semibold wrap-anywhere text-canvas transition hover:bg-accent-hover"
+                                class="mt-8 inline-flex max-w-full items-center max-sm:mt-0 max-sm:justify-center max-sm:gap-1 max-sm:px-2 max-sm:text-[clamp(0.8125rem,3.8vw,1rem)] gap-3 rounded-full bg-accent px-6 py-3 font-semibold wrap-anywhere text-canvas transition hover:bg-accent-hover"
                                 href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
                             >
                                 <svg
@@ -2169,7 +2231,7 @@
                                 </svg>
                                 konstantinos.lianos@gmail.com
                             </a>
-                            <p class="mt-5 max-w-2xl text-muted">
+                            <p class="mt-5 max-w-2xl text-muted max-sm:order-last max-sm:mt-1 max-sm:text-sm/6">
                                 I take on contracts worldwide through
                                 <a
                                     class="font-medium whitespace-nowrap text-ink underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
@@ -2183,7 +2245,9 @@
                         </div>
 
                         <!-- Other channels -->
-                        <address class="not-italic overflow-hidden rounded-3xl border border-line bg-elevated print:break-inside-avoid">
+                        <address
+                            class="not-italic overflow-hidden rounded-3xl max-sm:[&>p]:hidden max-sm:[&_a]:px-3 max-sm:[&_a]:gap-2 max-sm:[&_a]:py-2 max-sm:[&_a]:min-h-14 max-sm:[&_.truncate]:whitespace-normal max-sm:[&_.truncate]:wrap-anywhere border border-line bg-elevated print:break-inside-avoid"
+                        >
                             <p
                                 class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
                             >

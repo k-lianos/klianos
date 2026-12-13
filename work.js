@@ -31,13 +31,14 @@ function enhance() {
         const col = (placements[i] - 1) % 3;
         const cell = document.createElement('div');
         cell.style.setProperty('--order', placements[i]);
-        cell.className = 'relative w-3/4 max-w-64 odd:justify-self-end sm:order-(--order) sm:w-full sm:max-w-none';
+        cell.className = 'relative w-[96%] odd:justify-self-end sm:order-(--order) sm:w-full sm:max-w-none';
         const icon = node.querySelector('svg');
         icon.classList.add(entry.dataset.iconColor);
         icon.querySelector('path').setAttribute('d', entry.dataset.icon);
         if (i) node.querySelector('span').remove();
         node.querySelector('b').textContent = name;
-        node.lastElementChild.textContent = years;
+        node.querySelector('[data-years]').textContent = years;
+        node.querySelector('[data-role-title]').textContent = title;
         const hint = document.createElement('span');
         hint.id = 'preview-' + i;
         hint.className =
