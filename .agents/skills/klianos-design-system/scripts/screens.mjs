@@ -20,7 +20,7 @@
  *
  *   --out       where to write images (default: tmp/screens)
  *   --selector  element to crop extra screenshots to, e.g. '#contact'
- *   --open      a <details> selector to open before capturing, e.g. '#work details'
+ *   --open      a <details> selector to open before capturing, e.g. '#work details' (all matches open, even in a name= group)
  */
 import { chromium } from '@playwright/test';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -129,7 +129,14 @@ async function capture(name, srv, width, { reducedMotion = 'no-preference', medi
     const page = await ctx.newPage();
     await page.emulateMedia({ media });
     await page.goto(url(srv), { waitUntil: 'networkidle' });
-    if (openSel) await page.$$eval(openSel, els => els.forEach(e => (e.open = true)));
+    // Drop `name` first: in an exclusive <details name> group the browser would keep only the last one open.
+    if (openSel)
+        await page.$$eval(openSel, els =>
+            els.forEach(e => {
+                e.removeAttribute('name');
+                e.open = true;
+            }),
+        );
     // Let entrance animations (0.8s rise) and disclosure transitions settle.
     await page.waitForTimeout(1500);
     const info = await page.evaluate(() => {

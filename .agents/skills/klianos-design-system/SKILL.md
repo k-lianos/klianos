@@ -37,7 +37,13 @@ report so the skill can be fixed.
    well (see Motion and Print).
 5. **Decide the fallback.** Every new section or component needs an explicit decision in `fallback.css`, even "existing rules
    cover it, checked". Follow `references/fallback.md`.
-6. **Verify** with the checklist at the end. Look at the screenshots yourself. A green test run doesn't show what the page looks like.
+6. **Extend the tests where the feature adds risk.** Read `TESTING.md` first. The existing invariants (page overflow, reduced
+   motion, print, axe) already cover new content. Some content they can't reach: anything inside a collapsible that clips, anything
+   that must print expanded, or a new set of disclosures axe should scan open. In those cases extend the matching test in
+   `tests/e2e.spec.js` rather than adding a new kind of test.
+7. **Verify** with the checklist at the end. Look at the screenshots yourself. A green test run doesn't show what the page looks like.
+8. **Keep the change scoped.** Don't edit `AGENTS.md`, the JSON-LD, `llms.txt`, or the nav as a side effect. If the feature seems to
+   need one of them, propose it in your report.
 
 ## Hard constraints
 
