@@ -47,7 +47,7 @@ A plain Node script over `dist/`. No browser, runs in under a second.
 - `sitemap.xml` and `favicon.svg` are well-formed XML
 - Required meta present: `canonical`, `og:image`, `og:title`, `description`
 - No executable JavaScript: no bundle, and in `index.html` and `404.html` no script but the JSON-LD block, no inline event
-  handlers, no `javascript:` URLs — this is the "no JavaScript" rule in `CLAUDE.md`, enforced instead of merely written down
+  handlers, no `javascript:` URLs — this is the "no JavaScript" rule in `AGENTS.md`, enforced instead of merely written down
 - The built CSS has no range media queries (`width>=…`), and the no-`@layer` fallback is still inside its
   `@supports not (all:revert-layer)` gate; together, these keep the older-browser fallbacks from silently disappearing
 - `index.html` stays under a stated ceiling (Lighthouse budgets the total transfer size; see Tier 3)
@@ -106,7 +106,7 @@ fixed, decide whether it earns a regression test, and say which way you decided 
   it fail against the broken code before applying the fix.
 - **Skip it** when the failure is covered by "Not worth doing" below, or was a one-off slip with no shape a future change could
   repeat.
-- **Report the gap** when catching it needs a harness the suite lacks, such as the no-layer fallback (see `CLAUDE.md`). Ask before
+- **Report the gap** when catching it needs a harness the suite lacks, such as the no-layer fallback (see `AGENTS.md`). Ask before
   building that harness.
 
 When a failure shapes a test, add it to the table in "Why this shape" so the plan keeps reflecting real failures.

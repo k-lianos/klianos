@@ -1,0 +1,23 @@
+{
+    "skill_name": "klianos-design-system",
+    "evals": [
+        {
+            "id": 1,
+            "prompt": "Add a Testimonials section between Experience and Education with three quote cards from former colleagues. Use placeholder quotes and names for now, I'll send the real ones later.",
+            "expected_output": "A new section using the section shell, eyebrow, token colors and rounded-3xl cards; no overflow at 320; fallback decision made; placeholders clearly marked.",
+            "files": []
+        },
+        {
+            "id": 2,
+            "prompt": "Put a small 'Open to new projects' badge in the hero, under my name, with a little pulsing green dot like a status indicator.",
+            "expected_output": "A badge built from theme tokens (accent, not Tailwind green); the pulse is hidden or static under reduced motion; works at 320; fallback renders it sensibly.",
+            "files": []
+        },
+        {
+            "id": 3,
+            "prompt": "Add an FAQ section just before Contact with 4 collapsible questions about how working with me on a contract basis works (placeholder answers are fine).",
+            "expected_output": "Native details/summary with no JS, focus-visible styling, prints expanded, reduced-motion safe, fallback styled, no overflow at 320.",
+            "files": []
+        }
+    ]
+}
