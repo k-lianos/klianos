@@ -10,7 +10,7 @@ function enhance() {
     const clone = id => work.querySelector(id).content.cloneNode(true);
     const view = clone('#career-map');
     const find = selector => view.querySelector(selector);
-    const [filters, board] = view.querySelectorAll('[role=group]');
+    const board = find('[role=group]');
     const wires = board.querySelector('svg');
     const dock = find('[data-dock]');
     const sheet = find('dialog');
@@ -20,16 +20,12 @@ function enhance() {
     const [previous, next, close] = panel.querySelectorAll('button');
     const scroller = find('[role=region]');
     const desktop = matchMedia('(min-width:64rem)');
-    const all = filters.firstElementChild.textContent;
-    const extra = document.createElement('button');
-    const normalize = tag => (tag.startsWith('Angular ') ? 'Angular' : tag);
     // DOM and tab order stay newest first. Grid positions trace the path from the top right.
     const placements = [3, 2, 1, 4, 5, 6, 9, 8, 7];
     const roles = [...historyList.querySelectorAll('details')].map((entry, i) => {
         const [company, title, dates] = [...entry.querySelector('h3').children].map(el => el.textContent.trim());
         const name = company.split(/ — | \(/)[0];
         const tags = [...entry.querySelectorAll('li')].map(el => el.textContent.trim());
-        const topics = [...entry.dataset.topics.split(' '), ...tags.map(normalize)];
         const years = [...new Set(dates.match(/\d{4}|Present/g))].join(' – ');
         const node = clone('#career-node').firstElementChild;
         const col = (placements[i] - 1) % 3;
@@ -58,12 +54,10 @@ function enhance() {
         node.setAttribute('aria-describedby', hint.id);
         cell.append(node, hint);
         board.append(cell);
-        return { cell, node, icon, hint, company, name, title, dates, topics, entry };
+        return { cell, node, icon, hint, company, name, title, dates, entry };
     });
 
     let active = roles[0],
-        matches = roles,
-        filter = all,
         preview;
     let edges = [];
 
@@ -71,7 +65,7 @@ function enhance() {
         preview = role;
         for (const item of roles) {
             item.hint.hidden = item !== role;
-            const dim = item !== role && (!matches.includes(item) || (role && item !== active));
+            const dim = role && item !== role && item !== active;
             item.icon.classList.toggle('opacity-60', Boolean(dim));
             item.node.classList.toggle('bg-surface!', Boolean(dim));
             item.node.classList.toggle('text-muted', Boolean(dim));
@@ -79,13 +73,13 @@ function enhance() {
         }
         for (const { line, ends } of edges) {
             const hot = ends.includes(role) || ends.includes(active);
-            line.setAttribute('class', hot ? 'stroke-accent' : filter === all ? 'stroke-muted/60' : 'stroke-accent/60');
+            line.setAttribute('class', hot ? 'stroke-accent' : 'stroke-muted/60');
         }
     }
 
-    // Only remeasure on resize or filter changes. Paths start at the older role.
+    // Paths start at the older role.
     function draw() {
-        const points = matches.map(({ cell }) => ({
+        const points = roles.map(({ cell }) => ({
             x: cell.offsetLeft + cell.offsetWidth / 2,
             y: cell.offsetTop + cell.offsetHeight / 2,
             w: cell.offsetWidth / 2,
@@ -98,7 +92,7 @@ function enhance() {
             wires.append(el);
             return el;
         };
-        edges = matches.slice(1).map((older, i) => {
+        edges = roles.slice(1).map((older, i) => {
             const a = points[i + 1],
                 b = points[i];
             let x = a.x,
@@ -106,24 +100,11 @@ function enhance() {
                 u = b.x,
                 v = b.y;
             let path;
-            if (Math.abs(y - v) < 2 && Math.abs(x - u) < 4 * a.w) {
+            if (Math.abs(y - v) < 2) {
                 const sign = Math.sign(u - x);
                 x += sign * a.w;
                 u -= sign * b.w;
                 path = `M${x} ${y} H${u}`;
-            } else if (Math.abs(y - v) < 2 || y - v > 4 * a.h) {
-                // Skipped rows run along the outside rail. Cross a skipped column in the row gap.
-                if (Math.abs(y - v) < 2) {
-                    const shift = (y > board.clientHeight / 2 ? -1 : 1) * a.h;
-                    y += shift;
-                    v += shift;
-                    path = `M${x} ${y} c0 ${shift * 0.55} ${u - x} ${shift * 0.55} ${u - x} 0`;
-                } else {
-                    const rail = x > board.clientWidth / 2 ? board.clientWidth - 8 : 8;
-                    y -= a.h;
-                    v += b.h;
-                    path = `M${x} ${y} Q${x} ${y - 13} ${x + (rail - x) * 0.2} ${y - 13} H${rail} V${v + 13} H${u + (rail - u) * 0.2} ${v + 13} Q${u} ${v + 13} ${u} ${v}`;
-                }
             } else {
                 y -= a.h;
                 v += b.h;
@@ -144,7 +125,7 @@ function enhance() {
                 [u, v],
             ])
                 svg('circle', { cx, cy, r: 3, class: 'fill-canvas stroke-accent' });
-            return { line, ends: [older, matches[i]] };
+            return { line, ends: [older, roles[i]] };
         });
         highlight(preview);
     }
@@ -152,12 +133,11 @@ function enhance() {
     function select(role) {
         active = role;
         for (const item of roles) item.node.setAttribute('aria-pressed', item === active);
-        position.textContent = `Role ${matches.indexOf(role) + 1} / ${matches.length}`;
+        position.textContent = `Role ${roles.indexOf(role) + 1} / ${roles.length}`;
         const announced = document.createElement('span');
         announced.className = 'sr-only';
         announced.textContent = ' · ' + role.name;
         position.append(announced);
-        previous.disabled = next.disabled = matches.length === 1;
         symbol.setAttribute('d', role.entry.dataset.icon);
         const article = document.createElement('article');
         if (scroller.querySelector('h3')) article.className = 'animate-select';
@@ -173,47 +153,13 @@ function enhance() {
         if (rest) company.textContent = rest;
         else company.remove();
         title.textContent = role.title;
-        article.append(heading);
-        for (const li of content.querySelectorAll('li')) {
-            const button = document.createElement('button');
-            button.className =
-                'min-h-11 rounded-md border border-line bg-elevated px-2 font-mono text-xs text-ink hover:border-accent/50 hover:text-accent aria-pressed:border-accent aria-pressed:text-accent';
-            button.textContent = li.textContent.trim();
-            button.setAttribute('aria-pressed', normalize(button.textContent) === filter);
-            li.className = '';
-            li.replaceChildren(button);
-        }
-        article.append(content);
+        article.append(heading, content);
         scroller.querySelector('article').replaceWith(article);
         scroller.scrollTop = 0;
         highlight();
     }
 
-    function choose(topic, role = active) {
-        filter = topic;
-        matches = topic === all ? roles : roles.filter(item => item.topics.includes(topic));
-        extra.remove();
-        if (![...filters.children].some(b => b.textContent === topic)) {
-            extra.textContent = topic;
-            filters.append(extra);
-        }
-        for (const button of filters.children) button.setAttribute('aria-pressed', button.textContent === topic);
-        work.querySelector('#role-count').textContent = matches.length + (matches.length === 1 ? ' role' : ' roles');
-        select(matches.includes(role) ? role : matches[0]);
-        draw();
-    }
-
-    filters.onclick = e => {
-        if (e.target.matches('button')) choose(e.target.textContent);
-    };
-    scroller.onclick = e => {
-        if (!e.target.matches('button')) return;
-        const topic = normalize(e.target.textContent);
-        if (sheet.open) sheet.close();
-        choose(topic === filter ? all : topic);
-        filters.querySelector('[aria-pressed=true]').focus({ preventScroll: desktop.matches });
-    };
-    const step = delta => select(matches[(matches.indexOf(active) + delta + matches.length) % matches.length]);
+    const step = delta => select(roles[(roles.indexOf(active) + delta + roles.length) % roles.length]);
     previous.onclick = () => step(-1);
     next.onclick = () => step(1);
     close.onclick = () => sheet.close();
@@ -229,8 +175,7 @@ function enhance() {
             if (node.matches(':focus-visible')) highlight(role);
         };
         node.onclick = () => {
-            if (matches.includes(role)) select(role);
-            else choose(all, role);
+            select(role);
             if (!desktop.matches) {
                 sheet.showModal();
                 close.focus();
@@ -248,8 +193,25 @@ function enhance() {
     }
     desktop.addEventListener('change', layout);
     layout();
+    const map = view.firstElementChild;
+    const controls = work.querySelector('#work-view');
+    const [timelineButton, mapButton] = controls.children;
+    select(active);
     historyList.before(view);
-    choose(all);
-    new ResizeObserver(draw).observe(board);
-    historyList.classList.add('hidden');
+    const observer = new ResizeObserver(draw);
+    function switchView(showMap) {
+        map.hidden = !showMap;
+        historyList.classList.toggle('hidden', showMap);
+        timelineButton.setAttribute('aria-pressed', !showMap);
+        mapButton.setAttribute('aria-pressed', showMap);
+        if (showMap) {
+            observer.observe(board);
+        } else {
+            observer.disconnect();
+        }
+    }
+    timelineButton.onclick = () => switchView(false);
+    mapButton.onclick = () => switchView(true);
+    switchView(true);
+    controls.hidden = false;
 }

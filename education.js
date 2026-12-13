@@ -13,7 +13,7 @@ function enhanceEducation() {
         science: ['Πληροφορική', 'Informatique'],
         management: ['Διοίκηση, Πληροφοριακά Συστήματα και Καινοτομία', 'Management, systèmes d’information et innovation'],
         languages: ['Γλώσσες', 'Langues'],
-        switch: ['Επιλογή γλώσσας', 'Changer de langue'],
+        switch: ['Γλώσσα εκπαίδευσης', 'Traduire la formation'],
         el: ['Ελληνικά', 'Grec'],
         en: ['Αγγλικά', 'Anglais'],
         fr: ['Γαλλικά', 'Français'],
@@ -43,7 +43,7 @@ function enhanceEducation() {
     }
 
     select(cities, cities[0], selected => {
-        cities.forEach((city, i) => universities.children[i].classList.toggle('hidden', city !== selected));
+        cities.forEach((city, i) => universities.children[i].setAttribute('aria-current', city === selected));
     });
     education.querySelector('[data-rail]').classList.remove('hidden');
     education.querySelector('[data-copy=switch]').classList.remove('hidden');

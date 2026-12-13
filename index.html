@@ -71,7 +71,7 @@
             as="image"
             href="/images/profile-400.jpg"
             imagesrcset="/images/profile-400.jpg 400w, /images/profile-800.jpg 800w"
-            imagesizes="(min-width: 64rem) 24rem, (min-width: 48rem) 20rem, 80vw"
+            imagesizes="(min-width: 64rem) 20rem, 12rem"
         />
 
         <!-- Structured data. Inert JSON, not executable script — see AGENTS.md. -->
@@ -238,38 +238,40 @@
                 </a>
                 <!-- Every link stays visible, so there is no menu state and no script. -->
                 <nav class="min-w-0 overflow-x-auto [&_a:focus-visible]:outline-offset-[-2px]" aria-label="Sections">
-                    <ul class="flex font-mono text-xs sm:text-sm">
+                    <ul class="flex items-center text-xs font-medium sm:font-mono sm:text-sm">
                         <li>
                             <a
-                                class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3"
-                                href="#about"
-                                >about<span class="hidden text-muted sm:inline">.md</span></a
+                                class="flex min-h-11 items-center rounded-full px-1 text-muted hover:text-accent min-[360px]:px-1.5 sm:px-3"
+                                href="#work"
+                                >Work</a
                             >
                         </li>
                         <li>
                             <a
-                                class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3"
+                                class="flex min-h-11 items-center rounded-full px-1 text-muted hover:text-accent min-[360px]:px-1.5 sm:px-3"
                                 href="#expertise"
-                                >skills<span class="hidden text-muted sm:inline">.json</span></a
-                            >
-                        </li>
-                        <li>
-                            <a class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3" href="#work"
-                                >work<span class="hidden text-muted sm:inline">.log</span></a
+                                >Skills</a
                             >
                         </li>
                         <li>
                             <a
-                                class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3"
+                                class="flex min-h-11 items-center rounded-full px-1 text-muted hover:text-accent min-[360px]:px-1.5 sm:px-3"
+                                href="#about"
+                                >About</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                class="flex min-h-11 items-center rounded-full px-1 text-muted hover:text-accent min-[360px]:px-1.5 sm:px-3"
                                 href="#education"
-                                >education<span class="hidden text-muted sm:inline">.md</span></a
+                                >Education</a
                             >
                         </li>
                         <li>
                             <a
-                                class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3"
+                                class="flex min-h-11 items-center rounded-full px-1 text-accent hover:text-accent min-[360px]:px-1.5 sm:px-3"
                                 href="#contact"
-                                >contact<span class="hidden text-muted sm:inline">.sh</span></a
+                                >Contact</a
                             >
                         </li>
                     </ul>
@@ -279,7 +281,7 @@
 
         <main id="main" tabindex="-1" class="outline-none">
             <!-- ─────────────────────────────  Hero  ───────────────────────────── -->
-            <section aria-labelledby="intro-heading" class="relative isolate overflow-hidden pt-28 pb-16 md:pt-36 md:pb-28">
+            <section aria-labelledby="intro-heading" class="relative isolate overflow-hidden pt-24 pb-10 lg:pt-28 lg:pb-14">
                 <div class="absolute inset-0 -z-10 print:hidden" aria-hidden="true">
                     <div class="absolute -top-40 -left-32 size-[36rem] animate-drift rounded-full bg-accent/5 blur-3xl"></div>
                     <div
@@ -364,9 +366,7 @@
                     </svg>
                 </div>
 
-                <div
-                    class="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-[minmax(0,1fr)_20rem] md:px-8 lg:grid-cols-[minmax(0,1fr)_24rem]"
-                >
+                <div class="mx-auto grid max-w-6xl items-center gap-7 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-12">
                     <div class="flex gap-6">
                         <!-- Editor gutter. contain-size keeps it from adding height: it stretches to the column and clips the spare numbers. -->
                         <ol
@@ -416,22 +416,24 @@
                             </p>
                             <h1
                                 id="intro-heading"
-                                class="mt-3 animate-rise text-[clamp(2.75rem,12.5vw,6.75rem)] leading-[0.98] font-extrabold tracking-tight [animation-delay:100ms] md:text-[5.9vw] lg:text-[min(7.5vw,6rem)] print:text-5xl"
+                                class="mt-3 animate-rise text-[clamp(2.5rem,11vw,4rem)] leading-[0.98] font-extrabold tracking-tight [animation-delay:100ms] lg:text-[min(6vw,4.75rem)] print:text-5xl"
                             >
                                 Konstantinos<br />Lianos<span
                                     class="ml-2 inline-block h-[0.78em] w-[0.09em] translate-y-[0.06em] animate-blink bg-accent align-baseline print:hidden"
                                     aria-hidden="true"
                                 ></span>
                             </h1>
-                            <p class="mt-6 animate-rise text-xl/8 font-semibold text-ink [animation-delay:200ms]">
+                            <p class="mt-4 animate-rise text-xl/7 text-pretty lg:text-2xl/8 font-semibold text-ink [animation-delay:200ms]">
                                 <span class="font-mono text-base text-accent print:hidden">//</span> Angular modernization and performance
                                 consultant
                             </p>
-                            <p class="mt-3 max-w-xl animate-rise text-lg/8 text-muted [animation-delay:300ms]">
-                                I help teams modernize old or slow Angular applications. I have led the upgrade of IUCLID, built for the
-                                European Chemicals Agency, from Angular 6 to 21, and moved a UI codebase spread across dozens of
-                                repositories into a single Nx monorepo, with a CI pipeline for tests, linting, and incremental builds. I
-                                take on contract work for teams in the EU, UK, US, or anywhere else through my company,
+                            <p class="mt-3 max-w-xl animate-rise text-base/7 sm:text-lg/8 text-muted [animation-delay:300ms]">
+                                I help teams upgrade legacy Angular applications, speed up slow interfaces and simplify complex frontend
+                                code.
+                            </p>
+                            <p class="mt-4 text-pretty font-medium text-ink">
+                                <span class="text-accent">10+ years</span> in software development<span class="hidden sm:inline"> · </span
+                                ><br class="sm:hidden" />Contract work worldwide through
                                 <a
                                     class="font-medium text-ink underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent whitespace-nowrap"
                                     href="https://quokka-dev.com/"
@@ -439,34 +441,17 @@
                                     target="_blank"
                                     >Quokka L.P.</a
                                 >
-                                I am always happy to talk about new opportunities.
                             </p>
-                            <p class="mt-3 flex animate-rise items-center gap-2 font-mono text-sm text-muted [animation-delay:300ms]">
-                                <svg
-                                    class="size-4 text-accent print:hidden"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
-                                    <circle cx="12" cy="10" r="3"></circle>
-                                </svg>
-                                Vouliagmeni, Attiki, Greece
-                            </p>
-                            <div class="mt-8 flex animate-rise flex-wrap items-center gap-x-4 gap-y-3 [animation-delay:400ms] print:hidden">
+                            <div class="mt-5 flex animate-rise flex-wrap items-center gap-x-3 gap-y-2 [animation-delay:400ms] print:hidden">
                                 <a
                                     class="rounded-full bg-accent px-6 py-3 font-semibold text-canvas transition hover:bg-accent-hover"
-                                    href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry%20(hero)&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
-                                    >Tell me about your Angular app</a
+                                    href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
+                                    >Discuss your project</a
                                 >
                                 <a
                                     class="rounded-full border border-line px-5 py-3 font-mono text-sm text-ink transition hover:border-accent/60 hover:text-accent"
                                     href="#work"
-                                    ><span class="text-accent">$</span> cat work.log</a
+                                    >View experience <span class="text-accent" aria-hidden="true">→</span></a
                                 >
                                 <div class="flex gap-1">
                                     <a
@@ -503,10 +488,26 @@
                                             /></svg
                                     ></a>
                                 </div>
+                                <p class="mt-3 flex animate-rise items-center gap-2 font-mono text-sm text-muted [animation-delay:300ms]">
+                                    <svg
+                                        class="size-4 text-accent print:hidden"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        aria-hidden="true"
+                                    >
+                                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Vouliagmeni, Attiki, Greece
+                                </p>
                             </div>
                         </div>
                     </div>
-                    <figure class="relative mx-auto w-full max-w-xs animate-rise [animation-delay:300ms] md:max-w-none print:hidden">
+                    <figure class="relative mx-auto w-full max-w-48 animate-rise [animation-delay:300ms] lg:max-w-none print:hidden">
                         <div class="absolute -inset-6 -z-10 rounded-[3rem] bg-accent/5 blur-2xl" aria-hidden="true"></div>
                         <div class="overflow-hidden rounded-3xl border border-line bg-surface shadow-xl shadow-black/40">
                             <div
@@ -529,7 +530,7 @@
                                     </svg>
                                     profile.jpg
                                 </span>
-                                <span>400 × 500</span>
+                                <span class="hidden lg:inline">400 × 500</span>
                             </div>
                             <div class="p-3">
                                 <div class="relative overflow-hidden rounded-[1.4rem] p-0.5">
@@ -544,662 +545,20 @@
                                         class="relative block w-full rounded-[1.3rem] brightness-90"
                                         src="/images/profile-400.jpg"
                                         srcset="/images/profile-400.jpg 400w, /images/profile-800.jpg 800w"
-                                        sizes="(min-width: 64rem) 24rem, (min-width: 48rem) 20rem, 80vw"
+                                        sizes="(min-width: 64rem) 20rem, 12rem"
                                         width="400"
                                         height="500"
                                         alt="Portrait of Konstantinos Lianos"
                                     />
                                 </div>
                             </div>
-                            <dl class="grid grid-cols-2 gap-x-4 gap-y-3 border-t border-line px-4 py-4 font-mono text-xs">
-                                <div>
-                                    <dt class="text-muted">experience</dt>
-                                    <dd class="mt-1 text-sm text-ink">10+ years</dd>
-                                </div>
-                                <div>
-                                    <dt class="text-muted">upgraded</dt>
-                                    <dd class="mt-1 text-sm text-accent">Angular 6 → 21</dd>
-                                </div>
-                                <div>
-                                    <dt class="text-muted">focus</dt>
-                                    <dd class="mt-1 text-sm text-ink">Angular · TS</dd>
-                                </div>
-                                <div>
-                                    <dt class="text-muted">education</dt>
-                                    <dd class="mt-1 text-sm text-ink">MSc, LSE</dd>
-                                </div>
-                            </dl>
                         </div>
                     </figure>
                 </div>
             </section>
 
-            <!-- ─────────────────────────────  About  ──────────────────────────── -->
-            <section id="about" aria-labelledby="about-heading" class="border-t border-line bg-surface py-16 md:py-24">
-                <div class="mx-auto grid max-w-6xl items-start gap-x-16 gap-y-12 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_28rem]">
-                    <div>
-                        <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
-                            <svg
-                                class="size-4"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                aria-hidden="true"
-                            >
-                                <path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
-                                <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path>
-                            </svg>
-                            about.md
-                        </p>
-                        <h2 id="about-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">About</h2>
-                        <p class="mt-6 max-w-2xl text-2xl/9 font-semibold tracking-tight text-ink md:text-3xl/10">
-                            My work sits where architecture meets performance: designing systems that scale,
-                            <span class="text-accent">then making them fast.</span>
-                        </p>
-                        <div class="mt-6 max-w-2xl space-y-4 text-lg/8 text-muted">
-                            <p>
-                                I am a software architect and frontend specialist with over a decade of experience in software development.
-                            </p>
-                            <p>
-                                Most of that decade has been spent in the Angular and JavaScript ecosystem — leading modernization efforts,
-                                untangling legacy stacks, and helping teams accelerate their development and solve complex technical
-                                challenges. I care as much about the people shipping the code as the code itself, which in practice means a
-                                lot of mentoring, hiring, and instilling standards that outlast any single project.
-                            </p>
-                        </div>
-                    </div>
-                    <div
-                        class="overflow-hidden rounded-3xl border border-line bg-elevated shadow-xl shadow-black/30 transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
-                    >
-                        <div class="flex border-b border-line font-mono text-xs print:hidden">
-                            <span class="border-b-2 border-accent px-4 py-3 text-ink">konstantinos.ts</span>
-                            <span class="px-4 py-3 text-muted">engineer.d.ts</span>
-                        </div>
-                        <div
-                            tabindex="0"
-                            role="region"
-                            aria-label="Code-style profile summary"
-                            class="flex overflow-x-auto py-5 font-mono text-[0.6875rem]/6 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:text-[0.8125rem]/7"
-                        >
-                            <ol
-                                class="shrink-0 pr-2 pl-3 text-right text-muted select-none sm:pr-4 sm:pl-5 print:hidden"
-                                aria-hidden="true"
-                            >
-                                <li>1</li>
-                                <li>2</li>
-                                <li>3</li>
-                                <li>4</li>
-                                <li>5</li>
-                                <li>6</li>
-                                <li>7</li>
-                                <li>8</li>
-                                <li>9</li>
-                                <li>10</li>
-                            </ol>
-                            <pre
-                                class="pr-3 text-ink sm:pr-5 print:pl-4"
-                            ><code><span class="text-keyword">export const</span> konstantinos = {
-  role: <span class="text-string">'Software architect'</span>,
-  experience: <span class="text-string">'10+ years'</span>,
-  focus: [<span class="text-string">'Angular'</span>, <span class="text-string">'TypeScript'</span>, <span class="text-string">'Nx'</span>],
-  upgraded: { from: <span class="text-accent">6</span>, to: <span class="text-accent">21</span> },
-  basedIn: <span class="text-string">'Athens, Greece'</span>,
-  education: [<span class="text-string">'MSc, LSE'</span>, <span class="text-string">'BSc, Liverpool'</span>],
-  speaks: [<span class="text-string">'el'</span>, <span class="text-string">'en'</span>, <span class="text-string">'fr'</span>],
-} <span class="text-keyword">satisfies</span> <span class="text-accent">Engineer</span>;
-<span class="text-muted">// open to contract work via Quokka L.P.</span></code></pre>
-                        </div>
-                        <div
-                            class="flex items-center justify-between border-t border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
-                        >
-                            <span class="flex items-center gap-2"
-                                ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>0 problems</span
-                            >
-                            <span>TypeScript · UTF-8</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ───────────────────────────  Expertise  ────────────────────────── -->
-            <section id="expertise" aria-labelledby="expertise-heading" class="border-t border-line bg-surface py-16 md:py-24">
-                <div class="mx-auto max-w-6xl px-5 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
-                        <div>
-                            <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
-                                <svg
-                                    class="size-4"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M4 22V4a2 2 0 0 1 2-2h8l6 6v14"></path>
-                                    <path d="M14 2v6h6"></path>
-                                    <path d="M9 13c-1 0-1.5.5-1.5 1.5v.5c0 .7-.3 1-1 1 .7 0 1 .3 1 1v.5c0 1 .5 1.5 1.5 1.5"></path>
-                                    <path d="M15 13c1 0 1.5.5 1.5 1.5v.5c0 .7.3 1 1 1-.7 0-1 .3-1 1v.5c0 1-.5 1.5-1.5 1.5"></path>
-                                </svg>
-                                skills.json
-                            </p>
-                            <h2 id="expertise-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">What I do</h2>
-                        </div>
-                        <p class="font-mono text-sm text-muted">4 services · 5 achievements · 16 tools</p>
-                    </div>
-
-                    <!-- Services: each one opened as a module, with a small picture of the work -->
-                    <ul class="mt-10 grid gap-4 lg:grid-cols-3">
-                        <!-- Architecture -->
-                        <li
-                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 lg:col-span-2 print:break-inside-avoid"
-                        >
-                            <div
-                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
-                            >
-                                <span class="flex items-center gap-2"
-                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/architecture.ts</span
-                                >
-                                <span>01</span>
-                            </div>
-                            <div class="grid flex-1 items-center gap-6 p-6 md:grid-cols-[minmax(0,1fr)_auto] md:p-8">
-                                <div>
-                                    <h3 class="text-xl/7 font-bold text-ink">Architecture &amp; Optimization</h3>
-                                    <p class="mt-2 text-muted">
-                                        Crafting scalable, high-performance web applications tailored to business needs.
-                                    </p>
-                                    <ul class="mt-4 space-y-1.5 text-sm text-muted">
-                                        <li class="flex gap-2.5">
-                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>Monorepos
-                                            organized by domain
-                                        </li>
-                                        <li class="flex gap-2.5">
-                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>Module
-                                            boundaries that prevent circular dependencies
-                                        </li>
-                                        <li class="flex gap-2.5">
-                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>Lazily
-                                            loaded modules and components
-                                        </li>
-                                        <li class="flex gap-2.5">
-                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>Minimal
-                                            third-party libraries
-                                        </li>
-                                    </ul>
-                                </div>
-                                <!-- A domain-driven Nx workspace: lazy features, deferred UI, enforced boundaries, few dependencies. -->
-                                <div
-                                    class="overflow-x-auto rounded-2xl border border-line bg-canvas px-4 py-4 print:hidden"
-                                    aria-hidden="true"
-                                >
-                                    <pre
-                                        class="font-mono text-xs/6 text-ink sm:text-[0.8125rem]/7"
-                                    ><code><span class="text-accent">workspace/</span>            <span class="text-muted">// nx monorepo</span>
-├── apps/
-│   └── shell/        <span class="text-muted">// routes only</span>
-└── libs/
-    ├── orders/       <span class="text-muted">// domain</span>
-    │   ├── feature/  <span class="rounded bg-accent/12 px-1 text-accent">lazy</span>
-    │   ├── data-access/
-    │   └── ui/       <span class="rounded bg-accent/12 px-1 text-accent">@defer</span>
-    ├── billing/      <span class="rounded bg-accent/12 px-1 text-accent">lazy</span>
-    └── shared/       <span class="text-muted">// ui · utils</span>
-
-<span class="text-accent">✓</span> module boundaries <span class="text-muted">0 circular deps</span>
-<span class="text-accent">✓</span> third-party libs  <span class="text-muted">kept minimal</span></code></pre>
-                                </div>
-                            </div>
-                        </li>
-
-                        <!-- Modernization -->
-                        <li
-                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
-                        >
-                            <div
-                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
-                            >
-                                <span class="flex items-center gap-2"
-                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/modernization.ts</span
-                                >
-                                <span>02</span>
-                            </div>
-                            <div class="flex flex-1 flex-col p-6 md:p-8">
-                                <h3 class="text-xl/7 font-bold text-ink">Rapid Modernization</h3>
-                                <p class="mt-2 text-muted">Migrating and upgrading legacy systems with minimal downtime.</p>
-                                <div class="mt-auto pt-8 print:hidden" aria-hidden="true">
-                                    <div class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-[0.8125rem]/6">
-                                        <p class="border-b border-line px-3 py-1.5 text-xs text-muted">package.json</p>
-                                        <p class="px-3 py-1 text-muted"><span class="mr-2 select-none">−</span>"@angular/core": "^6"</p>
-                                        <p class="bg-accent/10 px-3 py-1 text-accent">
-                                            <span class="mr-2 select-none">+</span>"@angular/core": "^21"
-                                        </p>
-                                        <p class="px-3 py-1 text-muted"><span class="mr-2 select-none">−</span>"@ngrx/store": "^6"</p>
-                                        <p class="bg-accent/10 px-3 py-1 text-accent">
-                                            <span class="mr-2 select-none">+</span>"@ngrx/store": "^21"
-                                        </p>
-                                        <p class="px-3 py-1 text-muted"><span class="mr-2 select-none">−</span>"rxjs": "^6"</p>
-                                        <p class="bg-accent/10 px-3 py-1 text-accent">
-                                            <span class="mr-2 select-none">+</span>"rxjs": "^7"
-                                        </p>
-                                    </div>
-                                    <p class="mt-4 flex items-baseline justify-between text-5xl font-extrabold tracking-tight">
-                                        <span class="text-muted">6</span
-                                        ><span class="font-mono text-base font-normal text-muted">ng update →</span
-                                        ><span class="text-accent">21</span>
-                                    </p>
-                                    <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-line">
-                                        <div class="h-full origin-left animate-fill rounded-full bg-accent"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-
-                        <!-- Performance -->
-                        <li
-                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
-                        >
-                            <div
-                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
-                            >
-                                <span class="flex items-center gap-2"
-                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/performance.ts</span
-                                >
-                                <span>03</span>
-                            </div>
-                            <div class="flex flex-1 flex-col p-6 md:p-8">
-                                <h3 class="text-xl/7 font-bold text-ink">Performance Tuning &amp; UX</h3>
-                                <p class="mt-2 text-muted">
-                                    Lazy loading, IndexedDB caching, and advanced data manipulation for superior user experiences.
-                                </p>
-                                <!-- A network waterfall: chunks arrive one after another instead of all at once. -->
-                                <div class="mt-auto pt-8 print:hidden" aria-hidden="true">
-                                    <div class="rounded-xl border border-line bg-canvas p-3 font-mono text-[0.6875rem]/4">
-                                        <p class="mb-2.5 flex justify-between text-muted"><span>network</span><span>waterfall</span></p>
-                                        <div class="space-y-2">
-                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
-                                                <span class="truncate text-ink">main.js</span
-                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
-                                                    ><span
-                                                        class="block h-full w-[38%] origin-left animate-fill rounded bg-accent [animation-delay:0s]"
-                                                    ></span
-                                                ></span>
-                                            </div>
-                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
-                                                <span class="truncate text-muted">controls</span
-                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
-                                                    ><span
-                                                        class="ml-[30%] block h-full w-[32%] origin-left animate-fill rounded bg-accent/60 [animation-delay:0.5s] [animation-fill-mode:backwards]"
-                                                    ></span
-                                                ></span>
-                                            </div>
-                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
-                                                <span class="truncate text-muted">idb-cache</span
-                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
-                                                    ><span
-                                                        class="ml-[44%] block h-full w-[18%] origin-left animate-fill rounded bg-accent/60 [animation-delay:1s] [animation-fill-mode:backwards]"
-                                                    ></span
-                                                ></span>
-                                            </div>
-                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
-                                                <span class="truncate text-muted">graph</span
-                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
-                                                    ><span
-                                                        class="ml-[56%] block h-full w-[30%] origin-left animate-fill rounded bg-accent/40 [animation-delay:1.5s] [animation-fill-mode:backwards]"
-                                                    ></span
-                                                ></span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-
-                        <!-- Team enablement -->
-                        <li
-                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 lg:col-span-2 print:break-inside-avoid"
-                        >
-                            <div
-                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
-                            >
-                                <span class="flex items-center gap-2"
-                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/enablement.ts</span
-                                >
-                                <span>04</span>
-                            </div>
-                            <div class="grid flex-1 items-center gap-6 p-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:p-8">
-                                <div>
-                                    <h3 class="text-xl/7 font-bold text-ink">Team Enablement</h3>
-                                    <p class="mt-2 text-muted">Training teams, mentoring developers, and instilling software excellence.</p>
-                                </div>
-                                <!-- The standards a team ends up keeping, shown as pull-request checks. -->
-                                <div
-                                    class="overflow-hidden rounded-2xl border border-line bg-canvas font-mono text-[0.8125rem]/6 print:hidden"
-                                    aria-hidden="true"
-                                >
-                                    <p class="flex items-center gap-2 border-b border-line px-4 py-2.5 text-ink">
-                                        <svg
-                                            class="size-4 text-accent"
-                                            viewBox="0 0 24 24"
-                                            fill="none"
-                                            stroke="currentColor"
-                                            stroke-width="2"
-                                            stroke-linecap="round"
-                                            stroke-linejoin="round"
-                                        >
-                                            <circle cx="12" cy="12" r="9"></circle>
-                                            <path d="m8.5 12.5 2.5 2.5 4.5-5"></path></svg
-                                        >All checks have passed
-                                    </p>
-                                    <ul class="divide-y divide-line">
-                                        <li class="flex items-center justify-between gap-3 px-4 py-2">
-                                            <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>lint</span
-                                            ><span class="text-muted">passed</span>
-                                        </li>
-                                        <li class="flex items-center justify-between gap-3 px-4 py-2">
-                                            <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>unit tests</span
-                                            ><span class="text-muted">passed</span>
-                                        </li>
-                                        <li class="flex items-center justify-between gap-3 px-4 py-2">
-                                            <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>e2e tests</span
-                                            ><span class="text-muted">passed</span>
-                                        </li>
-                                        <li class="flex items-center justify-between gap-3 px-4 py-2">
-                                            <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>code review</span
-                                            ><span class="text-accent">approved</span>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-                    </ul>
-
-                    <!-- Selected achievements, as a changelog -->
-                    <div class="mt-20">
-                        <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
-                            <h3 class="text-3xl font-bold tracking-tight">Selected achievements</h3>
-                            <p class="font-mono text-sm text-muted print:hidden">CHANGELOG.md</p>
-                        </div>
-                        <ul class="mt-8 overflow-hidden rounded-3xl border border-line bg-elevated">
-                            <li
-                                class="grid gap-x-6 gap-y-2 border-b border-line px-6 py-5 transition hover:bg-surface/60 md:grid-cols-[7.5rem_minmax(0,1fr)] md:px-8 print:break-inside-avoid"
-                            >
-                                <span
-                                    ><span
-                                        class="inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-semibold text-accent ring-1 ring-accent/40"
-                                        >upgrade</span
-                                    ></span
-                                >
-                                <p class="text-pretty text-ink">
-                                    Led the Angular modernization of IUCLID, a critical EU regulatory platform, upgrading from Angular 6 to
-                                    21, introducing Nrwl Nx, and migrating the test suite to Jest and WebdriverIO.
-                                </p>
-                            </li>
-                            <li
-                                class="grid gap-x-6 gap-y-2 border-b border-line px-6 py-5 transition hover:bg-surface/60 md:grid-cols-[7.5rem_minmax(0,1fr)] md:px-8 print:break-inside-avoid"
-                            >
-                                <span
-                                    ><span
-                                        class="inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-semibold text-keyword ring-1 ring-keyword/40"
-                                        >refactor</span
-                                    ></span
-                                >
-                                <p class="text-pretty text-ink">
-                                    Consolidated a UI codebase spread across dozens of repositories into a single Nx monorepo and set up its
-                                    CI pipeline with unit tests, linting rules, and incremental builds.
-                                </p>
-                            </li>
-                            <li
-                                class="grid gap-x-6 gap-y-2 border-b border-line px-6 py-5 transition hover:bg-surface/60 md:grid-cols-[7.5rem_minmax(0,1fr)] md:px-8 print:break-inside-avoid"
-                            >
-                                <span
-                                    ><span
-                                        class="inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-semibold text-string ring-1 ring-string/40"
-                                        >perf</span
-                                    ></span
-                                >
-                                <p class="text-pretty text-ink">
-                                    Pioneered performance optimizations that significantly reduced load times for complex dynamic forms
-                                    using advanced lazy-loading techniques.
-                                </p>
-                            </li>
-                            <li
-                                class="grid gap-x-6 gap-y-2 border-b border-line px-6 py-5 transition hover:bg-surface/60 md:grid-cols-[7.5rem_minmax(0,1fr)] md:px-8 print:break-inside-avoid"
-                            >
-                                <span
-                                    ><span
-                                        class="inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-semibold text-accent ring-1 ring-accent/40"
-                                        >architecture</span
-                                    ></span
-                                >
-                                <p class="text-pretty text-ink">
-                                    Designed frontend architectures for multiple organizations, transitioning systems from Java-based stacks
-                                    to modern JavaScript frameworks.
-                                </p>
-                            </li>
-                            <li
-                                class="grid gap-x-6 gap-y-2 px-6 py-5 transition hover:bg-surface/60 md:grid-cols-[7.5rem_minmax(0,1fr)] md:px-8 print:break-inside-avoid"
-                            >
-                                <span
-                                    ><span
-                                        class="inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-semibold text-keyword ring-1 ring-keyword/40"
-                                        >team</span
-                                    ></span
-                                >
-                                <p class="text-pretty text-ink">
-                                    Mentored and trained developers, ensuring high coding standards and best practices in Agile
-                                    environments.
-                                </p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Tech stack, as a manifest. Group names replace the old colour key. -->
-                    <div class="mt-20">
-                        <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
-                            <div>
-                                <p class="font-mono text-sm text-accent">Expertise</p>
-                                <h3 class="mt-2 text-3xl font-bold tracking-tight">Tech stack</h3>
-                            </div>
-                            <p class="font-mono text-sm text-muted print:hidden">stack.json</p>
-                        </div>
-                        <div class="mt-8 overflow-hidden rounded-3xl border border-line bg-elevated">
-                            <div class="flex border-b border-line font-mono text-xs print:hidden">
-                                <span class="border-b-2 border-accent px-5 py-3 text-ink">stack.json</span>
-                                <span class="px-5 py-3 text-muted">16 entries</span>
-                            </div>
-                            <div class="p-5 font-mono text-sm md:p-8">
-                                <p class="text-muted" aria-hidden="true">{</p>
-                                <div class="mt-3 grid gap-x-10 gap-y-7 pl-4 md:grid-cols-2 md:pl-6">
-                                    <div>
-                                        <h4 class="text-sm font-normal">
-                                            <span class="text-string">"frontend"</span><span class="text-muted">: [</span>
-                                        </h4>
-                                        <ul class="mt-3 flex flex-wrap gap-2">
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://angular.dev/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Angular</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://docs.angularjs.org/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >AngularJS</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://www.typescriptlang.org/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >TypeScript</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >JavaScript</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://react.dev/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >React</a
-                                                >
-                                            </li>
-                                        </ul>
-                                        <p class="mt-3 text-muted" aria-hidden="true">],</p>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-sm font-normal">
-                                            <span class="text-string">"tooling &amp; testing"</span><span class="text-muted">: [</span>
-                                        </h4>
-                                        <ul class="mt-3 flex flex-wrap gap-2">
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://nx.dev/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Nrwl Nx</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://jestjs.io/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Jest</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://vitest.dev/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Vitest</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://webdriver.io/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >WebdriverIO</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://playwright.dev/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Playwright</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://www.protractortest.org/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Protractor</a
-                                                >
-                                            </li>
-                                        </ul>
-                                        <p class="mt-3 text-muted" aria-hidden="true">],</p>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-sm font-normal">
-                                            <span class="text-string">"backend"</span><span class="text-muted">: [</span>
-                                        </h4>
-                                        <ul class="mt-3 flex flex-wrap gap-2">
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://nodejs.org/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Node.js</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://docs.spring.io/spring-framework/reference/web/webmvc.html"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Spring MVC</a
-                                                >
-                                            </li>
-                                        </ul>
-                                        <p class="mt-3 text-muted" aria-hidden="true">],</p>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-sm font-normal">
-                                            <span class="text-string">"delivery"</span><span class="text-muted">: [</span>
-                                        </h4>
-                                        <ul class="mt-3 flex flex-wrap gap-2">
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://www.jenkins.io/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Jenkins CI/CD</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://azure.microsoft.com/en-us/products/devops/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Azure DevOps</a
-                                                >
-                                            </li>
-                                            <li>
-                                                <a
-                                                    class="inline-flex min-h-10 items-center rounded-full border border-line bg-canvas px-4 text-ink transition hover:border-accent/60 hover:text-accent"
-                                                    href="https://agilemanifesto.org/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Agile (Scrum/Kanban)</a
-                                                >
-                                            </li>
-                                        </ul>
-                                        <p class="mt-3 text-muted" aria-hidden="true">]</p>
-                                    </div>
-                                </div>
-                                <p class="mt-3 text-muted" aria-hidden="true">}</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <!-- ──────────────────────────  Experience  ────────────────────────── -->
-            <section id="work" aria-labelledby="work-heading" class="py-16 md:py-24">
+            <section id="work" aria-labelledby="work-heading" class="border-t border-line bg-surface py-10 md:py-16">
                 <div class="mx-auto max-w-6xl px-3 md:px-8">
                     <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 px-3 md:px-0">
                         <div>
@@ -1221,14 +580,21 @@
                             </p>
                             <h2 id="work-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Experience</h2>
                         </div>
-                        <p class="font-mono text-sm text-muted tabular-nums">
-                            2010 – Present <span class="print:hidden">· <span id="role-count" role="status">9 roles</span></span>
-                        </p>
+                        <p class="font-mono text-sm text-muted tabular-nums">2010 – Present <span class="print:hidden">· 9 roles</span></p>
                     </div>
 
+                    <div
+                        hidden
+                        id="work-view"
+                        role="group"
+                        aria-label="Experience view"
+                        class="mt-5 w-fit rounded-full border border-line bg-surface p-1 text-sm font-medium print:hidden [&_button]:cursor-pointer [&_button]:min-h-11 [&_button]:rounded-full [&_button]:px-4 [&_button]:text-muted [&_button:hover]:text-accent [&_button[aria-pressed=true]]:bg-accent [&_button[aria-pressed=true]]:text-canvas [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-accent"
+                    >
+                        <button aria-pressed="true">Timeline</button><button aria-pressed="false">Interactive map</button>
+                    </div>
                     <template id="career-node">
                         <button
-                            class="flex size-full flex-col justify-center rounded-2xl border border-line bg-elevated px-3 py-3 text-left shadow-lg hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-linear-to-br aria-pressed:from-accent/15 aria-pressed:to-canvas/40 aria-pressed:text-accent aria-pressed:ring-4 aria-pressed:ring-accent/10 sm:px-[8%]"
+                            class="flex size-full flex-col justify-center rounded-2xl border border-line bg-elevated px-3 py-5 sm:py-3 text-left shadow-lg hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-linear-to-br aria-pressed:from-accent/15 aria-pressed:to-canvas/40 aria-pressed:text-accent aria-pressed:ring-4 aria-pressed:ring-accent/10 sm:px-[8%]"
                             aria-controls="role-panel"
                         >
                             <svg
@@ -1262,21 +628,14 @@
                         <div
                             class="mt-7 print:hidden [&_button]:cursor-pointer [&_button]:scroll-mt-24 [&_button]:transition [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-2 [&_button:focus-visible]:outline-accent forced-colors:[&_button:focus-visible]:outline-[Highlight]"
                         >
+                            <!-- Keep the map and dock in one fixed row so long role descriptions scroll inside the panel. -->
                             <div
-                                role="group"
-                                aria-label="Filter roles"
-                                class="mb-5 flex flex-wrap gap-2 text-sm font-medium [&_button]:min-h-11 [&_button]:rounded-full [&_button]:border [&_button]:border-line [&_button]:bg-surface [&_button]:px-3 [&_button]:text-muted sm:[&_button]:px-4 [&_button:hover]:border-accent [&_button:hover]:text-accent [&_button[aria-pressed=true]]:border-accent [&_button[aria-pressed=true]]:bg-accent [&_button[aria-pressed=true]]:text-canvas"
-                            >
-                                <button>All roles</button><button>Frontend</button><button>Architecture</button><button>Performance</button
-                                ><button>Leadership</button><button>Backend</button><button>Angular</button>
-                            </div>
-                            <div
-                                class="grid overflow-hidden rounded-3xl border border-line bg-surface lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]"
+                                class="grid overflow-hidden rounded-3xl border border-line bg-surface sm:grid-rows-[41.25rem] lg:grid-rows-[38rem] lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]"
                             >
                                 <div
                                     role="group"
                                     aria-label="Career map"
-                                    class="relative grid min-w-0 gap-y-7 bg-canvas bg-[radial-gradient(var(--color-line)_1px,transparent_1px)] bg-size-[18px_18px] p-4 sm:h-[34rem] sm:grid-cols-3 sm:grid-rows-3 sm:content-center sm:gap-x-[7%] sm:gap-y-14 sm:p-[5%]"
+                                    class="relative grid min-w-0 gap-y-[1.9375rem] bg-canvas bg-[radial-gradient(var(--color-line)_1px,transparent_1px)] bg-size-[18px_18px] p-4 sm:grid-cols-3 sm:grid-rows-3 sm:content-center sm:gap-x-[7%] sm:gap-y-14 sm:p-[5%]"
                                 >
                                     <svg
                                         aria-hidden="true"
@@ -1290,9 +649,9 @@
                                     aria-label="Role details"
                                     class="fixed inset-x-0 top-auto bottom-0 mx-auto h-[88vh] max-h-[88dvh] w-full max-w-xl rounded-t-3xl border border-line bg-surface text-ink backdrop:bg-canvas/80 open:animate-select print:hidden"
                                 ></dialog>
-                                <div id="role-panel" class="flex h-full min-w-0 flex-col lg:h-[34rem]">
+                                <div id="role-panel" class="flex h-full min-w-0 flex-col">
                                     <div
-                                        class="flex items-center gap-2 border-b border-line px-4 py-2 font-mono text-xs text-muted sm:px-5 [&_button]:grid [&_button]:size-11 [&_button]:place-items-center [&_button]:rounded-xl [&_button]:border [&_button]:border-line [&_button:hover]:border-accent/50 [&_button:hover]:text-accent [&_button:disabled]:cursor-default [&_button:disabled]:opacity-40"
+                                        class="flex items-center gap-2 border-b border-line px-4 py-2 font-mono text-xs text-muted sm:px-5 [&_button]:grid [&_button]:size-11 [&_button]:place-items-center [&_button]:rounded-xl [&_button]:border [&_button]:border-line [&_button:hover]:border-accent/50 [&_button:hover]:text-accent"
                                     >
                                         <span class="mr-auto tabular-nums" role="status"></span>
                                         <button aria-label="Previous role">
@@ -1384,22 +743,23 @@
                         </div>
                     </template>
 
-                    <div id="work-history" class="mt-8 rounded-3xl border border-line bg-surface print:block! print:border-0">
+                    <div id="work-history" class="mt-5 rounded-3xl border border-line bg-surface print:block! print:border-0">
                         <ol class="divide-y divide-line">
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
                                     open
-                                    data-topics="Frontend Architecture"
                                     data-icon-color="text-work-vimachem"
                                     data-icon="M12 2 2 7l10 5 10-5z M2 12l10 5 10-5M2 17l10 5 10-5"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-1-company experience-1-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-1-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1443,16 +803,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend Architecture Performance Leadership Angular"
                                     data-icon-color="text-work-keyes"
                                     data-icon="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-2-company experience-2-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-2-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1528,16 +889,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend Architecture Leadership Backend"
                                     data-icon-color="text-work-blueground"
                                     data-icon="M3 21V8l9-6 9 6v13H3M9 21v-8h6v8"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-3-company experience-3-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-3-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1594,16 +956,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend Angular"
                                     data-icon-color="text-work-singularlogic"
                                     data-icon="M12 2 2 6l2 12 8 4 8-4 2-12zM8 16l4-10 4 10M10 13h4"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-4-company experience-4-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-4-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1656,16 +1019,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend Architecture Performance"
                                     data-icon-color="text-work-circana"
                                     data-icon="M3 3v18h18M8 16v-5M13 16V5M18 16V9"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-5-company experience-5-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-5-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1719,16 +1083,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Backend Java"
                                     data-icon-color="text-work-cognity"
                                     data-icon="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-6-company experience-6-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-6-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1782,16 +1147,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend"
                                     data-icon-color="text-work-army"
                                     data-icon="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-7-company experience-7-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-7-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1837,16 +1203,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Backend REST"
                                     data-icon-color="text-work-holic"
                                     data-icon="M12 2 2 7v10l10 5 10-5V7zM2 7l10 5 10-5M12 12v10"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-8-company experience-8-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-8-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1891,16 +1258,17 @@
                             <li class="print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    data-topics="Frontend"
                                     data-icon-color="text-work-aleyu"
                                     data-icon="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"
                                     class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-9-company experience-9-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block cursor-pointer list-none rounded-2xl px-4 py-4 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-5 [&::-webkit-details-marker]:hidden"
                                     >
-                                        <h3 class="relative pr-6">
+                                        <h3
+                                            class="relative pr-6 md:grid md:grid-cols-[1.25fr_1fr_1fr] md:items-center md:gap-5 md:pr-10 md:[&_span]:mt-0 md:[&_.tabular-nums]:text-right"
+                                        >
                                             <span
                                                 id="experience-9-company"
                                                 class="block text-lg/6 font-bold text-pretty text-ink sm:text-xl/7"
@@ -1953,8 +1321,521 @@
                 </div>
             </section>
 
+            <!-- ───────────────────────────  Expertise  ────────────────────────── -->
+            <section id="expertise" aria-labelledby="expertise-heading" class="border-t border-line py-10 md:py-16">
+                <div class="mx-auto max-w-6xl px-5 md:px-8">
+                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+                        <div>
+                            <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
+                                <svg
+                                    class="size-4"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M4 22V4a2 2 0 0 1 2-2h8l6 6v14"></path>
+                                    <path d="M14 2v6h6"></path>
+                                    <path d="M9 13c-1 0-1.5.5-1.5 1.5v.5c0 .7-.3 1-1 1 .7 0 1 .3 1 1v.5c0 1 .5 1.5 1.5 1.5"></path>
+                                    <path d="M15 13c1 0 1.5.5 1.5 1.5v.5c0 .7.3 1 1 1-.7 0-1 .3-1 1v.5c0 1-.5 1.5-1.5 1.5"></path>
+                                </svg>
+                                skills.json
+                            </p>
+                            <h2 id="expertise-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">What I do</h2>
+                        </div>
+                        <a href="#stack" class="inline-flex min-h-11 items-center font-mono text-sm text-accent hover:underline"
+                            >View tech stack ↓</a
+                        >
+                    </div>
+
+                    <!-- Services: each one opened as a module, with a small picture of the work -->
+                    <ul class="mt-6 grid gap-4 md:grid-cols-2">
+                        <!-- Architecture -->
+                        <li
+                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
+                        >
+                            <div
+                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
+                            >
+                                <span class="flex items-center gap-2"
+                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/architecture.ts</span
+                                >
+                                <span>01</span>
+                            </div>
+                            <div class="flex flex-1 flex-col px-5 py-4 md:p-6">
+                                <h3 class="text-xl/7 font-bold text-ink">Frontend architecture</h3>
+                                <p class="mt-2 text-muted">
+                                    I organize Nx workspaces by business domain and set clear boundaries between modules.
+                                </p>
+                                <p class="mt-3 border-t border-line pt-3 md:mt-4 md:pt-4 text-sm/6 text-pretty text-muted">
+                                    <strong class="mb-1 block font-mono font-semibold text-accent">One Nx monorepo</strong>
+                                    I merged dozens of UI repositories into one workspace with shared CI for tests, linting and incremental
+                                    builds.
+                                </p>
+                                <div class="mt-auto hidden pt-5 md:block print:hidden" aria-hidden="true">
+                                    <pre
+                                        class="rounded-xl border border-line bg-canvas p-3 font-mono text-xs/5 text-ink"
+                                    ><code><span class="text-accent">workspace/</span>            <span class="text-muted">// Nx</span>
+├── apps/
+│   └── shell/        <span class="text-muted">// routes</span>
+└── libs/
+    ├── orders/       <span class="text-muted">// domain</span>
+    │   ├── feature/  <span class="rounded bg-accent/12 px-1 text-accent">lazy</span>
+    │   ├── data-access/
+    │   └── ui/       <span class="rounded bg-accent/12 px-1 text-accent">@defer</span>
+    ├── billing/      <span class="rounded bg-accent/12 px-1 text-accent">lazy</span>
+    └── shared/       <span class="text-muted">// utils</span>
+
+<span class="text-accent">✓</span> boundaries   <span class="text-muted">0 circular deps</span>
+<span class="text-accent">✓</span> dependencies <span class="text-muted">kept minimal</span></code></pre>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Modernization -->
+                        <li
+                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
+                        >
+                            <div
+                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
+                            >
+                                <span class="flex items-center gap-2"
+                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/modernization.ts</span
+                                >
+                                <span>02</span>
+                            </div>
+                            <div class="flex flex-1 flex-col px-5 py-4 md:p-6">
+                                <h3 class="text-xl/7 font-bold text-ink">Angular upgrades</h3>
+                                <p class="mt-2 text-muted">
+                                    I upgrade legacy Angular apps, dependencies and testing tools while keeping downtime to a minimum.
+                                </p>
+                                <p class="mt-3 border-t border-line pt-3 md:mt-4 md:pt-4 text-sm/6 text-pretty text-muted">
+                                    <strong class="mb-1 block font-mono font-semibold text-accent">Angular 6 → 21</strong>
+                                    I led the upgrade of IUCLID for the European Chemicals Agency and migrated its tests to Jest and
+                                    WebdriverIO.
+                                </p>
+                                <div class="hidden md:block mt-auto pt-5 print:hidden" aria-hidden="true">
+                                    <div class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-[0.8125rem]/6">
+                                        <p class="border-b border-line px-3 py-3 text-xs text-muted">package.json</p>
+                                        <p class="px-3 py-2 text-muted"><span class="mr-2 select-none">−</span>"@angular/core": "^6"</p>
+                                        <p class="bg-accent/10 px-3 py-2 text-accent">
+                                            <span class="mr-2 select-none">+</span>"@angular/core": "^21"
+                                        </p>
+                                        <p class="px-3 py-2 text-muted"><span class="mr-2 select-none">−</span>"@ngrx/store": "^6"</p>
+                                        <p class="bg-accent/10 px-3 py-2 text-accent">
+                                            <span class="mr-2 select-none">+</span>"@ngrx/store": "^21"
+                                        </p>
+                                        <p class="px-3 py-2 text-muted"><span class="mr-2 select-none">−</span>"rxjs": "^6"</p>
+                                        <p class="bg-accent/10 px-3 py-2 text-accent">
+                                            <span class="mr-2 select-none">+</span>"rxjs": "^7"
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Performance -->
+                        <li
+                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
+                        >
+                            <div
+                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
+                            >
+                                <span class="flex items-center gap-2"
+                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/performance.ts</span
+                                >
+                                <span>03</span>
+                            </div>
+                            <div class="flex flex-1 flex-col px-5 py-4 md:p-6">
+                                <h3 class="text-xl/7 font-bold text-ink">Application performance</h3>
+                                <p class="mt-2 text-muted">
+                                    I help teams find what slows down an interface and reduce the work the browser does on each visit.
+                                </p>
+                                <p class="mt-3 border-t border-line pt-3 md:mt-4 md:pt-4 text-sm/6 text-pretty text-muted">
+                                    <strong class="mb-1 block font-mono font-semibold text-accent">Faster dynamic forms</strong>
+                                    I reduced load times for complex forms by loading controls on demand and caching data with IndexedDB.
+                                </p>
+                                <!-- A network waterfall: chunks arrive one after another instead of all at once. -->
+                                <div class="hidden md:block mt-auto pt-5 print:hidden" aria-hidden="true">
+                                    <div class="rounded-xl border border-line bg-canvas p-3 font-mono text-xs/5">
+                                        <p class="mb-2.5 flex justify-between text-muted"><span>network</span><span>waterfall</span></p>
+                                        <div class="space-y-2">
+                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
+                                                <span class="truncate text-ink">main.js</span
+                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
+                                                    ><span
+                                                        class="block h-full w-[38%] origin-left animate-fill rounded bg-accent [animation-delay:0s]"
+                                                    ></span
+                                                ></span>
+                                            </div>
+                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
+                                                <span class="truncate text-muted">controls</span
+                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
+                                                    ><span
+                                                        class="ml-[30%] block h-full w-[32%] origin-left animate-fill rounded bg-accent/60 [animation-delay:0.5s] [animation-fill-mode:backwards]"
+                                                    ></span
+                                                ></span>
+                                            </div>
+                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
+                                                <span class="truncate text-muted">idb-cache</span
+                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
+                                                    ><span
+                                                        class="ml-[44%] block h-full w-[18%] origin-left animate-fill rounded bg-accent/60 [animation-delay:1s] [animation-fill-mode:backwards]"
+                                                    ></span
+                                                ></span>
+                                            </div>
+                                            <div class="grid grid-cols-[5.5rem_minmax(0,1fr)] items-center gap-2">
+                                                <span class="truncate text-muted">graph</span
+                                                ><span class="h-2.5 overflow-hidden rounded bg-surface"
+                                                    ><span
+                                                        class="ml-[56%] block h-full w-[30%] origin-left animate-fill rounded bg-accent/40 [animation-delay:1.5s] [animation-fill-mode:backwards]"
+                                                    ></span
+                                                ></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Team enablement -->
+                        <li
+                            class="flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
+                        >
+                            <div
+                                class="flex items-center justify-between border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
+                            >
+                                <span class="flex items-center gap-2"
+                                    ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>services/enablement.ts</span
+                                >
+                                <span>04</span>
+                            </div>
+                            <div class="flex flex-1 flex-col px-5 py-4 md:p-6">
+                                <h3 class="text-xl/7 font-bold text-ink">Engineering teams</h3>
+                                <p class="mt-2 text-muted">
+                                    I help teams build shared coding standards into code reviews and automated checks.
+                                </p>
+                                <p class="mt-3 border-t border-line pt-3 md:mt-4 md:pt-4 text-sm/6 text-pretty text-muted">
+                                    <strong class="mb-1 block font-mono font-semibold text-accent">Hiring and mentoring</strong>
+                                    I helped hire and mentor new developers on the IUCLID team.
+                                </p>
+                                <!-- The standards a team ends up keeping, shown as pull-request checks. -->
+                                <div class="mt-auto hidden pt-5 md:block print:hidden" aria-hidden="true">
+                                    <div class="overflow-hidden rounded-xl border border-line bg-canvas font-mono text-xs/5">
+                                        <p class="flex items-center gap-2 border-b border-line px-4 py-2 text-ink">
+                                            <svg
+                                                class="size-4 text-accent"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            >
+                                                <circle cx="12" cy="12" r="9"></circle>
+                                                <path d="m8.5 12.5 2.5 2.5 4.5-5"></path></svg
+                                            >All checks have passed
+                                        </p>
+                                        <ul class="divide-y divide-line">
+                                            <li class="flex items-center justify-between gap-3 px-4 py-1">
+                                                <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>lint</span
+                                                ><span class="text-muted">passed</span>
+                                            </li>
+                                            <li class="flex items-center justify-between gap-3 px-4 py-1">
+                                                <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>unit tests</span
+                                                ><span class="text-muted">passed</span>
+                                            </li>
+                                            <li class="flex items-center justify-between gap-3 px-4 py-1">
+                                                <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>e2e tests</span
+                                                ><span class="text-muted">passed</span>
+                                            </li>
+                                            <li class="flex items-center justify-between gap-3 px-4 py-1">
+                                                <span class="flex items-center gap-2.5"><span class="text-accent">✓</span>code review</span
+                                                ><span class="text-accent">approved</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="stack" aria-labelledby="stack-heading" class="border-t border-line bg-surface py-10 md:py-16">
+                <div class="mx-auto max-w-6xl px-5 md:px-8">
+                    <p class="font-mono text-sm text-accent print:hidden">stack.json</p>
+                    <h2 id="stack-heading" class="mt-3 text-4xl font-bold tracking-tight md:text-5xl">Tech stack</h2>
+                    <p class="mt-5 text-lg text-muted">My core tools are <strong class="text-ink">Angular, TypeScript and Nx</strong>.</p>
+                    <div class="mt-6 rounded-3xl border border-line bg-elevated p-5 font-mono text-sm md:p-8">
+                        <div class="grid gap-6 md:grid-cols-2">
+                            <div>
+                                <h3 class="text-sm font-normal">
+                                    <span class="text-string">"frontend"</span>
+                                </h3>
+                                <ul class="mt-3 flex flex-wrap gap-2">
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://angular.dev/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Angular</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://docs.angularjs.org/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >AngularJS</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://www.typescriptlang.org/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >TypeScript</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >JavaScript</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://react.dev/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >React</a
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-normal">
+                                    <span class="text-string">"tooling &amp; testing"</span>
+                                </h3>
+                                <ul class="mt-3 flex flex-wrap gap-2">
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://nx.dev/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Nrwl Nx</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://jestjs.io/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Jest</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://vitest.dev/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Vitest</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://webdriver.io/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >WebdriverIO</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://playwright.dev/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Playwright</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://www.protractortest.org/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Protractor</a
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-normal">
+                                    <span class="text-string">"backend"</span>
+                                </h3>
+                                <ul class="mt-3 flex flex-wrap gap-2">
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://nodejs.org/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Node.js</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://docs.spring.io/spring-framework/reference/web/webmvc.html"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Spring MVC</a
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-normal">
+                                    <span class="text-string">"delivery"</span>
+                                </h3>
+                                <ul class="mt-3 flex flex-wrap gap-2">
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://www.jenkins.io/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Jenkins CI/CD</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://azure.microsoft.com/en-us/products/devops/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Azure DevOps</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <a
+                                            class="inline-flex min-h-11 items-center rounded-full border border-line bg-canvas px-3 text-ink transition hover:border-accent/60 hover:text-accent"
+                                            href="https://agilemanifesto.org/"
+                                            rel="noopener"
+                                            target="_blank"
+                                            >Agile (Scrum/Kanban)</a
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ─────────────────────────────  About  ──────────────────────────── -->
+            <section id="about" aria-labelledby="about-heading" class="border-t border-line py-10 md:py-16">
+                <div class="mx-auto grid max-w-6xl items-start gap-x-16 gap-y-12 px-5 md:px-8 lg:grid-cols-[minmax(0,1fr)_28rem]">
+                    <div>
+                        <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
+                            <svg
+                                class="size-4"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
+                                <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path>
+                            </svg>
+                            about.md
+                        </p>
+                        <h2 id="about-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">About</h2>
+                        <p class="mt-6 max-w-2xl text-2xl/9 font-semibold tracking-tight text-ink md:text-3xl/10">
+                            My work sits where architecture meets performance: designing systems that scale,
+                            <span class="text-accent">then making them fast.</span>
+                        </p>
+                        <div class="mt-6 max-w-2xl space-y-4 text-lg/8 text-muted">
+                            <p>
+                                I work alongside engineering teams to untangle legacy code, mentor developers and hire new colleagues. I
+                                help teams turn architectural decisions into automated checks and code review practices they can keep using
+                                after a project ends.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="overflow-hidden rounded-3xl border border-line bg-elevated shadow-xl shadow-black/30 transition duration-300 hover:-translate-y-1 hover:border-accent/40 print:break-inside-avoid"
+                    >
+                        <div class="flex border-b border-line font-mono text-xs print:hidden">
+                            <span class="border-b-2 border-accent px-4 py-3 text-ink">konstantinos.ts</span>
+                            <span class="px-4 py-3 text-muted">engineer.d.ts</span>
+                        </div>
+                        <div
+                            tabindex="0"
+                            role="region"
+                            aria-label="Code-style profile summary"
+                            class="flex overflow-x-auto py-5 font-mono text-[0.6875rem]/6 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:text-[0.8125rem]/7"
+                        >
+                            <ol
+                                class="shrink-0 pr-2 pl-3 text-right text-muted select-none sm:pr-4 sm:pl-5 print:hidden"
+                                aria-hidden="true"
+                            >
+                                <li>1</li>
+                                <li>2</li>
+                                <li>3</li>
+                                <li>4</li>
+                                <li>5</li>
+                                <li>6</li>
+                                <li>7</li>
+                                <li>8</li>
+                                <li>9</li>
+                                <li>10</li>
+                            </ol>
+                            <pre
+                                class="pr-3 text-ink sm:pr-5 print:pl-4"
+                            ><code><span class="text-keyword">export const</span> konstantinos = {
+  role: <span class="text-string">'Software architect'</span>,
+  experience: <span class="text-string">'10+ years'</span>,
+  focus: [<span class="text-string">'Angular'</span>, <span class="text-string">'TypeScript'</span>, <span class="text-string">'Nx'</span>],
+  upgraded: { from: <span class="text-accent">6</span>, to: <span class="text-accent">21</span> },
+  basedIn: <span class="text-string">'Athens, Greece'</span>,
+  education: [<span class="text-string">'MSc, LSE'</span>, <span class="text-string">'BSc, Liverpool'</span>],
+  speaks: [<span class="text-string">'el'</span>, <span class="text-string">'en'</span>, <span class="text-string">'fr'</span>],
+} <span class="text-keyword">satisfies</span> <span class="text-accent">Engineer</span>;
+<span class="text-muted">// open to contract work via Quokka L.P.</span></code></pre>
+                        </div>
+                        <div
+                            class="flex items-center justify-between border-t border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
+                        >
+                            <span class="flex items-center gap-2"
+                                ><span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>0 problems</span
+                            >
+                            <span>TypeScript · UTF-8</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!-- ──────────────────────  Education & extras  ────────────────────── -->
-            <section id="education" aria-labelledby="education-heading" class="border-t border-line bg-surface py-16 md:py-24">
+            <section id="education" aria-labelledby="education-heading" class="border-t border-line bg-surface py-10 md:py-16">
                 <div class="mx-auto max-w-6xl px-5 md:px-8">
                     <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
                         <div>
@@ -1984,6 +1865,47 @@
                     </div>
 
                     <div class="mt-10 overflow-hidden rounded-3xl border border-line bg-surface print:break-inside-avoid">
+                        <div data-universities class="grid min-[681px]:grid-cols-2 border-b border-line">
+                            <div
+                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
+                            >
+                                <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
+                                    ><img
+                                        src="/images/education/liverpool.svg"
+                                        alt=""
+                                        class="object-contain w-[34px] h-[51px] md:w-[40px] md:h-[60px]"
+                                /></span>
+                                <div>
+                                    <a
+                                        href="https://www.liverpool.ac.uk/"
+                                        rel="noopener"
+                                        target="_blank"
+                                        class="inline-flex min-h-11 items-center py-1 font-semibold text-lg/6 tracking-tight underline decoration-accent/60 underline-offset-4 hover:text-accent"
+                                        ><span lang="en">University of Liverpool</span
+                                        ><span class="sr-only" data-copy="external"> (opens in a new tab)</span></a
+                                    >
+                                    <p lang="en" class="font-mono text-xs text-muted md:text-sm">2008 – 2011 · Liverpool</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-center gap-2 p-4 aria-current:bg-accent/5 md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
+                            >
+                                <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
+                                    ><img src="/images/education/lse.svg" alt="" class="object-contain size-[44px] md:size-[54px]"
+                                /></span>
+                                <div>
+                                    <a
+                                        href="https://www.lse.ac.uk/"
+                                        rel="noopener"
+                                        target="_blank"
+                                        class="inline-flex min-h-11 items-center py-1 font-semibold text-lg/6 tracking-tight underline decoration-accent/60 underline-offset-4 hover:text-accent"
+                                        ><span lang="en">London School of Economics and Political Science</span
+                                        ><span class="sr-only" data-copy="external"> (opens in a new tab)</span></a
+                                    >
+                                    <p lang="en" class="font-mono text-xs text-muted md:text-sm">2012 – 2013 · London</p>
+                                </div>
+                            </div>
+                        </div>
                         <div
                             class="relative grid bg-canvas bg-[radial-gradient(ellipse_at_18%_83%,#b4745629,transparent_42%),radial-gradient(ellipse_at_82%_75%,#717bc53d,transparent_46%),radial-gradient(var(--color-line)_1px,transparent_1px),linear-gradient(#101719_17%,#172431)] [background-size:auto,auto,19px_19px,auto] min-[681px]:grid-cols-2 print:bg-none"
                         >
@@ -2067,47 +1989,6 @@
                                 </div>
                             </div>
                         </div>
-                        <div data-universities aria-live="polite" class="border-t border-line">
-                            <div
-                                class="flex items-center gap-2 p-4 min-h-32 min-[390px]:min-h-28 md:min-h-[108px] md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
-                            >
-                                <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
-                                    ><img
-                                        src="/images/education/liverpool.svg"
-                                        alt=""
-                                        class="object-contain w-[34px] h-[51px] md:w-[40px] md:h-[60px]"
-                                /></span>
-                                <div>
-                                    <a
-                                        href="https://www.liverpool.ac.uk/"
-                                        rel="noopener"
-                                        target="_blank"
-                                        class="inline-flex min-h-11 items-center py-1 font-semibold text-lg/6 tracking-tight underline decoration-accent/60 underline-offset-4 hover:text-accent"
-                                        ><span lang="en">University of Liverpool</span
-                                        ><span class="sr-only" data-copy="external"> (opens in a new tab)</span></a
-                                    >
-                                    <p lang="en" class="font-mono text-xs text-muted md:text-sm">2008 – 2011 · Liverpool</p>
-                                </div>
-                            </div>
-                            <div
-                                class="flex items-center gap-2 p-4 min-h-32 min-[390px]:min-h-28 md:min-h-[108px] md:gap-4 md:px-6 print:flex! print:min-h-0! print:p-2"
-                            >
-                                <span aria-hidden="true" class="grid w-[44px] shrink-0 place-items-center md:w-[54px] print:hidden"
-                                    ><img src="/images/education/lse.svg" alt="" class="object-contain size-[44px] md:size-[54px]"
-                                /></span>
-                                <div>
-                                    <a
-                                        href="https://www.lse.ac.uk/"
-                                        rel="noopener"
-                                        target="_blank"
-                                        class="inline-flex min-h-11 items-center py-1 font-semibold text-lg/6 tracking-tight underline decoration-accent/60 underline-offset-4 hover:text-accent"
-                                        ><span lang="en">London School of Economics and Political Science</span
-                                        ><span class="sr-only" data-copy="external"> (opens in a new tab)</span></a
-                                    >
-                                    <p lang="en" class="font-mono text-xs text-muted md:text-sm">2012 – 2013 · London</p>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                     <div class="mt-5 grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
                         <div class="overflow-hidden rounded-3xl border border-line bg-surface pb-3 print:break-inside-avoid">
@@ -2115,7 +1996,7 @@
                                 class="flex flex-wrap justify-between gap-x-2 border-b border-line px-4 py-2.5 font-mono text-xs text-muted md:px-5 print:hidden"
                             >
                                 <span lang="en">i18n/locales.json</span
-                                ><span class="hidden text-accent" data-copy="switch">Switch language</span>
+                                ><span class="hidden text-accent" data-copy="switch">Translate education</span>
                             </div>
                             <h3 class="mx-5 mt-4 mb-2 text-2xl font-bold tracking-tight" data-copy="languages">Languages</h3>
                             <ul class="space-y-1 px-3">
@@ -2221,7 +2102,7 @@
             </section>
 
             <!-- ────────────────────────────  Contact  ─────────────────────────── -->
-            <section id="contact" aria-labelledby="contact-heading" class="px-3 py-16 md:py-24">
+            <section id="contact" aria-labelledby="contact-heading" class="px-3 py-10 md:py-16">
                 <div
                     class="relative isolate mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-line bg-surface shadow-xl shadow-black/30 print:shadow-none"
                 >
@@ -2267,23 +2148,11 @@
                                 Let's talk
                             </h2>
                             <p class="mt-6 max-w-2xl text-lg/8 text-pretty text-muted">
-                                If your team is wrestling with frontend performance, an aging Angular codebase, or an architecture that
-                                needs to scale, I can help on a contract basis through
-                                <a
-                                    class="font-medium whitespace-nowrap text-ink underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
-                                    href="https://quokka-dev.com/"
-                                    rel="noopener"
-                                    target="_blank"
-                                    >Quokka L.P.</a
-                                >
-                            </p>
-                            <p class="mt-4 max-w-2xl text-lg/8 text-pretty text-muted">
-                                I am always open to talking about new opportunities. If my own time is committed to another client, a
-                                colleague from my team at Quokka takes on the work, always with my supervision and support.
+                                Need help upgrading Angular, speeding up an application or planning your frontend architecture?
                             </p>
                             <a
                                 class="mt-8 inline-flex max-w-full items-center gap-3 rounded-full bg-accent px-6 py-3 font-semibold wrap-anywhere text-canvas transition hover:bg-accent-hover"
-                                href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry%20(contact)&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
+                                href="mailto:konstantinos.lianos@gmail.com?subject=Angular%20enquiry&amp;body=Angular%20version%3A%0AApp%20size%20and%20team%3A%0AMain%20problem%3A%0ADeadline%3A"
                             >
                                 <svg
                                     class="size-5 shrink-0"
@@ -2300,6 +2169,17 @@
                                 </svg>
                                 konstantinos.lianos@gmail.com
                             </a>
+                            <p class="mt-5 max-w-2xl text-muted">
+                                I take on contracts worldwide through
+                                <a
+                                    class="font-medium whitespace-nowrap text-ink underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
+                                    href="https://quokka-dev.com/"
+                                    rel="noopener"
+                                    target="_blank"
+                                    >Quokka L.P.</a
+                                >
+                                If I’m booked, a Quokka colleague can take on your project with my supervision and support.
+                            </p>
                         </div>
 
                         <!-- Other channels -->
