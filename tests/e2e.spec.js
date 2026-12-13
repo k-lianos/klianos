@@ -153,7 +153,6 @@ test('print: every work entry expanded and no text left invisible', async ({ pag
 // ── Tier 3: accessibility ─────────────────────────────────────────────────────
 
 // The reviewed exceptions in ACCESSIBILITY.md, each limited to one rule and the elements it names.
-const WATERMARKS = '#education span[aria-hidden="true"].select-none';
 const DISCLOSURE_SUMMARIES = '#work summary';
 const FOCUSABLE =
     'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), summary, [tabindex]:not([tabindex="-1"])';
@@ -165,8 +164,7 @@ async function axeViolations(page, scope) {
         scope === '#role-panel'
             ? [scan()]
             : [
-                  scan().disableRules(['color-contrast', 'label-content-name-mismatch']),
-                  scan().withRules(['color-contrast']).exclude(WATERMARKS),
+                  scan().disableRules(['label-content-name-mismatch']),
                   scan().withRules(['label-content-name-mismatch']).exclude(DISCLOSURE_SUMMARIES),
               ];
     const violations = [];
@@ -180,7 +178,7 @@ test.describe('accessibility', () => {
 
     for (const width of [320, 1280]) {
         test(`no axe violations at ${width}px with each work entry open`, async ({ page }) => {
-            test.slow(); // Three axe passes per disclosure, across nine entries.
+            test.slow(); // Two axe passes per disclosure, across nine entries.
             await page.route('**/assets/*.js', route => route.abort());
             await page.setViewportSize({ width, height: 800 });
             await page.goto('/');
@@ -292,4 +290,96 @@ test.describe('career map', () => {
         }
         await page.close();
     });
+});
+
+test.describe('education', () => {
+    test('print includes both universities regardless of selection', async ({ page }) => {
+        await page.goto('/#education');
+        await page.locator('[data-city=London]').click();
+        await page.emulateMedia({ media: 'print' });
+        await expect(page.locator('#education a:visible')).toHaveCount(2);
+        await expect(page.locator('[data-train]')).toBeHidden();
+    });
+    test('both university links and supporting lists work without JavaScript', async ({ browser }) => {
+        const page = await browser.newPage({ javaScriptEnabled: false });
+        await page.goto('/#education');
+        const section = page.locator('#education');
+        await expect(section.locator('a:visible')).toHaveCount(2);
+        await expect(section.locator('li:visible')).toHaveCount(6);
+        await expect(section.locator('[data-city]:visible')).toHaveCount(2);
+        await page.close();
+    });
+});
+
+for (const width of OVERFLOW_WIDTHS) {
+    test(`education selections preserve geometry and localize only their section at ${width}px`, async ({ page }) => {
+        await page.emulateMedia({ reducedMotion: 'reduce' });
+        await page.setViewportSize({ width, height: 900 });
+        await page.goto('/#education');
+        const section = page.locator('#education');
+        const [liverpool, london] = await section.locator('[data-city]').all();
+        const train = section.locator('[data-train] img');
+        const university = section.getByRole('link');
+        const outside = () => page.locator('header, #about, #expertise, #work, #contact, footer').allTextContents();
+        const original = await outside();
+        await expect(liverpool).toHaveAttribute('aria-pressed', 'true');
+        await expect(university).toHaveAttribute('href', 'https://www.liverpool.ac.uk/');
+        await expect(section.locator('[data-locale=en]')).toHaveAttribute('aria-pressed', 'true');
+        await page.evaluate(() => document.fonts.ready);
+        const box = () => section.locator('[data-universities]').evaluate(el => [el.offsetWidth, el.offsetHeight]);
+        const originalBox = await box();
+        const position = () =>
+            train.evaluate((el, vertical) => {
+                const rect = el.getBoundingClientRect(),
+                    scene = el.closest('[data-rail]').getBoundingClientRect();
+                return vertical ? (rect.y + rect.height / 2 - scene.y) / scene.height : (rect.x + rect.width / 2 - scene.x) / scene.width;
+            }, width < 681);
+        expect(await position()).toBeCloseTo(0.25);
+        await london.hover();
+        await london.focus();
+        await expect(liverpool).toHaveAttribute('aria-pressed', 'true');
+        await london.press('Enter');
+        expect(await position()).toBeCloseTo(0.75);
+        expect(await box()).toEqual(originalBox);
+        await expect(university).toHaveAttribute('href', 'https://www.lse.ac.uk/');
+        for (const [locale, heading] of [
+            ['el', 'Εκπαίδευση'],
+            ['fr', 'Formation'],
+            ['en', 'Education'],
+        ]) {
+            await section.locator('[data-locale=' + locale + ']').press('Space');
+            await expect(section).toHaveAttribute('lang', locale);
+            await expect(section.locator('h2')).toHaveText(heading);
+            await expect(london).toHaveAttribute('aria-pressed', 'true');
+            expect(await position()).toBeCloseTo(0.75);
+            expect(
+                await section.evaluate(el =>
+                    [...el.querySelectorAll('button, li')].every(node => node.scrollWidth <= node.clientWidth + 1),
+                ),
+            ).toBe(true);
+        }
+        expect(await outside()).toEqual(original);
+        await expect(page.locator('html')).toHaveAttribute('lang', 'en-US');
+        await liverpool.click();
+        expect(await position()).toBeCloseTo(0.25);
+        if (width === 320 || width === 1280) expect(await axeViolations(page, '#education')).toEqual([]);
+    });
+}
+
+test('the train travels only on a city change and medals stay still', async ({ page }) => {
+    await page.goto('/#education');
+    const section = page.locator('#education');
+    const train = section.locator('[data-train]');
+    for (const city of ['London', 'Liverpool']) {
+        await section.locator('[data-city=' + city + ']').click();
+        const motion = await train.evaluate(el => el.getAnimations().map(a => a.effect.getTiming().duration));
+        expect(motion).toEqual([1650]);
+        await train.evaluate(el => Promise.all(el.getAnimations().map(a => a.finished)));
+    }
+    await section.locator('[data-locale=el]').click();
+    expect(await train.evaluate(el => el.getAnimations().length)).toBe(0);
+    for (const medal of await section.locator('li img').all()) {
+        await medal.hover();
+        expect(await medal.evaluate(el => el.closest('li').getAnimations({ subtree: true }).length)).toBe(0);
+    }
 });

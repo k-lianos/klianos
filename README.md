@@ -6,9 +6,20 @@ Source for my personal site — a single page about my work as a software archit
 
 **Live at [klianos.com](https://klianos.com/)**
 
-Built with [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/). A small [vanilla JavaScript module](work.js) enhances the Experience disclosures into a filterable career map. All roles remain available without scripts. The sticky header, theming, and responsive
+Built with [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/). One dependency-free JavaScript bundle enhances [Experience](work.js) and [Education](education.js).
+The career map, city selection and Education translations are optional. Without scripts both university links and the full work history remain available. The sticky header, theming, and responsive
 layout are all Tailwind utility classes in `index.html`. The Tailwind entry point in `styles.css` builds into a separate,
 content-hashed stylesheet that browsers can cache.
+
+## Education
+
+The English text lives in `index.html`. Keys in `data-copy` map to Greek and French in `education.js`. City selection and language
+selection are independent. The second city's pressed state moves the train with a CSS transform, horizontally above 680px and
+vertically on smaller screens. Reduced motion skips the transition.
+
+The [journey artwork](images/education/) comes from the approved Academic Journey prototype. Its drawings are static SVGs.
+Each skyline has a second color state at `#lit`. Both images reference the same file and CSS fades the lit layer in on hover,
+keyboard focus or selection. The train, medals and university marks are small enough for Vite to inline in the production HTML.
 
 ## Discoverability
 
