@@ -2,7 +2,7 @@
 
 Konstantinos Lianos' personal site — a single page about him. Vite and Tailwind CSS, no JS framework. `index.html` at the repo root
 is the entry point and the only page. Styles use utility classes in `index.html`; `styles.css` contains the Tailwind imports,
-source configuration, theme tokens, and keyframes. No executable JavaScript ships.
+source configuration, theme tokens, and keyframes. Only the Experience map uses JavaScript.
 
 ## Skills
 
@@ -27,7 +27,7 @@ Vite compiles it into a separate, content-hashed stylesheet in `dist/assets/`:
 - **Animation is CSS only and must stop cleanly.** `<body>` turns off every animation under `motion-reduce:` and `print:`, so each
   element's resting state has to look right with no animation running; hide anything that doesn't (`motion-reduce:hidden`). Gate
   scroll-linked animation behind `supports-[animation-timeline:...]:`, since not every browser has scroll timelines.
-- **Only `index.html` is scanned for classes** (`source(none)` plus `@source`), so words in the Markdown docs don't generate CSS.
+- **Only `index.html` and `work.js` are scanned for classes** (`source(none)` plus `@source`), so words in the Markdown docs don't generate CSS.
   Add an `@source` line for any new file that contains classes.
 - **Older browsers degrade, they don't match.** Every Tailwind rule is inside `@layer`. `fallback.css`, imported from
   `styles.css`, gives browsers without cascade layers (Chrome < 99, Firefox < 97, Safari < 15.4) a styled, static layout. It is
@@ -53,7 +53,7 @@ selectors in `fallback.css` and its header comment. In particular:
 - New sections and components need an explicit fallback decision. Reuse an existing pattern or add minimal compatible
   styles; preserve readable content and usable controls without requiring identical decoration or animation.
 - Preserve the rules for `.hidden`, `.sr-only`, and `aria-hidden` together with their link exceptions. An `aria-hidden` icon
-  can be a link's only visible content. Check the header name, hero icon links, and duplicate work-entry content after edits.
+  can be a link's only visible content. Check the header name, hero icon links, and native work entries after edits.
 
 Update affected fallback rules in the same change. Keep every rule inside `@supports not (all: revert-layer)` and follow the
 older-engine CSS constraints in the file header. Reuse inlined theme tokens; do not assume layered custom properties or the
@@ -69,16 +69,11 @@ The current-browser Playwright suite does not exercise this gate. `check-dist` c
 lowering, not fallback appearance or selector correctness. A green CI run alone does not validate the fallback. All browsers
 download the fallback in the shared stylesheet, so compare gzipped build sizes after substantial additions.
 
-## Hard constraint: no JavaScript
+## JavaScript budget
 
-The page ships no JavaScript and the budget is zero. Solve layout, theming, and state-driven styling with Tailwind. If CSS genuinely
-cannot do the job, say so and ask before adding a script. The navigation stays a plain row of links for this reason.
-
-The `<script>` in `index.html` is the `application/ld+json` block, which is inert data, not code.
-
-```sh
-npm run build && npm run check-dist   # fails on a JS bundle, any other <script>, an inline handler, or a javascript: URL
-```
+Only the Experience map in `work.js` may ship executable JavaScript. Keep it dependency-free, under 5 KB gzipped, and
+progressively enhance the native work history. Keep other interactions in HTML and CSS. JSON-LD remains inert data.
+`npm run build && npm run check-dist` enforces the module count and budget and rejects inline handlers and JavaScript URLs.
 
 ## Commands
 
@@ -111,7 +106,7 @@ Pull requests into `main` run the same workflow's `build` job (the build plus ev
 job. The `build` job is the required status check on `main`, so a failing build or check blocks the merge. Keep it in this one
 workflow rather than a separate CI file, so the PR check and the deploy gate can't drift apart.
 
-The site is served from the domain root, so `vite.config.mjs` sets no `base` path; it exists only to load the Tailwind plugin. `public/CNAME`
+The site is served from the domain root, so `vite.config.mjs` sets no `base` path; it loads Tailwind and configures the production build. `public/CNAME`
 (containing `klianos.com`) is what makes GitHub Pages honor the custom domain; because deploys go through the Actions artifact
 workflow rather than a branch GitHub manages itself, that file has to ship in every build, which is why it lives in `public/`
 alongside the other verbatim-copied assets rather than being set only via the repo's Pages dashboard setting.

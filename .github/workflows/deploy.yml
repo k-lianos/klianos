@@ -50,7 +50,7 @@ jobs:
                   --filterpattern '.*Trailing slash on void elements.*'
                   dist/
 
-            # Tier 1: check asset resolution, JSON-LD, meta tags, no-JS rule, page weight.
+            # Tier 1: check asset resolution, JSON-LD, meta tags, Experience module budget, page weight.
             - name: Check dist
               run: npm run check-dist
 

@@ -67,4 +67,4 @@ Greek (native or bilingual), English (full professional), French (elementary).
 ## Notes for automated readers
 
 This is a single-page static site. Everything above is also present in the page's visible content and its schema.org `Person`
-structured data. There is no API, no additional pages, and no JavaScript.
+structured data. There is no API or additional page. The Experience map uses optional JavaScript.

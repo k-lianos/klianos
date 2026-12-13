@@ -6,7 +6,7 @@ Source for my personal site — a single page about my work as a software archit
 
 **Live at [klianos.com](https://klianos.com/)**
 
-Built with [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/). **No JavaScript ships.** The sticky header, theming, and responsive
+Built with [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/). A small [vanilla JavaScript module](work.js) enhances the Experience disclosures into a filterable career map. All roles remain available without scripts. The sticky header, theming, and responsive
 layout are all Tailwind utility classes in `index.html`. The Tailwind entry point in `styles.css` builds into a separate,
 content-hashed stylesheet that browsers can cache.
 

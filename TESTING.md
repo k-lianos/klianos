@@ -13,17 +13,19 @@ Every bug this site has actually had was geometry, build output, or browser beha
 | Sticky header flung off-screen when the drawer opened          | `813850d`                              |
 | Mobile panel overhung the viewport, causing sideways scrolling | `afb8021`                              |
 | Desktop navigation vanished entirely                           | caught in development, never committed |
+| Map previews interfered with accessible button names           | caught by axe during development       |
+| Restoring focus after closing the sheet covered the next node  | caught by the 320px interaction test   |
 | A wrong Vite `base` would 404 every asset                      | never shipped, but one line away       |
 
 Read those commits before rewriting this plan; the diffs explain the failures better than prose can, and they stay readable no
 matter how much the current code changes.
 
 The load-bearing conclusion: **a unit test would have caught none of them.** The drawer and its script have since been removed, and
-the page has no logic left to isolate. Spend the effort where the risk is — rendered geometry and the contents of `dist/`.
+the Experience map is tested through its browser interactions. Spend the effort where the risk is — rendered geometry and the contents of `dist/`.
 
 ## Assumptions, and when to revisit
 
-This plan is shaped by the site being: **one page, no forms, no user input, no API or data source, no scripts, deployed to a
+This plan is shaped by the site being: **one page, no forms, no user input, no API or data source, one optional Experience module, deployed to a
 static host.**
 
 If any of those stops being true, the plan needs **rethinking rather than extending**:
@@ -46,15 +48,15 @@ A plain Node script over `dist/`. No browser, runs in under a second.
 - The JSON-LD block parses, and has `@type`, `name`, `url`
 - `sitemap.xml` and `favicon.svg` are well-formed XML
 - Required meta present: `canonical`, `og:image`, `og:title`, `description`
-- No executable JavaScript: no bundle, and in `index.html` and `404.html` no script but the JSON-LD block, no inline event
-  handlers, no `javascript:` URLs — this is the "no JavaScript" rule in `AGENTS.md`, enforced instead of merely written down
+- One external module on the home page under 5 KB gzipped, no executable scripts on the 404 page, no inline event
+  handlers or `javascript:` URLs
 - The built CSS has no range media queries (`width>=…`), and the no-`@layer` fallback is still inside its
   `@supports not (all:revert-layer)` gate; together, these keep the older-browser fallbacks from silently disappearing
 - `index.html` stays under a stated ceiling (Lighthouse budgets the total transfer size; see Tier 3)
 
 Cheapest possible protection against a broken `base`, which would silently break every asset on the live site while the build
 still reports success. The W3C Nu checker in CI already enforces well-formed HTML on every PR; Tier 1 adds the
-asset-resolution, JSON-LD content, and no-JavaScript checks that the validator does not cover.
+asset-resolution, JSON-LD content, and script checks that the validator does not cover.
 
 ### 2. A small Playwright spec — best coverage of real bugs
 
@@ -64,6 +66,7 @@ One small file, mapping directly onto the failures above.
 - **Header stays put**: scroll down, assert the header's box is still at the top of the viewport and its links are hit-testable
 - Every nav link is fully visible at 360 and wider
 - **Anchor scroll offset**: click each nav link; the target section heading is fully below the sticky header, not occluded by it
+- **Experience map**: check filters, previews, role navigation, tags, responsive connections, dialog focus, and the script-free history.
 - **Work entries keep their content**: open each work-history entry at 320 px; nothing in its expanded content extends past the
   entry's edges. Entries clip their content for the open/close animation, so page-level overflow can't see this
 - **Reduced motion**: with `reducedMotion: 'reduce'`, at 320 and 1280 px no text is left invisible (opacity 0 or
