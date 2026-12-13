@@ -1,6 +1,7 @@
 @import '@fontsource-variable/commissioner';
 @import 'tailwindcss' source(none);
 @source './index.html';
+@source './work.js';
 @import './fallback.css';
 
 @theme {
@@ -16,6 +17,30 @@
     --color-keyword: #c4b5fd;
     --color-string: #fcd38d;
 
+    /* Career map icons */
+    --color-work-vimachem: #43dfc6;
+    --color-work-keyes: #bb9cff;
+    --color-work-blueground: #75baff;
+    --color-work-singularlogic: #ff8391;
+    --color-work-circana: #ffbf69;
+    --color-work-cognity: #77b6ff;
+    --color-work-army: #8dd4af;
+    --color-work-holic: #b99cff;
+    --color-work-aleyu: #f4aa76;
+
+    --animate-float: float 3s ease-in-out infinite alternate;
+    --animate-select: select-role 0.22s ease-out;
+    @keyframes float {
+        to {
+            transform: translateY(-5px);
+        }
+    }
+    @keyframes select-role {
+        from {
+            opacity: 0.55;
+            transform: translateY(0.35rem);
+        }
+    }
     --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
     --animate-edge: edge 6s linear infinite;
     --animate-drift: drift 16s ease-in-out infinite alternate;

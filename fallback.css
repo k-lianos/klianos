@@ -2,7 +2,7 @@
  * Fallback design for browsers without cascade layers (Chrome < 99, Firefox < 97, Safari < 15.4).
  *
  * Every Tailwind rule lives inside @layer, which those browsers drop whole, so without this file they render raw HTML with
- * full-size SVGs and both the mobile and desktop copies of the work entries. These rules give them a designed, still version of
+ * full-size SVGs and duplicate content. These rules give them a designed, still version of
  * the site: the same charcoal and teal palette, Commissioner with mono labels, cards with title bars, a single column on phones
  * and a two-column hero and About from 60em. Nothing animates and nothing decorative is drawn.
  *
@@ -129,7 +129,7 @@
     /* ─────────────────── Decoration, duplicates, a11y ─────────────────── */
 
     /* Decoration (gutters, glows, the portrait ring, the service illustrations, meters), desktop-only copies, and the
-       print-only phone number. The mobile copy of each work entry stays. */
+       print-only phone number. */
     [aria-hidden='true'],
     .hidden {
         display: none !important;
@@ -687,11 +687,6 @@
         list-style: none;
     }
 
-    #work .rounded-3xl > p.font-mono {
-        padding-bottom: 0;
-        color: --theme(--color-muted inline);
-    }
-
     #work details {
         border-top: 1px solid --theme(--color-line inline);
     }
@@ -740,12 +735,8 @@
         letter-spacing: 0;
     }
 
-    #work summary h3 > span > span {
+    #work summary h3 > span {
         display: block;
-    }
-
-    #work summary h3 > span > span > span + span {
-        margin-left: 0.375rem;
     }
 
     #work summary [id$='-company'] {
@@ -765,10 +756,6 @@
         padding: 0 1.25rem 1.25rem;
     }
 
-    #work details > div > div {
-        padding-top: 1rem;
-    }
-
     #work details > div p {
         margin-bottom: 0.75rem;
         color: --theme(--color-muted inline);
@@ -776,7 +763,7 @@
     }
 
     #work details > div ul {
-        margin: 0.5rem 0 0;
+        margin: 0.5rem 0 1rem;
         padding: 0;
         list-style: none;
     }

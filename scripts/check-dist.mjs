@@ -3,6 +3,7 @@
  * Run after `npm run build`. No browser needed; exits non-zero on any failure.
  */
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { join } from 'node:path';
 
 const dist = new URL('../dist/', import.meta.url).pathname;
@@ -85,31 +86,39 @@ for (const [name, re] of metaChecks) {
     else fail(`meta missing: ${name}`);
 }
 
-// No executable JavaScript ships: no bundle, and no script in either page except the JSON-LD data block, no inline event
-// handlers, and no javascript: URLs.
-const jsFiles = readdirSync(join(dist, 'assets')).filter(f => f.endsWith('.js'));
-if (jsFiles.length === 0) pass('no JS bundle in dist/assets/');
-else fail(`JS bundle found: ${jsFiles.join(', ')}`);
+// Only the Experience entry may ship. Keep the budget on the compressed production output.
+const jsFiles = readdirSync(join(dist, 'assets')).filter(f => /\.[cm]?js$/.test(f));
+if (jsFiles.length !== 1) fail(`Expected one Experience bundle, got ${jsFiles.length}`);
+else {
+    const js = readFileSync(join(dist, 'assets', jsFiles[0]));
+    const bytes = gzipSync(js).length;
+    if (bytes < 5000) pass(`Experience module: ${js.length} bytes, ${bytes} gzip`);
+    else fail(`Experience module: ${bytes} bytes gzip exceeds budget`);
+}
 
 // Quoted attribute values may contain ">" (Tailwind variants such as [&>svg]), so match tags attribute by attribute.
 const TAG = /<([a-z][\w-]*)((?:\s+[^\s"'>/=]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+))?)*)\s*\/?>/gi;
 const ATTRIBUTE = /([^\s"'>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g;
 for (const page of ['index.html', '404.html']) {
     const scripts = [];
+    let modules = 0;
     for (const [, tag, attrs] of readFileSync(join(dist, page), 'utf8').matchAll(TAG)) {
         const attributes = [...attrs.matchAll(ATTRIBUTE)].map(([, name, ...values]) => [
             name.toLowerCase(),
             values.find(v => v !== undefined) ?? '',
         ]);
         if (tag.toLowerCase() === 'script' && !attributes.some(([name, value]) => name === 'type' && value === 'application/ld+json')) {
-            scripts.push('<script> that is not JSON-LD');
+            const { type, src } = Object.fromEntries(attributes);
+            if (type === 'module' && src === '/assets/' + jsFiles[0]) modules++;
+            else scripts.push('unexpected script');
         }
         for (const [name, value] of attributes) {
             if (name.startsWith('on')) scripts.push(`<${tag} ${name}> event handler`);
             if (/^\s*javascript:/i.test(value)) scripts.push(`<${tag} ${name}="javascript:...">`);
         }
     }
-    if (scripts.length === 0) pass(`${page}: no executable script`);
+    if (modules !== (page === 'index.html' ? 1 : 0)) scripts.push('unexpected module count');
+    if (scripts.length === 0) pass(`${page}: script policy`);
     else for (const script of scripts) fail(`${page}: ${script}`);
 }
 
