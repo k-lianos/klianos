@@ -31,16 +31,17 @@ test('sticky header stays at top after scrolling', async ({ page }) => {
     }
 });
 
-test('all nav links fully visible at 360px', async ({ page }) => {
-    await page.setViewportSize({ width: 360, height: 800 });
+test('all nav links fully visible at 320px', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 800 });
     await page.goto('/');
+    expect(await page.locator('nav').evaluate(nav => nav.scrollWidth <= nav.clientWidth)).toBe(true);
     for (const href of NAV_HREFS) {
         const link = page.locator(`header nav a[href="${href}"]`);
         await expect(link).toBeVisible();
         const box = await link.boundingBox();
         // Link must be fully inside the viewport width.
         expect(box.x, `${href} link starts off-screen`).toBeGreaterThanOrEqual(0);
-        expect(box.x + box.width, `${href} link overflows viewport`).toBeLessThanOrEqual(360 + 1);
+        expect(box.x + box.width, `${href} link overflows viewport`).toBeLessThanOrEqual(320 + 1);
     }
 });
 
@@ -204,17 +205,18 @@ test.describe('accessibility', () => {
 test.describe('career map', () => {
     test.use({ reducedMotion: 'reduce' });
 
-    test('keyboard previews, filtered navigation and tag exploration keep the map in place', async ({ page }) => {
+    test('keyboard previews and role navigation keep the map in place', async ({ page }) => {
         await page.goto('/#work');
         const board = page.getByRole('group', { name: 'Career map' });
         const nodes = board.getByRole('button');
-        const filters = page.getByRole('group', { name: 'Filter roles' });
         const panel = page.locator('#role-panel');
         const selected = board.locator('[aria-pressed=true]');
         await expect(nodes).toHaveCount(9);
         await expect(selected).toContainText('Vimachem');
         await expect(board.locator('svg > path[pathLength]')).toHaveCount(8);
-        await nodes.nth(1).focus();
+        await nodes.first().focus();
+        await page.keyboard.press('Tab');
+        await expect(nodes.nth(1)).toBeFocused();
         await expect(nodes.nth(1)).toHaveAccessibleDescription(/Software Architect.*IndexedDB/);
         await expect(board.getByText(/IndexedDB/)).toBeVisible();
         await page.keyboard.press('Escape');
@@ -223,23 +225,16 @@ test.describe('career map', () => {
         await expect(panel).toContainText('Senior Software Engineer, 2019–2022');
         const geometry = () => board.evaluate(el => [el.offsetTop, el.offsetWidth, el.offsetHeight]);
         const box = await geometry();
-        await filters.getByText('Angular').click();
-        await expect(page.locator('#role-count')).toHaveText('2 roles');
-        await expect(board.locator('svg > path[pathLength]')).toHaveCount(1);
         const scroll = await page.evaluate(() => window.scrollY);
         await panel.getByLabel('Next role').click();
         expect(await page.evaluate(() => window.scrollY)).toBe(scroll);
-        await expect(selected).toContainText('SingularLogic');
-        await expect(panel).toContainText('Role 2 / 2');
+        await expect(selected).toContainText('Blueground');
+        await expect(panel).toContainText('Role 3 / 9');
         await panel.getByLabel('Previous role').click();
         await expect(panel).toContainText('KEYES');
-        await panel.getByText('IndexedDB', { exact: true }).click();
-        await expect(filters.getByText('IndexedDB')).toHaveAttribute('aria-pressed', 'true');
-        await expect(panel.getByLabel('Next role')).toBeDisabled();
-        await filters.getByText('Backend').click();
-        await expect(selected).toContainText('Blueground');
-        await panel.getByText('JavaScript', { exact: true }).click();
-        await expect(page.locator('#role-count')).toHaveText('3 roles');
+        await expect(panel.getByText('IndexedDB', { exact: true })).toBeVisible();
+        await expect(panel.locator('article button')).toHaveCount(0);
+        await panel.getByLabel('Previous role').click();
         await panel.getByLabel('Previous role').click();
         await expect(selected).toContainText('ALEYU');
         await expect(panel.getByRole('link')).toHaveAttribute(
@@ -247,6 +242,11 @@ test.describe('career map', () => {
             await page.locator('#work-history details').last().locator('a').getAttribute('href'),
         );
         expect(await geometry()).toEqual(box);
+        await page.getByRole('button', { name: 'Timeline' }).click();
+        await expect(board).toBeHidden();
+        await expect(page.locator('#work-history summary:visible')).toHaveCount(9);
+        await page.getByRole('button', { name: 'Interactive map' }).click();
+        await expect(selected).toContainText('ALEYU');
         expect(await board.evaluate(el => el.getAnimations({ subtree: true }).length)).toBe(0);
     });
 
@@ -257,6 +257,8 @@ test.describe('career map', () => {
             await page.goto('/#work');
             expect(await axeViolations(page)).toEqual([]);
             const panel = page.locator('#role-panel');
+            await expect(page.getByRole('button', { name: 'Interactive map' })).toHaveAttribute('aria-pressed', 'true');
+            await expect(page.locator('#work-history')).toBeHidden();
             const board = page.getByRole('group', { name: 'Career map' });
             const first = board.getByRole('button').first();
             await first.click();
@@ -271,9 +273,10 @@ test.describe('career map', () => {
                 await expect(first).toBeFocused();
                 await expect(board.getByText(/Frontend architecture · Build tooling/)).toBeHidden();
                 await board.getByRole('button').nth(1).click();
-                await panel.getByText('Angular 6 → 21', { exact: true }).click();
+                await expect(panel.getByText('Angular 6 → 21', { exact: true })).toBeVisible();
+                await panel.getByLabel('Close role details').click();
                 await expect(page.getByRole('dialog')).toBeHidden();
-                await expect(page.getByRole('button', { name: 'Angular', exact: true })).toBeFocused();
+                await expect(board.getByRole('button').nth(1)).toBeFocused();
             }
         });
     }
@@ -319,7 +322,8 @@ for (const width of OVERFLOW_WIDTHS) {
         const section = page.locator('#education');
         const [liverpool, london] = await section.locator('[data-city]').all();
         const train = section.locator('[data-train] img');
-        const university = section.getByRole('link');
+        const university = section.locator('[aria-current=true] a');
+        await expect(section.locator('a:visible')).toHaveCount(2);
         const outside = () => page.locator('header, #about, #expertise, #work, #contact, footer').allTextContents();
         const original = await outside();
         await expect(liverpool).toHaveAttribute('aria-pressed', 'true');
@@ -342,6 +346,7 @@ for (const width of OVERFLOW_WIDTHS) {
         expect(await position()).toBeCloseTo(0.75);
         expect(await box()).toEqual(originalBox);
         await expect(university).toHaveAttribute('href', 'https://www.lse.ac.uk/');
+        await expect(section.locator('a:visible')).toHaveCount(2);
         for (const [locale, heading] of [
             ['el', 'Εκπαίδευση'],
             ['fr', 'Formation'],

@@ -12,6 +12,7 @@ Every bug this site has actually had was geometry, build output, or browser beha
 | -------------------------------------------------------------- | ----------------------------------------------------- |
 | Sticky header flung off-screen when the drawer opened          | `813850d`                                             |
 | Mobile panel overhung the viewport, causing sideways scrolling | `afb8021`                                             |
+| Contact clipped inside the navigation at 320px                 | caught during redesign review                         |
 | Desktop navigation vanished entirely                           | caught in development, never committed                |
 | Map previews interfered with accessible button names           | caught by axe during development                      |
 | Restoring focus after closing the sheet covered the next node  | caught by the 320px interaction test                  |
@@ -65,9 +66,9 @@ One small file, mapping directly onto the failures above.
 
 - **No horizontal overflow**: `scrollWidth <= clientWidth` at 320, 390, 768, 1280
 - **Header stays put**: scroll down, assert the header's box is still at the top of the viewport and its links are hit-testable
-- Every nav link is fully visible at 360 and wider
+- Every nav link is fully visible at 320 and wider
 - **Anchor scroll offset**: click each nav link; the target section heading is fully below the sticky header, not occluded by it
-- **Experience map**: check filters, previews, role navigation, tags, responsive connections, dialog focus, and the script-free history.
+- **Experience map**: check previews, role navigation, timeline switching, responsive connections, dialog focus, and the script-free history.
 - **Education** checks selection, travel in both directions, local translations, responsive geometry, static medals, keyboard access, reduced motion and both university links in print and without JavaScript.
 - **Work entries keep their content**: open each work-history entry at 320 px; nothing in its expanded content extends past the
   entry's edges. Entries clip their content for the open/close animation, so page-level overflow can't see this
