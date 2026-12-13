@@ -4,3 +4,7 @@ dist
 test-results
 playwright-report
 .lighthouseci
+
+# Local agent state; only the skills symlink is shared
+.claude/*
+!.claude/skills
