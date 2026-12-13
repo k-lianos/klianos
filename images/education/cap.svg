@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#a6c8c8" width="84" height="98" viewBox="-46 -61 92 110" stroke="currentColor" fill="none"><defs><path id="tick" d="M0-39v3"/><path id="leaf" d="M-26 0q-6-5-3-9q4 4 3 9M-26 0q0-7 5-8q0 5-5 8" fill="currentColor" stroke="none"/></defs><path d="M-25-58H-5L6-33H-14ZM25-58H5L-6-33H14Z" fill="#235854"/><circle cx="0" cy="0" r="39" fill="#101e23"/><circle cx="0" cy="0" r="36"/><circle cx="0" cy="0" r="31" stroke-dasharray="1 3"/><g transform="rotate(0)"><use href="#tick"/></g>
+<g transform="rotate(15)"><use href="#tick"/></g>
+<g transform="rotate(30)"><use href="#tick"/></g>
+<g transform="rotate(45)"><use href="#tick"/></g>
+<g transform="rotate(60)"><use href="#tick"/></g>
+<g transform="rotate(75)"><use href="#tick"/></g>
+<g transform="rotate(90)"><use href="#tick"/></g>
+<g transform="rotate(105)"><use href="#tick"/></g>
+<g transform="rotate(120)"><use href="#tick"/></g>
+<g transform="rotate(135)"><use href="#tick"/></g>
+<g transform="rotate(150)"><use href="#tick"/></g>
+<g transform="rotate(165)"><use href="#tick"/></g>
+<g transform="rotate(180)"><use href="#tick"/></g>
+<g transform="rotate(195)"><use href="#tick"/></g>
+<g transform="rotate(210)"><use href="#tick"/></g>
+<g transform="rotate(225)"><use href="#tick"/></g>
+<g transform="rotate(240)"><use href="#tick"/></g>
+<g transform="rotate(255)"><use href="#tick"/></g>
+<g transform="rotate(270)"><use href="#tick"/></g>
+<g transform="rotate(285)"><use href="#tick"/></g>
+<g transform="rotate(300)"><use href="#tick"/></g>
+<g transform="rotate(315)"><use href="#tick"/></g>
+<g transform="rotate(330)"><use href="#tick"/></g>
+<g transform="rotate(345)"><use href="#tick"/></g>
+<g stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-20-5L0-15 20-5 0 5ZM-12 0V10Q0 19 12 10V0M19-4V10"/></g>
+<g transform="scale(1 1)"><path d="M0 29Q-30 23-25-6"/><g transform="rotate(0)"><use href="#leaf"/></g>
+<g transform="rotate(-13)"><use href="#leaf"/></g>
+<g transform="rotate(-26)"><use href="#leaf"/></g>
+<g transform="rotate(-39)"><use href="#leaf"/></g>
+<g transform="rotate(-52)"><use href="#leaf"/></g>
+<g transform="rotate(-65)"><use href="#leaf"/></g>
+</g>
+<g transform="scale(-1 1)"><path d="M0 29Q-30 23-25-6"/><g transform="rotate(0)"><use href="#leaf"/></g>
+<g transform="rotate(-13)"><use href="#leaf"/></g>
+<g transform="rotate(-26)"><use href="#leaf"/></g>
+<g transform="rotate(-39)"><use href="#leaf"/></g>
+<g transform="rotate(-52)"><use href="#leaf"/></g>
+<g transform="rotate(-65)"><use href="#leaf"/></g>
+</g>
+</svg>

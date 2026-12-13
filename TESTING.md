@@ -8,14 +8,15 @@
 
 Every bug this site has actually had was geometry, build output, or browser behavior. None was a logic bug.
 
-| What broke                                                     | Where                                  |
-| -------------------------------------------------------------- | -------------------------------------- |
-| Sticky header flung off-screen when the drawer opened          | `813850d`                              |
-| Mobile panel overhung the viewport, causing sideways scrolling | `afb8021`                              |
-| Desktop navigation vanished entirely                           | caught in development, never committed |
-| Map previews interfered with accessible button names           | caught by axe during development       |
-| Restoring focus after closing the sheet covered the next node  | caught by the 320px interaction test   |
-| A wrong Vite `base` would 404 every asset                      | never shipped, but one line away       |
+| What broke                                                     | Where                                                 |
+| -------------------------------------------------------------- | ----------------------------------------------------- |
+| Sticky header flung off-screen when the drawer opened          | `813850d`                                             |
+| Mobile panel overhung the viewport, causing sideways scrolling | `afb8021`                                             |
+| Desktop navigation vanished entirely                           | caught in development, never committed                |
+| Map previews interfered with accessible button names           | caught by axe during development                      |
+| Restoring focus after closing the sheet covered the next node  | caught by the 320px interaction test                  |
+| Only the selected university printed                           | caught by the Education print test during development |
+| A wrong Vite `base` would 404 every asset                      | never shipped, but one line away                      |
 
 Read those commits before rewriting this plan; the diffs explain the failures better than prose can, and they stay readable no
 matter how much the current code changes.
@@ -25,7 +26,7 @@ the Experience map is tested through its browser interactions. Spend the effort 
 
 ## Assumptions, and when to revisit
 
-This plan is shaped by the site being: **one page, no forms, no user input, no API or data source, one optional Experience module, deployed to a
+This plan is shaped by the site being: **one page, no forms, no user input, no API or data source, one optional bundle for Experience and Education, deployed to a
 static host.**
 
 If any of those stops being true, the plan needs **rethinking rather than extending**:
@@ -67,6 +68,7 @@ One small file, mapping directly onto the failures above.
 - Every nav link is fully visible at 360 and wider
 - **Anchor scroll offset**: click each nav link; the target section heading is fully below the sticky header, not occluded by it
 - **Experience map**: check filters, previews, role navigation, tags, responsive connections, dialog focus, and the script-free history.
+- **Education** checks selection, travel in both directions, local translations, responsive geometry, static medals, keyboard access, reduced motion and both university links in print and without JavaScript.
 - **Work entries keep their content**: open each work-history entry at 320 px; nothing in its expanded content extends past the
   entry's edges. Entries clip their content for the open/close animation, so page-level overflow can't see this
 - **Reduced motion**: with `reducedMotion: 'reduce'`, at 320 and 1280 px no text is left invisible (opacity 0 or

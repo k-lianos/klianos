@@ -18,8 +18,7 @@ Reviewed on 2026-11-06 against the production build. This is a verification reco
   informational notices about trailing slashes on void elements. Validating the CSS separately may still flag modern Tailwind
   syntax unsupported by the CSS validator; extraction does not change the CSS language features in use.
 - axe-core 4.14.0: WCAG 2 A/AA, 2.1 AA, 2.2 AA, and best-practice checks. All nine experience entries were tested open at both
-  320px and 1280px viewport widths (18 scans). No actionable automated violations remained after reviewing the decorative
-  contrast exceptions below. The default page was also scanned at 390px.
+  320px and 1280px viewport widths (18 scans). No actionable automated violations remained after review. The default page was also scanned at 390px.
 - Browser-driven keyboard checks covered the skip link, horizontal scrolling, Enter/Space disclosure activation, and exclusive
   expansion. Chromium's accessibility tree exposed nine named disclosure controls.
 - Forced-colors emulation confirmed visible disclosure focus outlines. Reduced-motion emulation confirmed no running animations
@@ -30,9 +29,9 @@ Reviewed on 2026-11-06 against the production build. This is a verification reco
 
 ## Reviewed exceptions and remaining manual checks
 
-The two oversized, faint degree watermarks are decorative duplicates of readable degree information. They are marked
-`aria-hidden="true"` and are not the source of any information. axe reports their low contrast; this is an intentional
-decorative-text exception, not an exemption for the actual degree labels. No accessibility rules are disabled in the site.
+The December 2026 Education redesign removed the decorative degree watermarks and their axe contrast exception.
+The city and language controls use native buttons with pressed states. The university details use a polite live region.
+Both universities appear in print and without JavaScript. The enhanced section is scanned separately at 320px and 1280px.
 
 Each experience disclosure is named by its company and role (`aria-labelledby` on the `<summary>`), not by its whole row.
 axe's `label-content-name-mismatch` check (WCAG 2.5.3 Label in Name) flags this, because the row also shows dates, a "Now"
@@ -41,7 +40,7 @@ nine controls, and the name still contains the company and role text a voice-con
 Level A, which the scan tags listed above did not include; it surfaced once the automated suite ran axe's default rule set.
 
 The Playwright suite (`tests/e2e.spec.js`) enforces this review on every pull request: axe runs at 320px and 1280px with each
-experience entry open, these two exceptions apply only to the watermarks and the experience summaries, and every other element
+experience entry open, the exception applies only to the experience summaries, and every other element
 must pass axe's default rules.
 
 axe also leaves some contrast checks for manual review where backgrounds or overlays prevent reliable measurement.

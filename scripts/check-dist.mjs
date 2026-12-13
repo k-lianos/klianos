@@ -86,14 +86,14 @@ for (const [name, re] of metaChecks) {
     else fail(`meta missing: ${name}`);
 }
 
-// Only the Experience entry may ship. Keep the budget on the compressed production output.
+// Experience and Education share one entry. Keep the budget on the compressed production output.
 const jsFiles = readdirSync(join(dist, 'assets')).filter(f => /\.[cm]?js$/.test(f));
-if (jsFiles.length !== 1) fail(`Expected one Experience bundle, got ${jsFiles.length}`);
+if (jsFiles.length !== 1) fail(`Expected one site bundle, got ${jsFiles.length}`);
 else {
     const js = readFileSync(join(dist, 'assets', jsFiles[0]));
     const bytes = gzipSync(js).length;
-    if (bytes < 5000) pass(`Experience module: ${js.length} bytes, ${bytes} gzip`);
-    else fail(`Experience module: ${bytes} bytes gzip exceeds budget`);
+    if (bytes < 5000) pass(`site module: ${js.length} bytes, ${bytes} gzip`);
+    else fail(`site module: ${bytes} bytes gzip exceeds budget`);
 }
 
 // Quoted attribute values may contain ">" (Tailwind variants such as [&>svg]), so match tags attribute by attribute.

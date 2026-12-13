@@ -770,94 +770,59 @@
 
     /* ─────────────────────── Education ─────────────────────── */
 
-    #education > div > div + div > ol {
-        margin: 0;
-        padding: 0;
-        list-style: none;
-    }
-
-    #education .rounded-3xl > div + div > div:first-of-type {
-        display: flex;
-        align-items: flex-start;
-        margin-bottom: 0.25rem;
-    }
-
-    #education .rounded-3xl > div + div > div:first-of-type > span {
-        width: 3.5rem;
-        margin-right: 1rem;
-        -webkit-flex-shrink: 0;
-        flex-shrink: 0;
-    }
-
-    #education .rounded-3xl > div + div > div:first-of-type img {
+    /* Both qualifications and links stay visible. The disabled controls read as ordinary text. */
+    #education button {
         display: block;
         width: 100%;
-        border-radius: 0.75rem;
-    }
-
-    #education .rounded-3xl h3 {
-        margin: 0.25rem 0 0;
-        font-size: 1.125rem;
-    }
-
-    #education .rounded-3xl h3 a {
-        color: --theme(--color-ink inline);
-    }
-
-    #education .rounded-3xl > div + div > .border-t {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: baseline;
-        margin-top: 1rem;
-        padding-top: 1rem;
-    }
-
-    /* Languages and Honors. */
-    #education .rounded-3xl > div > h3 {
-        margin: 0 0 1rem;
-        font-size: 1.375rem;
-    }
-
-    #education .rounded-3xl > div > ul {
-        margin: 0;
         padding: 0;
+        border: none;
+        background: none;
+        color: inherit;
+        font: inherit;
+        text-align: left;
+        opacity: 1;
+        -webkit-text-fill-color: currentColor;
+    }
+
+    #education [data-city] > span,
+    #education strong {
+        display: block;
+    }
+
+    #education strong {
+        color: --theme(--color-accent inline);
+        font-size: 1.25rem;
+    }
+
+    #education ul {
+        margin: 0;
         list-style: none;
     }
 
-    #education .rounded-3xl > div > ul > li {
-        margin-bottom: 0.75rem;
+    #education [data-city] + button,
+    #education [data-universities] > div + div,
+    #education li + li {
+        margin-top: 1rem;
     }
 
-    #education .rounded-3xl > div > ul > li > p {
-        display: flex;
-        align-items: baseline;
-        justify-content: space-between;
+    #education .rounded-3xl > [data-universities] {
+        display: block;
+        padding: 1.25rem;
     }
 
-    #education .rounded-3xl > div > ul > li > p > span + span {
-        margin-left: 1rem;
-        text-align: right;
+    #education [data-universities] a {
+        font-family: --theme(--font-sans inline);
+        font-size: 1.125rem;
+        font-weight: 600;
     }
 
-    #education .rounded-3xl > div > ul.divide-y > li {
-        display: flex;
-        align-items: baseline;
-        justify-content: space-between;
-        margin: 0;
-        padding: 0.625rem 0;
-        border-top: 1px solid --theme(--color-line inline);
+    #education li .tabular-nums,
+    #education [data-locale] > span:last-child {
+        display: block;
     }
 
-    #education .rounded-3xl > div > ul.divide-y > li:first-child {
-        padding-top: 0;
-        border-top: 0;
-    }
-
-    #education .rounded-3xl > div > p.border-t {
-        margin-top: 0.75rem;
-        padding-top: 0.75rem;
-        font-family: --theme(--font-mono inline);
-        font-size: 0.75rem;
+    #education .rounded-3xl > h3 {
+        padding-bottom: 0;
     }
 
     /* ─────────────────────── Contact ─────────────────────── */
@@ -1088,16 +1053,6 @@
         #expertise h4 + ul {
             margin-bottom: 1.75rem;
         }
-
-        #education > div > div + div > div {
-            display: flex;
-            justify-content: space-between;
-        }
-
-        #education > div > div + div > div > div {
-            width: -webkit-calc(50% - 0.5rem);
-            width: calc(50% - 0.5rem);
-        }
     }
 
     @media (min-width: 60em) {
@@ -1170,6 +1125,20 @@
     /* ─────────────────────── Print ─────────────────────── */
 
     @media print {
+        #education,
+        #education * {
+            background: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        #education .border-b {
+            display: none;
+        }
+
+        #education .rounded-3xl {
+            page-break-inside: avoid;
+        }
+
         html,
         body,
         header,
