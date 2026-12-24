@@ -20,7 +20,7 @@ links · link-list rows · disclosure (details) · code panel · bullets · foot
 ```
 
 Leave out `border-t border-line bg-surface` for a section that sits on canvas. Look at the neighbours. The order today is hero
-(canvas), about (band), expertise (band), work (canvas), education (band), and contact (canvas with a surface panel), so pick
+(canvas), about (band), expertise (band), experience (canvas, with education inside it), and contact (canvas with a surface panel), so pick
 whatever keeps neighbouring bands from blurring together. The fallback styles `main > section` and `main > section > div`
 generically, so keep that direct-child structure.
 
@@ -149,7 +149,7 @@ a long unbreakable string, add `max-w-full wrap-anywhere` and give the icon `shr
 
 ## Disclosure (expand and collapse without JS)
 
-Copy a work entry's `<details>` and `<summary>` class lists from `#work` exactly. They carry the height transition
+Copy a work entry's `<details>` and `<summary>` class lists from `#experience ol` exactly. They carry the height transition
 (`[interpolate-size:allow-keywords]`, `[&::details-content]:…`), reduced-motion overrides, print expansion, marker removal, and
 forced-colors focus. Key parts:
 

@@ -254,15 +254,10 @@
                             >
                         </li>
                         <li>
-                            <a class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3" href="#work"
-                                >work<span class="hidden text-muted sm:inline">.log</span></a
-                            >
-                        </li>
-                        <li>
                             <a
                                 class="block rounded-full px-1 py-2.5 text-muted transition hover:text-accent sm:px-1.5 lg:px-3"
-                                href="#education"
-                                >education<span class="hidden text-muted sm:inline">.md</span></a
+                                href="#experience"
+                                >work<span class="hidden text-muted sm:inline">.log</span></a
                             >
                         </li>
                         <li>
@@ -465,7 +460,7 @@
                                 >
                                 <a
                                     class="rounded-full border border-line px-5 py-3 font-mono text-sm text-ink transition hover:border-accent/60 hover:text-accent"
-                                    href="#work"
+                                    href="#experience"
                                     ><span class="text-accent">$</span> cat work.log</a
                                 >
                                 <div class="flex gap-1">
@@ -1198,434 +1193,247 @@
                 </div>
             </section>
 
-            <!-- ──────────────────────────  Experience  ────────────────────────── -->
-            <section id="work" aria-labelledby="work-heading" class="py-16 md:py-24">
-                <div class="mx-auto max-w-6xl px-3 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 px-3 md:px-0">
+            <!-- ──────────────────────  Experience & education  ────────────────────── -->
+            <section id="experience" aria-labelledby="experience-eyebrow experience-heading" class="py-16 md:py-24">
+                <div class="mx-auto max-w-6xl px-5 md:px-8">
+                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
                         <div>
-                            <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
-                                <svg
-                                    class="size-4"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="m4 17 6-6-6-6"></path>
-                                    <path d="M12 19h8"></path>
-                                </svg>
-                                work.log
-                            </p>
-                            <h2 id="work-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Experience</h2>
+                            <p id="experience-eyebrow" class="font-mono text-sm text-accent">04 · experience</p>
+                            <h2 id="experience-heading" class="mt-4 text-[2.875rem]/none font-extrabold tracking-tight md:text-6xl/none">
+                                Since 2010.
+                            </h2>
                         </div>
                         <p class="font-mono text-sm text-muted tabular-nums">2010 – Present · 9 roles</p>
                     </div>
 
-                    <!-- The history, read like a Git commit graph. Each role is still a native <details>; the shared name keeps one open at a time, no JavaScript. -->
-                    <div
-                        class="mt-8 overflow-hidden rounded-3xl border border-line bg-surface md:mt-12 print:overflow-visible print:border-0"
-                    >
-                        <div
-                            class="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5 font-mono text-xs text-muted md:px-6 print:hidden"
-                        >
-                            <span class="flex items-center gap-2">
-                                <svg
-                                    class="size-3.5 text-accent"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <circle cx="6" cy="6" r="2.5"></circle>
-                                    <circle cx="6" cy="18" r="2.5"></circle>
-                                    <circle cx="18" cy="8" r="2.5"></circle>
-                                    <path d="M6 8.5v7"></path>
-                                    <path d="M18 10.5c0 4-6 3-10.5 6"></path>
-                                </svg>
-                                main
-                            </span>
-                            <span>9 commits</span>
+                    <!-- Career bar, oldest first. Each flex-N is the role's length in months; Vimachem's was counted to December 2026. The axis uses the same scale. -->
+                    <div class="mt-8 font-mono text-[0.625rem] md:mt-14 md:text-xs print:hidden" aria-hidden="true">
+                        <div class="flex h-11 gap-[3px] md:h-14 md:gap-1">
+                            <span class="flex-8 min-w-0 rounded-lg bg-muted/30 text-ink"></span
+                            ><span class="flex-3 min-w-0 rounded-lg bg-muted/30 text-ink"></span
+                            ><span
+                                class="flex-24 min-w-0 rounded-lg flex items-center justify-center overflow-hidden whitespace-nowrap lg:justify-start lg:px-2.5 border border-dashed border-line text-muted"
+                                >MSc<span class="hidden lg:inline">, LSE</span></span
+                            ><span class="flex-9 min-w-0 rounded-lg bg-muted/30 text-ink"></span
+                            ><span class="flex-8 min-w-0 rounded-lg bg-muted/30 text-ink"></span
+                            ><span
+                                class="flex-23 min-w-0 rounded-lg flex items-center justify-center overflow-hidden whitespace-nowrap lg:justify-start lg:px-2.5 bg-muted/30 text-ink"
+                                ><span class="hidden lg:inline">Circana</span></span
+                            ><span class="flex-10 min-w-0 rounded-lg bg-muted/30 text-ink"></span
+                            ><span
+                                class="flex-21 min-w-0 rounded-lg flex items-center justify-center overflow-hidden whitespace-nowrap lg:justify-start lg:px-2.5 bg-muted/30 text-ink"
+                                ><span class="hidden lg:inline">Blueground</span></span
+                            ><span
+                                class="flex-75 min-w-0 rounded-lg flex items-center justify-center overflow-hidden whitespace-nowrap lg:justify-start lg:px-2.5 bg-accent font-bold text-canvas"
+                                >KEYES<span class="hidden whitespace-pre min-[24rem]:inline"> · 6 yrs 3 mos</span></span
+                            ><span
+                                class="flex-9 min-w-0 rounded-lg flex items-center justify-center overflow-hidden whitespace-nowrap lg:justify-start lg:px-2.5 bg-accent font-bold text-canvas"
+                                ><span class="hidden lg:inline">now</span></span
+                            >
                         </div>
-                        <p class="px-5 pt-5 font-mono text-sm text-muted md:px-6 md:pt-6 print:hidden">
-                            <span class="text-accent">~/klianos</span> <span aria-hidden="true">❯</span> git log --graph --career
-                        </p>
+                        <div class="mt-2 flex text-[0.6875rem] text-muted tabular-nums md:text-xs">
+                            <span class="flex-37 min-w-0">2010</span><span class="flex-46 min-w-0">2014</span
+                            ><span class="flex-48 min-w-0">2018</span><span class="flex-48 min-w-0">2022</span
+                            ><span class="flex-11 min-w-0 flex justify-end">2026</span>
+                        </div>
+                    </div>
 
-                        <ol class="px-0 py-3 md:px-2 md:py-4">
-                            <!-- 1 · Vimachem (current, open by default) -->
-                            <li class="group/row">
-                                <details
-                                    name="experience"
-                                    open
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                    <!-- Every role is a native <details>, no JavaScript. Company links sit outside the card summaries, so they are always reachable. -->
+                    <ul class="mt-8 grid gap-3 md:mt-12 md:gap-5 lg:grid-cols-12 lg:[&:has(>li:first-child_[open])]:items-start">
+                        <!-- KEYES -->
+                        <li
+                            class="group/row flex flex-col overflow-hidden rounded-3xl border border-line bg-surface transition-colors duration-300 hover:border-accent/40 lg:col-span-7 print:break-inside-avoid"
+                        >
+                            <details
+                                class="group [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible]"
+                            >
+                                <summary
+                                    aria-labelledby="experience-keyes-company experience-keyes-role"
+                                    class="block rounded-t-3xl px-6 pt-6 pb-3 md:px-9 md:pt-9 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                 >
-                                    <summary
-                                        aria-labelledby="experience-1-company experience-1-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                    <span class="flex flex-wrap justify-between gap-x-4 gap-y-1 font-mono text-xs text-muted tabular-nums"
+                                        ><span class="text-accent"><span aria-hidden="true">● </span>longest · 6 yrs 3 mos</span>
+                                        <span>Dec 2019 – Mar 2026</span></span
                                     >
-                                        <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
-                                            aria-labelledby="experience-1-company experience-1-role"
-                                        >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5">
-                                                    <span
-                                                        class="absolute inset-0 animate-ping rounded-full bg-accent/70 motion-reduce:hidden"
-                                                    ></span>
-                                                    <span class="absolute inset-0 rounded-full border-2 border-accent bg-accent"></span>
-                                                </span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2026" class="block text-3xl/8 font-bold tabular-nums text-accent"
-                                                    >2026</time
-                                                >
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Mar 2026 – Present</span
-                                                >
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Mar 2026 – Present</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-1-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        Vimachem — IIoT Pharma 4.0 AI Platform
-                                                    </span>
-                                                    <span
-                                                        class="rounded-full bg-accent/12 px-2 py-0.5 font-mono text-[0.6875rem]/4 font-semibold text-accent"
-                                                        >Now</span
-                                                    >
-                                                </span>
-                                                <span
-                                                    id="experience-1-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Senior Frontend Software Engineer<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
-                                                    ></span
-                                                >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Frontend architecture</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Build tooling</span
-                                                    >
-                                                </span>
-                                            </span>
-                                            <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
-                                                aria-hidden="true"
-                                                ><svg
-                                                    class="size-4"
-                                                    viewBox="0 0 24 24"
-                                                    fill="none"
-                                                    stroke="currentColor"
-                                                    stroke-width="2"
-                                                    stroke-linecap="round"
-                                                    stroke-linejoin="round"
-                                                >
-                                                    <polyline points="6 9 12 15 18 9"></polyline></svg
-                                            ></span>
-                                        </h3>
-                                    </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
+                                    <h3
+                                        class="mt-5 flex items-start justify-between gap-4 text-2xl/7 font-extrabold tracking-tight md:text-3xl/9"
                                     >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
+                                        <span id="experience-keyes-company" class="min-w-0 text-pretty">KEYES (formerly TRASYS Greece)</span
+                                        ><span
+                                            class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                            aria-hidden="true"
+                                            ><svg
+                                                class="size-4"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
                                             >
-                                                <p>Frontend architecture, build tooling, and delivery quality across the UI codebase.</p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Frontend architecture
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Build tooling
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.vimachem.com/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit Vimachem<span class="sr-only"> (opens in a new tab)</span></a
-                                                >
-                                            </p>
-                                        </div>
-                                    </div>
-                                </details>
-                            </li>
-
-                            <!-- 2 · KEYES -->
-                            <li class="group/row">
-                                <details
-                                    name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                                <polyline points="6 9 12 15 18 9"></polyline></svg
+                                        ></span>
+                                    </h3>
+                                    <span id="experience-keyes-role" class="mt-1.5 block text-lg/7 text-accent">Software Architect</span>
+                                    <span class="mt-3 block text-[0.9375rem]/6.5 text-muted md:text-base/7"
+                                        >Athens, Greece · Senior Software Engineer, 2019–2022</span
+                                    >
+                                </summary>
+                                <div
+                                    class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7 px-6 pb-3 md:px-9"
                                 >
-                                    <summary
-                                        aria-labelledby="experience-2-company experience-2-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                    <p>
+                                        Led UI development and optimization of IUCLID, a major distributed software system for the European
+                                        Chemicals Agency (ECHA) — owning Angular development, architectural decisions, and system
+                                        performance.
+                                    </p>
+                                    <p>
+                                        Drove the modernization end to end: migrated the end-to-end test suite from Protractor to
+                                        WebdriverIO, introduced Nrwl Nx with tags and module boundaries for better modularization, upgraded
+                                        the system from Angular 6 to 21, and replaced Karma/Jasmine with Jest for a significant gain in test
+                                        speed and reliability.
+                                    </p>
+                                    <p>
+                                        The core view of the app is a massive dynamically generated form built from backend JSON
+                                        configuration. To keep it smooth I implemented lazy loading for all controls, and leaned on advanced
+                                        graph manipulation and IndexedDB caching to make data access efficient.
+                                    </p>
+                                    <p>
+                                        Alongside the technical work I played a key role in hiring and mentoring new developers within a
+                                        two-week-sprint Agile setup backed by Jenkins CI.
+                                    </p>
+                                </div>
+                            </details>
+                            <ul class="flex flex-wrap gap-2 mt-3 px-6 md:px-9">
+                                <li class="rounded-md border border-accent text-accent px-2.5 py-1 font-mono text-xs">Angular 6 → 22</li>
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Nx</li>
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Jest</li>
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">WebdriverIO</li>
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">IndexedDB</li>
+                            </ul>
+                            <p class="mt-auto px-6 pt-3 pb-4 md:px-9 md:pb-6">
+                                <a
+                                    class="inline-flex min-h-11 items-center gap-1.5 font-mono text-sm text-muted transition hover:text-accent"
+                                    href="https://www.keyes.eu"
+                                    rel="noopener"
+                                    target="_blank"
+                                    >keyes.eu<span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a
+                                >
+                            </p>
+                        </li>
+                        <!-- Vimachem -->
+                        <li
+                            class="group/row flex flex-col overflow-hidden rounded-3xl border border-line bg-surface transition-colors duration-300 hover:border-accent/40 lg:col-span-5 print:break-inside-avoid"
+                        >
+                            <details
+                                open
+                                class="group [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible]"
+                            >
+                                <summary
+                                    aria-labelledby="experience-vimachem-company experience-vimachem-role"
+                                    class="block rounded-t-3xl px-6 pt-6 pb-3 md:px-9 md:pt-9 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
+                                >
+                                    <span class="flex flex-wrap justify-between gap-x-4 gap-y-1 font-mono text-xs text-muted tabular-nums"
+                                        ><span class="text-accent"><span aria-hidden="true">● </span>now</span>
+                                        <span>Mar 2026 – Present</span></span
                                     >
-                                        <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
-                                            aria-labelledby="experience-2-company experience-2-role"
-                                        >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2019" class="block text-3xl/8 font-bold tabular-nums text-ink">2019</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Dec 2019 – Mar 2026</span
-                                                >
-                                                <span class="block font-mono text-xs text-muted">6 yrs 3 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Dec 2019 – Mar 2026</span><span>· 6 yrs 3 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-2-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        KEYES (formerly TRASYS Greece)
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-2-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Software Architect<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
-                                                    ></span
-                                                >
-                                                <span class="hidden font-mono text-xs text-muted md:mt-1 md:block"
-                                                    ><span aria-hidden="true">↳ </span>Senior Software Engineer, 2019–2022</span
-                                                >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-accent/40 bg-accent/10 px-2 py-0.5 font-mono text-xs text-accent"
-                                                        >Angular 6 → 21</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Nx</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Jest</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >WebdriverIO</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >IndexedDB</span
-                                                    >
-                                                </span>
-                                            </span>
-                                            <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
-                                                aria-hidden="true"
-                                                ><svg
-                                                    class="size-4"
-                                                    viewBox="0 0 24 24"
-                                                    fill="none"
-                                                    stroke="currentColor"
-                                                    stroke-width="2"
-                                                    stroke-linecap="round"
-                                                    stroke-linejoin="round"
-                                                >
-                                                    <polyline points="6 9 12 15 18 9"></polyline></svg
-                                            ></span>
-                                        </h3>
-                                    </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
+                                    <h3
+                                        class="mt-5 flex items-start justify-between gap-4 text-2xl/7 font-extrabold tracking-tight md:text-3xl/9"
                                     >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">
-                                                Athens, Greece · Senior Software Engineer, 2019–2022
-                                            </p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
+                                        <span id="experience-vimachem-company" class="min-w-0 text-pretty"
+                                            >Vimachem — IIoT Pharma 4.0 AI Platform</span
+                                        ><span
+                                            class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                            aria-hidden="true"
+                                            ><svg
+                                                class="size-4"
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
                                             >
-                                                <p>
-                                                    Led UI development and optimization of IUCLID, a major distributed software system for
-                                                    the European Chemicals Agency (ECHA) — owning Angular development, architectural
-                                                    decisions, and system performance.
-                                                </p>
-                                                <p>
-                                                    Drove the modernization end to end: migrated the end-to-end test suite from Protractor
-                                                    to WebdriverIO, introduced Nrwl Nx with tags and module boundaries for better
-                                                    modularization, upgraded the system from Angular 6 to 21, and replaced Karma/Jasmine
-                                                    with Jest for a significant gain in test speed and reliability.
-                                                </p>
-                                                <p>
-                                                    The core view of the app is a massive dynamically generated form built from backend JSON
-                                                    configuration. To keep it smooth I implemented lazy loading for all controls, and leaned
-                                                    on advanced graph manipulation and IndexedDB caching to make data access efficient.
-                                                </p>
-                                                <p>
-                                                    Alongside the technical work I played a key role in hiring and mentoring new developers
-                                                    within a two-week-sprint Agile setup backed by Jenkins CI.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-accent/40 bg-accent/10 px-2 py-0.5 font-mono text-xs text-accent"
-                                                >
-                                                    Angular 6 → 21
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Nx
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Jest
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    WebdriverIO
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    IndexedDB
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.keyes.eu"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit KEYES (formerly TRASYS Greece)<span class="sr-only">
-                                                        (opens in a new tab)</span
-                                                    ></a
-                                                >
-                                            </p>
-                                        </div>
-                                    </div>
-                                </details>
-                            </li>
+                                                <polyline points="6 9 12 15 18 9"></polyline></svg
+                                        ></span>
+                                    </h3>
+                                    <span id="experience-vimachem-role" class="mt-1.5 block text-lg/7 text-accent"
+                                        >Senior Frontend Software Engineer</span
+                                    >
+                                    <span class="mt-3 block text-[0.9375rem]/6.5 text-muted md:text-base/7">Athens, Greece</span>
+                                </summary>
+                                <div
+                                    class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7 px-6 pb-3 md:px-9"
+                                >
+                                    <p>Frontend architecture, build tooling, and delivery quality across the UI codebase.</p>
+                                </div>
+                            </details>
+                            <ul class="flex flex-wrap gap-2 mt-3 px-6 md:px-9">
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                    Frontend architecture
+                                </li>
+                                <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Build tooling</li>
+                            </ul>
+                            <p class="mt-auto px-6 pt-3 pb-4 md:px-9 md:pb-6">
+                                <a
+                                    class="inline-flex min-h-11 items-center gap-1.5 font-mono text-sm text-muted transition hover:text-accent"
+                                    href="https://www.vimachem.com/"
+                                    rel="noopener"
+                                    target="_blank"
+                                    >vimachem.com<span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a
+                                >
+                            </p>
+                        </li>
+                    </ul>
 
-                            <!-- 3 · Blueground -->
-                            <li class="group/row">
+                    <!-- Earlier roles as a log; the shared name keeps one row open at a time. -->
+                    <div class="mt-3 overflow-hidden rounded-3xl border border-line md:mt-5 print:overflow-visible">
+                        <div
+                            class="flex items-center justify-between gap-3 border-b border-line px-5 py-3 font-mono text-xs whitespace-nowrap text-muted md:px-9 print:hidden"
+                        >
+                            <span
+                                ><span class="text-accent"
+                                    ><span class="hidden md:inline">~/klianos </span><span aria-hidden="true">❯</span></span
+                                >
+                                git log <span class="hidden md:inline">--career </span>--before=2019</span
+                            >
+                            <span>7 commits</span>
+                        </div>
+                        <ol class="divide-y divide-line">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-3-company experience-3-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-3-company experience-3-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2018" class="block text-3xl/8 font-bold tabular-nums text-ink">2018</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Mar 2018 – Dec 2019</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2018" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2018</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-3-company" class="block leading-snug font-semibold text-pretty"
+                                                    >Blueground</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">1 yr 9 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Mar 2018 – Dec 2019</span><span>· 1 yr 9 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-3-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        Blueground
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-3-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Software Engineer<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-3-role" class="lg:text-base/6">Software Engineer</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >1 yr 9 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Java</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >JavaScript</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Scrum</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Kanban</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -1640,130 +1448,70 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Hired as a Java engineer, then moved into a JavaScript architect role once my JS work
-                                                    became the more valuable contribution. Made the architectural and technology decisions
-                                                    behind a modernized frontend for internal business systems, and got involved in hiring
-                                                    and training junior team members under Scrum and Kanban.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Java
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    JavaScript
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Scrum
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Kanban
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.theblueground.com/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit Blueground<span class="sr-only"> (opens in a new tab)</span></a
-                                                >
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">Mar 2018 – Dec 2019 · Athens, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Hired as a Java engineer, then moved into a JavaScript architect role once my JS work became
+                                                the more valuable contribution. Made the architectural and technology decisions behind a
+                                                modernized frontend for internal business systems, and got involved in hiring and training
+                                                junior team members under Scrum and Kanban.
                                             </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Java</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                JavaScript
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Scrum</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Kanban</li>
+                                        </ul>
+                                        <p>
+                                            <a
+                                                class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
+                                                href="https://www.theblueground.com/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >Visit Blueground<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 4 · SingularLogic -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-4-company experience-4-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-4-company experience-4-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2017" class="block text-3xl/8 font-bold tabular-nums text-ink">2017</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >May 2017 – Mar 2018</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2017" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2017</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-4-company" class="block leading-snug font-semibold text-pretty"
+                                                    >SingularLogic</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">10 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>May 2017 – Mar 2018</span><span>· 10 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-4-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        SingularLogic
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-4-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Software Engineer<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-4-role" class="lg:text-base/6">Software Engineer</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >10 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Angular 4</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >TypeScript</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Webpack</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -1778,124 +1526,70 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Part of a newly formed team chartered to deliver fully web-based solutions with modern
-                                                    tooling. Worked daily in Angular 4 with TypeScript and Webpack, building enterprise
-                                                    systems for accounting and provisioning.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Angular 4
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    TypeScript
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Webpack
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://portal.singularlogic.eu/en"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit SingularLogic<span class="sr-only"> (opens in a new tab)</span></a
-                                                >
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">May 2017 – Mar 2018 · Athens, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Part of a newly formed team chartered to deliver fully web-based solutions with modern
+                                                tooling. Worked daily in Angular 4 with TypeScript and Webpack, building enterprise systems
+                                                for accounting and provisioning.
                                             </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                Angular 4
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                TypeScript
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Webpack</li>
+                                        </ul>
+                                        <p>
+                                            <a
+                                                class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
+                                                href="https://portal.singularlogic.eu/en"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >Visit SingularLogic<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 5 · Circana -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-5-company experience-5-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-5-company experience-5-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2015" class="block text-3xl/8 font-bold tabular-nums text-ink">2015</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Jun 2015 – May 2017</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2015" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2015</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-5-company" class="block leading-snug font-semibold text-pretty"
+                                                    >Circana (formerly known as IRI)</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">1 yr 11 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Jun 2015 – May 2017</span><span>· 1 yr 11 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-5-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        Circana (formerly known as IRI)
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-5-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Software Engineer<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-5-role" class="lg:text-base/6">Software Engineer</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >1 yr 11 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Analytics</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Big data</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Scrum</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -1910,127 +1604,69 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Built analytics web solutions, focused on a frontend architecture that had to handle big
-                                                    data by the nature of the industry. My work was recognized with a shift in remit — from
-                                                    serving one project to producing reusable solutions adopted by other teams. Day-to-day
-                                                    project management ran on Scrum, with remote collaboration across nationalities.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Analytics
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Big data
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Scrum
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.circana.com/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit Circana (formerly known as IRI)<span class="sr-only">
-                                                        (opens in a new tab)</span
-                                                    ></a
-                                                >
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">Jun 2015 – May 2017 · Athens, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Built analytics web solutions, focused on a frontend architecture that had to handle big
+                                                data by the nature of the industry. My work was recognized with a shift in remit — from
+                                                serving one project to producing reusable solutions adopted by other teams. Day-to-day
+                                                project management ran on Scrum, with remote collaboration across nationalities.
                                             </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                Analytics
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Big data</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Scrum</li>
+                                        </ul>
+                                        <p>
+                                            <a
+                                                class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
+                                                href="https://www.circana.com/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >Visit Circana (formerly known as IRI)<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 6 · Cognity -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-6-company experience-6-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-6-company experience-6-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2014" class="block text-3xl/8 font-bold tabular-nums text-ink">2014</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Oct 2014 – Jun 2015</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2014" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2014</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-6-company" class="block leading-snug font-semibold text-pretty"
+                                                    >Cognity</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">8 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Oct 2014 – Jun 2015</span><span>· 8 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-6-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        Cognity
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-6-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Junior Software Engineer<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-6-role" class="lg:text-base/6">Junior Software Engineer</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >8 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Java Spring</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >REST</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >Siebel CRM</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -2045,125 +1681,72 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Developed and maintained TELCO projects for OTE–Cosmote (now Telekom), Greece’s largest
-                                                    telecommunications organization. Heavy Java Spring work integrating with third-party
-                                                    systems such as Siebel CRM and Service BUS via web and REST services, across OTE’s
-                                                    e-shop and integration system, Cosmote’s online billing system, and Syzefxis II.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Java Spring
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    REST
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    Siebel CRM
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.cognity.gr/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit Cognity<span class="sr-only"> (opens in a new tab)</span></a
-                                                >
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">Oct 2014 – Jun 2015 · Athens, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Developed and maintained TELCO projects for OTE–Cosmote (now Telekom), Greece’s largest
+                                                telecommunications organization. Heavy Java Spring work integrating with third-party systems
+                                                such as Siebel CRM and Service BUS via web and REST services, across OTE’s e-shop and
+                                                integration system, Cosmote’s online billing system, and Syzefxis II.
                                             </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                Java Spring
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">REST</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                Siebel CRM
+                                            </li>
+                                        </ul>
+                                        <p>
+                                            <a
+                                                class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
+                                                href="https://www.cognity.gr/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >Visit Cognity<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 7 · Hellenic Army -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-7-company experience-7-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-7-company experience-7-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2013" class="block text-3xl/8 font-bold tabular-nums text-ink">2013</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Nov 2013 – Aug 2014</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2013" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2013</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-7-company" class="block leading-snug font-semibold text-pretty"
+                                                    >Hellenic Army — 96 High Military Command</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">9 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Nov 2013 – Aug 2014</span><span>· 9 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-7-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        Hellenic Army — 96 High Military Command
-                                                    </span>
-                                                </span>
-                                                <span
-                                                    id="experience-7-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Information Systems Researcher<span class="hidden font-normal text-muted md:inline">
-                                                        · Chios, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-7-role" class="lg:text-base/6"
+                                                        >Information Systems Researcher</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >9 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >HTML5</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >JavaScript</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >jQuery</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -2178,114 +1761,60 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Chios, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Solely developed a web application granting fast access to operational data, built with
-                                                    HTML5, JavaScript, jQuery, and JSON data structures. It remains in use and earned an
-                                                    official thanks from the Chief of Army Staff.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    HTML5
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    JavaScript
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    jQuery
-                                                </li>
-                                            </ul>
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">Nov 2013 – Aug 2014 · Chios, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Solely developed a web application granting fast access to operational data, built with
+                                                HTML5, JavaScript, jQuery, and JSON data structures. It remains in use and earned an
+                                                official thanks from the Chief of Army Staff.
+                                            </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">HTML5</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                JavaScript
+                                            </li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">jQuery</li>
+                                        </ul>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 8 · Holic -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-8-company experience-8-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-8-company experience-8-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-full border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2011" class="block text-3xl/8 font-bold tabular-nums text-ink">2011</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Aug 2011 – Nov 2011</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2011" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2011</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-8-company" class="block leading-snug font-semibold text-pretty"
+                                                    >Holic</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">3 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Aug 2011 – Nov 2011</span><span>· 3 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-8-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                        >Holic</span
-                                                    >
-                                                </span>
-                                                <span
-                                                    id="experience-8-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Software Developer, Internship<span class="hidden font-normal text-muted md:inline">
-                                                        · Athens, Greece</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-8-role" class="lg:text-base/6"
+                                                        >Software Developer, Internship</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >3 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >C#</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >.NET</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >WCF</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -2300,114 +1829,56 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Athens, Greece</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    Assisted a friend’s startup with back-end infrastructure, working in C#, .NET, and WCF
-                                                    for a REST API.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    C#
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    .NET
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    WCF
-                                                </li>
-                                            </ul>
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">Aug 2011 – Nov 2011 · Athens, Greece</p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                Assisted a friend’s startup with back-end infrastructure, working in C#, .NET, and WCF for a
+                                                REST API.
+                                            </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">C#</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">.NET</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">WCF</li>
+                                        </ul>
                                     </div>
                                 </details>
                             </li>
-
-                            <!-- 9 · ALEYU (first commit) -->
-                            <li class="group/row">
+                            <li class="group/row print:break-inside-avoid">
                                 <details
                                     name="experience"
-                                    class="group rounded-2xl transition-colors duration-300 open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
+                                    class="group transition-colors duration-300 group-last/row:rounded-b-3xl open:bg-elevated/60 motion-reduce:transition-none [interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:duration-300 [&::details-content]:[transition-behavior:allow-discrete] open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none print:[&::details-content]:h-auto print:[&::details-content]:[content-visibility:visible] print:open:bg-transparent"
                                 >
                                     <summary
                                         aria-labelledby="experience-9-company experience-9-role"
-                                        class="block cursor-pointer list-none rounded-2xl px-3 py-5 outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] md:px-6 md:py-7 [&::-webkit-details-marker]:hidden"
+                                        class="block px-5 py-3.5 group-last/row:rounded-b-3xl md:px-9 lg:py-2.5 cursor-pointer list-none outline-none transition-colors hover:bg-elevated/40 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset forced-colors:focus-visible:outline-solid forced-colors:focus-visible:outline-2 forced-colors:focus-visible:-outline-offset-2 forced-colors:focus-visible:outline-[Highlight] [&::-webkit-details-marker]:hidden"
                                     >
                                         <h3
-                                            class="grid grid-cols-[1.5rem_minmax(0,1fr)_2.25rem] gap-x-3.5 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6"
+                                            class="grid grid-cols-[2.875rem_minmax(0,1fr)_2.25rem] items-center gap-x-3 font-normal lg:grid-cols-[0.625rem_4rem_minmax(0,1.2fr)_minmax(0,1fr)_6.25rem_2.25rem] lg:gap-x-5"
                                             aria-labelledby="experience-9-company experience-9-role"
                                         >
-                                            <span class="relative block" aria-hidden="true">
-                                                <span
-                                                    class="absolute -top-5 -bottom-5 left-[0.6875rem] w-0.5 bg-line group-first/row:top-2 group-last/row:bottom-auto group-last/row:h-7 md:-top-7 md:-bottom-7 md:group-first/row:top-4 md:group-last/row:h-11 print:hidden"
-                                                ></span>
-                                                <span class="absolute top-0.5 left-1.5 size-3 md:top-2.5"
-                                                    ><span
-                                                        class="absolute inset-0 rounded-[3px] border-2 border-accent bg-canvas group-open:bg-accent"
-                                                    ></span
-                                                ></span>
-                                            </span>
-                                            <span class="hidden md:block">
-                                                <time datetime="2010" class="block text-3xl/8 font-bold tabular-nums text-ink">2010</time>
-                                                <span class="mt-1.5 block font-mono text-xs text-muted tabular-nums"
-                                                    >Nov 2010 – Jul 2011</span
+                                            <span
+                                                class="hidden size-2.5 rounded-full border-2 border-accent group-open:bg-accent lg:block print:invisible"
+                                                aria-hidden="true"
+                                            ></span>
+                                            <time datetime="2010" class="self-start font-extrabold tabular-nums lg:self-auto lg:text-lg"
+                                                >2010</time
+                                            >
+                                            <span class="block min-w-0 lg:contents">
+                                                <span id="experience-9-company" class="block leading-snug font-semibold text-pretty"
+                                                    >ALEYU</span
                                                 >
-                                                <span class="block font-mono text-xs text-muted">8 mos</span>
-                                            </span>
-                                            <span class="block min-w-0">
-                                                <span class="flex items-center gap-2 font-mono text-xs/4 text-muted tabular-nums md:hidden"
-                                                    ><span>Nov 2010 – Jul 2011</span><span>· 8 mos</span></span
-                                                >
-                                                <span class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 md:mt-0">
-                                                    <span
-                                                        id="experience-9-company"
-                                                        class="block text-lg/6.5 font-bold text-pretty text-ink md:text-xl/7"
-                                                    >
-                                                        ALEYU
-                                                    </span>
-                                                    <span
-                                                        class="rounded-full border border-line px-2 py-0.5 font-mono text-[0.6875rem]/4 text-muted"
-                                                        >initial commit</span
-                                                    >
-                                                </span>
-                                                <span
-                                                    id="experience-9-role"
-                                                    class="mt-0.5 block text-sm font-medium text-accent md:mt-1 md:text-base"
-                                                    >Web Developer, Internship<span class="hidden font-normal text-muted md:inline">
-                                                        · Liverpool, United Kingdom</span
+                                                <span class="mt-0.5 block text-sm text-muted lg:contents"
+                                                    ><span id="experience-9-role" class="lg:text-base/6">Web Developer, Internship</span
+                                                    ><span class="lg:hidden"> · </span
+                                                    ><span class="whitespace-nowrap lg:text-right lg:font-mono lg:text-xs"
+                                                        >8 mos</span
                                                     ></span
                                                 >
-                                                <span class="mt-3 hidden flex-wrap gap-1.5 md:flex">
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >CSS</span
-                                                    >
-                                                    <span
-                                                        class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                        >JavaScript</span
-                                                    >
-                                                </span>
                                             </span>
                                             <span
-                                                class="grid size-9 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
+                                                class="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition duration-300 group-open:rotate-180 group-open:border-accent/50 group-open:text-accent group-hover/row:text-ink motion-reduce:transition-none print:hidden"
                                                 aria-hidden="true"
                                                 ><svg
                                                     class="size-4"
@@ -2422,334 +1893,155 @@
                                             ></span>
                                         </h3>
                                     </summary>
-                                    <div
-                                        class="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-3.5 px-3 pb-6 md:grid-cols-[1.5rem_8.5rem_minmax(0,1fr)_2.25rem] md:gap-x-6 md:px-6 md:pb-8"
-                                    >
-                                        <span class="relative block" aria-hidden="true"
-                                            ><span
-                                                class="absolute top-0 -bottom-6 left-[0.6875rem] w-0.5 bg-line group-last/row:hidden md:-bottom-8 print:hidden"
-                                            ></span
-                                        ></span>
-                                        <span class="hidden md:block"></span>
-                                        <div class="space-y-3.5 border-t border-dashed border-line pt-4 md:pt-5">
-                                            <p class="font-mono text-xs text-muted md:hidden">Liverpool, United Kingdom</p>
-                                            <div
-                                                class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7"
-                                            >
-                                                <p>
-                                                    While studying in Liverpool, I joined a business started by Chinese classmates
-                                                    converting Chinese-styled websites to European conventions, both visually and
-                                                    linguistically. I handled the CSS and JavaScript, and we worked together across my
-                                                    entire final year — a genuine education in how business is conducted across cultures.
-                                                </p>
-                                            </div>
-                                            <ul class="flex flex-wrap gap-1.5 md:hidden">
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    CSS
-                                                </li>
-                                                <li
-                                                    class="rounded-md border border-line bg-canvas/40 px-2 py-0.5 font-mono text-xs text-muted"
-                                                >
-                                                    JavaScript
-                                                </li>
-                                            </ul>
-                                            <p class="mt-4">
-                                                <a
-                                                    class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
-                                                    href="https://www.linkedin.com/company/aleyu-network-culture-co-ltd/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >Visit ALEYU<span class="sr-only"> (opens in a new tab)</span></a
-                                                >
+                                    <div class="space-y-3.5 px-5 pt-1 pb-6 md:px-9 md:pb-8 lg:pl-[9.375rem]">
+                                        <p class="font-mono text-xs text-muted tabular-nums">
+                                            Nov 2010 – Jul 2011 · Liverpool, United Kingdom
+                                        </p>
+                                        <div class="max-w-[42.5rem] space-y-3 text-[0.9375rem]/6.5 text-pretty text-muted md:text-base/7">
+                                            <p>
+                                                While studying in Liverpool, I joined a business started by Chinese classmates converting
+                                                Chinese-styled websites to European conventions, both visually and linguistically. I handled
+                                                the CSS and JavaScript, and we worked together across my entire final year — a genuine
+                                                education in how business is conducted across cultures.
                                             </p>
                                         </div>
+                                        <ul class="flex flex-wrap gap-2">
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">CSS</li>
+                                            <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">
+                                                JavaScript
+                                            </li>
+                                        </ul>
+                                        <p>
+                                            <a
+                                                class="inline-flex min-h-11 items-center font-medium text-accent underline underline-offset-4"
+                                                href="https://www.linkedin.com/company/aleyu-network-culture-co-ltd/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >Visit ALEYU<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
                                     </div>
                                 </details>
                             </li>
                         </ol>
-
-                        <p class="border-t border-line px-5 py-3 font-mono text-xs text-muted md:px-6 print:hidden">
-                            <span class="rounded bg-ink px-1 text-canvas">(END)</span> 9 roles · first commit Nov 2010, Liverpool
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ──────────────────────  Education & extras  ────────────────────── -->
-            <section id="education" aria-labelledby="education-heading" class="border-t border-line bg-surface py-16 md:py-24">
-                <div class="mx-auto max-w-6xl px-5 md:px-8">
-                    <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
-                        <div>
-                            <p class="flex items-center gap-2 font-mono text-sm text-accent print:hidden">
-                                <svg
-                                    class="size-4"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="2"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
-                                    <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path>
-                                </svg>
-                                education.md
-                            </p>
-                            <h2 id="education-heading" class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Education</h2>
-                        </div>
-                        <p class="font-mono text-sm text-muted tabular-nums">2008 – 2013 · United Kingdom</p>
                     </div>
 
-                    <div class="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-12">
-                        <!-- Degrees, newest first: each opened like a file -->
-                        <ol class="flex flex-col gap-4 lg:col-span-7">
-                            <li
-                                class="relative isolate flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 lg:flex-1 print:break-inside-avoid"
-                            >
-                                <div
-                                    class="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
-                                >
-                                    <span class="flex min-w-0 items-center gap-2">
-                                        <span class="size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
-                                        <span class="truncate">degrees/msc-lse.md</span>
-                                    </span>
-                                    <span class="shrink-0 text-accent">✓ graduated</span>
-                                </div>
-                                <div class="relative isolate flex flex-1 flex-col p-5 sm:p-6 md:p-8">
-                                    <span
-                                        class="pointer-events-none absolute -top-3 -right-1 -z-10 text-[6rem]/none font-bold tracking-tighter text-ink/[0.04] select-none sm:text-[8rem]/none md:text-[10rem]/none print:hidden"
-                                        aria-hidden="true"
-                                        >MSc</span
-                                    >
-                                    <div class="mb-5 flex items-start gap-4 sm:mb-6 sm:gap-5">
-                                        <span class="grid size-12 shrink-0 place-items-center sm:size-16"
-                                            ><img
-                                                class="size-full rounded-xl object-contain sm:rounded-2xl"
-                                                src="/images/edu-lse.png"
-                                                width="72"
-                                                height="72"
-                                                alt=""
-                                        /></span>
-                                        <div class="min-w-0">
-                                            <p class="font-mono text-sm text-accent tabular-nums">
-                                                2012 – 2013
-                                                <span class="text-muted">· London</span>
-                                            </p>
-                                            <h3 class="mt-1 text-lg/6 font-bold text-pretty text-ink sm:text-xl/7">
-                                                <a
-                                                    class="underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
-                                                    href="https://www.lse.ac.uk/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >London School of Economics and Political Science</a
-                                                >
-                                            </h3>
-                                        </div>
-                                    </div>
-                                    <div class="mt-auto flex flex-wrap items-baseline gap-x-3 gap-y-2 border-t border-line pt-5">
-                                        <span
-                                            class="rounded-full px-2.5 py-0.5 font-mono text-xs font-semibold text-accent ring-1 ring-accent/40"
-                                            >MSc</span
-                                        >
-                                        <p class="text-pretty text-ink">
-                                            Management, Information Systems and Innovation <span class="text-muted">(MISI)</span>
+                    <!-- Education, languages and honors. The five-step language meters are decorative; the labels carry the level. -->
+                    <div
+                        id="education"
+                        class="mt-3 grid divide-y divide-line rounded-3xl border border-line md:mt-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)_minmax(0,1fr)] lg:divide-x lg:divide-y-0"
+                    >
+                        <div class="px-5 py-6 md:px-9 md:py-8 lg:px-7 print:break-inside-avoid">
+                            <h3 class="mb-4 font-mono text-sm text-accent">
+                                education.md<span class="sr-only print:not-sr-only"> · Education</span>
+                            </h3>
+                            <ul class="space-y-5">
+                                <li class="flex items-start gap-4">
+                                    <img
+                                        class="w-10 shrink-0 object-contain rounded-lg"
+                                        src="/images/edu-lse.png"
+                                        width="72"
+                                        height="72"
+                                        alt=""
+                                    />
+                                    <div class="min-w-0 text-[0.9375rem]/6.5 text-muted md:text-base/7">
+                                        <p class="font-semibold text-pretty text-ink">
+                                            MSc ·
+                                            <a
+                                                class="underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
+                                                href="https://www.lse.ac.uk/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >London School of Economics and Political Science<span class="sr-only">
+                                                    (opens in a new tab)</span
+                                                ></a
+                                            >
                                         </p>
+                                        <p class="text-pretty">Management, Information Systems and Innovation (MISI)</p>
+                                        <p class="font-mono text-xs/6 tabular-nums">2012 – 2013 · London</p>
                                     </div>
-                                </div>
-                            </li>
-                            <li
-                                class="relative isolate flex flex-col overflow-hidden rounded-3xl border border-line bg-elevated transition duration-300 hover:-translate-y-1 hover:border-accent/40 lg:flex-1 print:break-inside-avoid"
-                            >
-                                <div
-                                    class="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
-                                >
-                                    <span class="flex min-w-0 items-center gap-2">
-                                        <span class="size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
-                                        <span class="truncate">degrees/bsc-liverpool.md</span>
-                                    </span>
-                                    <span class="shrink-0 text-accent">✓ graduated</span>
-                                </div>
-                                <div class="relative isolate flex flex-1 flex-col p-5 sm:p-6 md:p-8">
-                                    <span
-                                        class="pointer-events-none absolute -top-3 -right-1 -z-10 text-[6rem]/none font-bold tracking-tighter text-ink/[0.04] select-none sm:text-[8rem]/none md:text-[10rem]/none print:hidden"
-                                        aria-hidden="true"
-                                        >BSc</span
-                                    >
-                                    <div class="mb-5 flex items-start gap-4 sm:mb-6 sm:gap-5">
-                                        <span class="grid size-12 shrink-0 place-items-center sm:size-16"
-                                            ><img
-                                                class="size-full object-contain"
-                                                src="/images/edu-liverpool.png"
-                                                width="96"
-                                                height="134"
-                                                alt=""
-                                        /></span>
-                                        <div class="min-w-0">
-                                            <p class="font-mono text-sm text-accent tabular-nums">
-                                                2008 – 2011
-                                                <span class="text-muted">· Liverpool</span>
-                                            </p>
-                                            <h3 class="mt-1 text-lg/6 font-bold text-pretty text-ink sm:text-xl/7">
-                                                <a
-                                                    class="underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
-                                                    href="https://www.liverpool.ac.uk/"
-                                                    rel="noopener"
-                                                    target="_blank"
-                                                    >University of Liverpool</a
-                                                >
-                                            </h3>
-                                        </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <img
+                                        class="w-10 shrink-0 object-contain"
+                                        src="/images/edu-liverpool.png"
+                                        width="96"
+                                        height="134"
+                                        alt=""
+                                    />
+                                    <div class="min-w-0 text-[0.9375rem]/6.5 text-muted md:text-base/7">
+                                        <p class="font-semibold text-pretty text-ink">
+                                            BSc ·
+                                            <a
+                                                class="underline decoration-line underline-offset-4 transition hover:text-accent hover:decoration-accent"
+                                                href="https://www.liverpool.ac.uk/"
+                                                rel="noopener"
+                                                target="_blank"
+                                                >University of Liverpool<span class="sr-only"> (opens in a new tab)</span></a
+                                            >
+                                        </p>
+                                        <p class="text-pretty">Computer Science</p>
+                                        <p class="font-mono text-xs/6 tabular-nums">2008 – 2011 · Liverpool</p>
                                     </div>
-                                    <div class="mt-auto flex flex-wrap items-baseline gap-x-3 gap-y-2 border-t border-line pt-5">
-                                        <span
-                                            class="rounded-full px-2.5 py-0.5 font-mono text-xs font-semibold text-accent ring-1 ring-accent/40"
-                                            >BSc</span
-                                        >
-                                        <p class="text-ink">Computer Science</p>
-                                    </div>
-                                </div>
-                            </li>
-                        </ol>
-
-                        <div class="flex flex-col gap-4 md:grid md:grid-cols-2 lg:col-span-5 lg:flex">
-                            <!-- Languages as a locale file. The five-step meter is decorative; the label carries the level. -->
-                            <div class="overflow-hidden rounded-3xl border border-line bg-elevated lg:flex-1 print:break-inside-avoid">
-                                <div
-                                    class="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
-                                >
-                                    <span>i18n/locales.json</span>
-                                    <span>3 locales</span>
-                                </div>
-                                <div class="p-5 sm:p-6 md:p-8">
-                                    <h3 class="text-2xl font-bold tracking-tight">Languages</h3>
-                                    <ul class="mt-6 space-y-5">
-                                        <li>
-                                            <p class="flex items-baseline justify-between gap-3">
-                                                <span class="flex items-baseline gap-2.5"
-                                                    ><span
-                                                        class="rounded-md bg-canvas px-1.5 py-0.5 font-mono text-xs text-accent ring-1 ring-line"
-                                                        >el</span
-                                                    ><span class="font-semibold text-ink">Greek</span></span
-                                                >
-                                                <span class="text-right text-sm text-muted">Native or bilingual</span>
-                                            </p>
-                                            <span class="mt-2.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                            ></span>
-                                        </li>
-                                        <li>
-                                            <p class="flex items-baseline justify-between gap-3">
-                                                <span class="flex items-baseline gap-2.5"
-                                                    ><span
-                                                        class="rounded-md bg-canvas px-1.5 py-0.5 font-mono text-xs text-accent ring-1 ring-line"
-                                                        >en</span
-                                                    ><span class="font-semibold text-ink">English</span></span
-                                                >
-                                                <span class="text-right text-sm text-muted">Full professional</span>
-                                            </p>
-                                            <span class="mt-2.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-line"></span
-                                            ></span>
-                                        </li>
-                                        <li>
-                                            <p class="flex items-baseline justify-between gap-3">
-                                                <span class="flex items-baseline gap-2.5"
-                                                    ><span
-                                                        class="rounded-md bg-canvas px-1.5 py-0.5 font-mono text-xs text-accent ring-1 ring-line"
-                                                        >fr</span
-                                                    ><span class="font-semibold text-ink">French</span></span
-                                                >
-                                                <span class="text-right text-sm text-muted">Elementary</span>
-                                            </p>
-                                            <span class="mt-2.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
-                                                ><span class="h-1.5 rounded-full bg-accent"></span
-                                                ><span class="h-1.5 rounded-full bg-line"></span
-                                                ><span class="h-1.5 rounded-full bg-line"></span
-                                                ><span class="h-1.5 rounded-full bg-line"></span
-                                                ><span class="h-1.5 rounded-full bg-line"></span
-                                            ></span>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-
-                            <!-- Honors as a passing test run -->
-                            <div class="overflow-hidden rounded-3xl border border-line bg-elevated lg:flex-1 print:break-inside-avoid">
-                                <div
-                                    class="flex items-center justify-between gap-3 border-b border-line px-5 py-2.5 font-mono text-xs text-muted print:hidden"
-                                >
-                                    <span>honors.spec.ts</span>
-                                    <span class="rounded bg-accent px-1.5 py-px font-semibold text-canvas">PASS</span>
-                                </div>
-                                <div class="p-5 sm:p-6 md:p-8">
-                                    <h3 class="text-2xl font-bold tracking-tight">Honors &amp; awards</h3>
-                                    <ul class="mt-5 divide-y divide-line">
-                                        <li class="flex flex-wrap items-center gap-x-3 gap-y-1 py-3 first:pt-0 last:pb-0">
-                                            <svg
-                                                class="size-5 shrink-0 text-accent"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="currentColor"
-                                                stroke-width="2"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                                aria-hidden="true"
-                                            >
-                                                <circle cx="12" cy="12" r="9"></circle>
-                                                <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
-                                            </svg>
-                                            <span class="text-ink">Deloitte’s Boot Camp</span>
-                                        </li>
-                                        <li class="flex flex-wrap items-center gap-x-3 gap-y-1 py-3 first:pt-0 last:pb-0">
-                                            <svg
-                                                class="size-5 shrink-0 text-accent"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="currentColor"
-                                                stroke-width="2"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                                aria-hidden="true"
-                                            >
-                                                <circle cx="12" cy="12" r="9"></circle>
-                                                <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
-                                            </svg>
-                                            <span class="text-ink">Attainment Scholarship</span>
-                                            <span class="ml-auto font-mono text-sm text-muted tabular-nums">2008–2009</span>
-                                        </li>
-                                        <li class="flex flex-wrap items-center gap-x-3 gap-y-1 py-3 first:pt-0 last:pb-0">
-                                            <svg
-                                                class="size-5 shrink-0 text-accent"
-                                                viewBox="0 0 24 24"
-                                                fill="none"
-                                                stroke="currentColor"
-                                                stroke-width="2"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                                aria-hidden="true"
-                                            >
-                                                <circle cx="12" cy="12" r="9"></circle>
-                                                <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
-                                            </svg>
-                                            <span class="text-ink">Official Volunteering Hours</span>
-                                        </li>
-                                    </ul>
-                                    <p class="mt-5 border-t border-line pt-4 font-mono text-xs text-muted print:hidden">
-                                        <span class="text-accent">3 passed</span>, 3 total
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="px-5 py-6 md:px-9 md:py-8 lg:px-7 print:break-inside-avoid">
+                            <h3 class="mb-4 font-mono text-sm text-accent">
+                                i18n/locales.json<span class="sr-only print:not-sr-only"> · Languages</span>
+                            </h3>
+                            <ul class="space-y-4">
+                                <li>
+                                    <p class="flex items-baseline justify-between gap-3">
+                                        <span class="font-semibold">Greek</span>
+                                        <span class="text-right text-sm text-muted">Native or bilingual</span>
                                     </p>
-                                </div>
-                            </div>
+                                    <span class="mt-1.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
+                                        ><span class="h-1.5 rounded-full bg-accent"></span><span class="h-1.5 rounded-full bg-accent"></span
+                                        ><span class="h-1.5 rounded-full bg-accent"></span><span class="h-1.5 rounded-full bg-accent"></span
+                                        ><span class="h-1.5 rounded-full bg-accent"></span
+                                    ></span>
+                                </li>
+                                <li>
+                                    <p class="flex items-baseline justify-between gap-3">
+                                        <span class="font-semibold">English</span>
+                                        <span class="text-right text-sm text-muted">Full professional</span>
+                                    </p>
+                                    <span class="mt-1.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
+                                        ><span class="h-1.5 rounded-full bg-accent"></span><span class="h-1.5 rounded-full bg-accent"></span
+                                        ><span class="h-1.5 rounded-full bg-accent"></span><span class="h-1.5 rounded-full bg-accent"></span
+                                        ><span class="h-1.5 rounded-full bg-line"></span
+                                    ></span>
+                                </li>
+                                <li>
+                                    <p class="flex items-baseline justify-between gap-3">
+                                        <span class="font-semibold">French</span>
+                                        <span class="text-right text-sm text-muted">Elementary</span>
+                                    </p>
+                                    <span class="mt-1.5 grid grid-cols-5 gap-1 print:hidden" aria-hidden="true"
+                                        ><span class="h-1.5 rounded-full bg-accent"></span><span class="h-1.5 rounded-full bg-line"></span
+                                        ><span class="h-1.5 rounded-full bg-line"></span><span class="h-1.5 rounded-full bg-line"></span
+                                        ><span class="h-1.5 rounded-full bg-line"></span
+                                    ></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="px-5 py-6 md:px-9 md:py-8 lg:px-7 print:break-inside-avoid">
+                            <h3 class="mb-4 font-mono text-sm text-accent">
+                                honors.spec.ts<span class="sr-only print:not-sr-only"> · Honors &amp; awards</span>
+                            </h3>
+                            <ul class="divide-y divide-line">
+                                <li class="flex flex-wrap items-baseline gap-x-2 py-2.5 first:pt-0 last:pb-0">
+                                    <span><span class="mr-2 text-accent" aria-hidden="true">✓</span>Deloitte’s Boot Camp</span>
+                                </li>
+                                <li class="flex flex-wrap items-baseline gap-x-2 py-2.5 first:pt-0 last:pb-0">
+                                    <span><span class="mr-2 text-accent" aria-hidden="true">✓</span>Attainment Scholarship</span>
+                                    <span class="ml-auto font-mono text-xs whitespace-nowrap text-muted tabular-nums">2008–2009</span>
+                                </li>
+                                <li class="flex flex-wrap items-baseline gap-x-2 py-2.5 first:pt-0 last:pb-0">
+                                    <span><span class="mr-2 text-accent" aria-hidden="true">✓</span>Official Volunteering Hours</span>
+                                </li>
+                            </ul>
                         </div>
                     </div>
                 </div>
