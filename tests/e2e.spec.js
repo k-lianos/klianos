@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 const OVERFLOW_WIDTHS = [320, 390, 768, 1280];
-const NAV_HREFS = ['#about', '#expertise', '#work', '#education', '#contact'];
+const NAV_HREFS = ['#about', '#expertise', '#experience', '#contact'];
 
 // ── Tier 2: geometry invariants ──────────────────────────────────────────────
 
@@ -68,7 +68,7 @@ test('open work entries keep their content inside the entry at 320px', async ({ 
 
     // Each entry clips its expanded content for the open/close animation, so content that is too wide is cut off instead of
     // scrolling the page. Page overflow can't see that; compare the edges of each element, and of the text itself, with the entry's.
-    const entries = page.locator('#work details');
+    const entries = page.locator('#experience details');
     for (let i = 0; i < (await entries.count()); i++) {
         const entry = entries.nth(i);
         if (!(await entry.evaluate(el => el.open))) await entry.locator('summary').click();
@@ -104,6 +104,33 @@ test('open work entries keep their content inside the entry at 320px', async ({ 
     }
 });
 
+// Side by side, stretched cards follow each other's height, also halfway through the open/close animation, so sample every frame.
+test('opening or closing a feature card never resizes the other one', async ({ page }) => {
+    for (const width of [1024, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto('/');
+        const cards = page.locator('#experience ul > li:has(> details)');
+        await expect(cards).toHaveCount(2);
+        for (const clicked of [1, 1, 0, 0]) {
+            const result = await cards.evaluateAll(async (els, i) => {
+                const height = el => Math.round(el.getBoundingClientRect().height);
+                const [card, other] = [els[i], els[1 - i]];
+                const before = height(card);
+                const others = new Set([height(other)]);
+                card.querySelector('summary').click();
+                const start = performance.now();
+                while (performance.now() - start < 600) {
+                    await new Promise(requestAnimationFrame);
+                    others.add(height(other));
+                }
+                return { toggled: height(card) !== before, others: [...others] };
+            }, clicked);
+            expect(result.toggled, `card ${clicked + 1} should open or close at ${width}px`).toBe(true);
+            expect(result.others, `other card's heights while toggling card ${clicked + 1} at ${width}px`).toHaveLength(1);
+        }
+    }
+});
+
 // Text that is laid out but can't be seen, because it or an ancestor has opacity 0 or visibility: hidden. Playwright's
 // toBeVisible() counts opacity 0 as visible, so it can't catch a resting state that only an animation would have revealed.
 function invisibleText(page) {
@@ -136,7 +163,7 @@ test('print: every work entry expanded and no text left invisible', async ({ pag
     expect(await invisibleText(page)).toEqual([]);
 
     // A collapsed entry either skips rendering its content or clips it to zero height, so the content sticks out of the entry.
-    const collapsed = await page.locator('#work details').evaluateAll(entries =>
+    const collapsed = await page.locator('#experience details').evaluateAll(entries =>
         entries
             .map((entry, i) => ({
                 i,
@@ -149,19 +176,43 @@ test('print: every work entry expanded and no text left invisible', async ({ pag
     expect(collapsed).toEqual([]);
 });
 
+// Hiding a row's decoration on paper removes its grid cell, which shifts the year, company, role and duration into the wrong columns.
+test('print: the parts of each log row do not overlap', async ({ page }) => {
+    await page.emulateMedia({ media: 'print' });
+    for (const width of [700, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto('/');
+        const overlapping = await page.locator('#experience ol summary').evaluateAll(rows =>
+            rows
+                .filter(row => {
+                    const boxes = [];
+                    const text = document.createTreeWalker(row, NodeFilter.SHOW_TEXT);
+                    for (let node = text.nextNode(); node; node = text.nextNode()) {
+                        if (!node.textContent.trim() || !node.parentElement.checkVisibility()) continue;
+                        const range = document.createRange();
+                        range.selectNodeContents(node);
+                        boxes.push([...range.getClientRects()]);
+                    }
+                    const hit = (a, b) => a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 4 && b.top < a.bottom - 4;
+                    return boxes.some((a, i) => boxes.slice(i + 1).some(b => a.some(r => b.some(q => hit(r, q)))));
+                })
+                .map(row => row.textContent.replace(/\s+/g, ' ').trim()),
+        );
+        expect(overlapping, `at ${width}px`).toEqual([]);
+    }
+});
+
 // ── Tier 3: accessibility ─────────────────────────────────────────────────────
 
-// The reviewed exceptions in ACCESSIBILITY.md, each limited to one rule and the elements it names.
-const WATERMARKS = '#education span[aria-hidden="true"].select-none';
-const DISCLOSURE_SUMMARIES = '#work summary';
+// The reviewed exception in ACCESSIBILITY.md, limited to one rule and the elements it names.
+const DISCLOSURE_SUMMARIES = '#experience summary';
 const FOCUSABLE =
     'a[href], button:not(:disabled), input:not(:disabled), select:not(:disabled), textarea:not(:disabled), summary, [tabindex]:not([tabindex="-1"])';
 
 async function axeViolations(page, scope) {
     const scan = () => (scope ? new AxeBuilder({ page }).include(scope) : new AxeBuilder({ page }));
     const scans = [
-        scan().disableRules(['color-contrast', 'label-content-name-mismatch']),
-        scan().withRules(['color-contrast']).exclude(WATERMARKS),
+        scan().disableRules(['label-content-name-mismatch']),
         scan().withRules(['label-content-name-mismatch']).exclude(DISCLOSURE_SUMMARIES),
     ];
     const violations = [];
@@ -179,12 +230,12 @@ test.describe('accessibility', () => {
             await page.goto('/');
             expect(await axeViolations(page), 'whole page').toEqual([]);
 
-            const entries = page.locator('#work details');
+            const entries = page.locator('#experience details');
             for (let i = 0; i < (await entries.count()); i++) {
                 const entry = entries.nth(i);
                 if (!(await entry.evaluate(el => el.open))) await entry.locator('summary').click();
                 await expect(entry).toHaveJSProperty('open', true);
-                expect(await axeViolations(page, '#work details[open]'), `work entry ${i + 1}`).toEqual([]);
+                expect(await axeViolations(page, '#experience details[open]'), `work entry ${i + 1}`).toEqual([]);
             }
         });
     }

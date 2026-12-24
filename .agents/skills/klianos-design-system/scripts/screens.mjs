@@ -20,7 +20,7 @@
  *
  *   --out       where to write images (default: tmp/screens)
  *   --selector  element to crop extra screenshots to, e.g. '#contact'
- *   --open      a <details> selector to open before capturing, e.g. '#work details' (all matches open, even in a name= group)
+ *   --open      a <details> selector to open before capturing, e.g. '#experience details' (all matches open, even in a name= group)
  */
 import { chromium } from '@playwright/test';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';

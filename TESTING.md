@@ -13,6 +13,8 @@ Every bug this site has actually had was geometry, build output, or browser beha
 | Sticky header flung off-screen when the drawer opened          | `813850d`                              |
 | Mobile panel overhung the viewport, causing sideways scrolling | `afb8021`                              |
 | Desktop navigation vanished entirely                           | caught in development, never committed |
+| Log rows printed with the year on top of the company name      | caught in development, never committed |
+| Opening or closing one feature card resized the one beside it  | caught in review, never merged         |
 | A wrong Vite `base` would 404 every asset                      | never shipped, but one line away       |
 
 Read those commits before rewriting this plan; the diffs explain the failures better than prose can, and they stay readable no
@@ -66,10 +68,11 @@ One small file, mapping directly onto the failures above.
 - **Anchor scroll offset**: click each nav link; the target section heading is fully below the sticky header, not occluded by it
 - **Work entries keep their content**: open each work-history entry at 320 px; nothing in its expanded content extends past the
   entry's edges. Entries clip their content for the open/close animation, so page-level overflow can't see this
+- **Feature cards stay independent**: opening or closing one never resizes the other, at any frame of the animation
 - **Reduced motion**: with `reducedMotion: 'reduce'`, at 320 and 1280 px no text is left invisible (opacity 0 or
   `visibility: hidden` on it or an ancestor) and nothing overflows — resting states look complete without any animation
   running. Playwright's `toBeVisible()` counts opacity 0 as visible, so the check reads computed visibility instead
-- **Print**: every work entry prints expanded, and no text is left invisible
+- **Print**: every work entry prints expanded, no text is left invisible, and the parts of a log row do not overlap
 
 ### 3. Accessibility and Lighthouse floors
 
@@ -77,7 +80,7 @@ One small file, mapping directly onto the failures above.
 contrast or heading-order regression has a real cost. Low maintenance.
 
 - **axe** runs at 320 and 1280 px with each work entry open, the coverage of the manual review in `ACCESSIBILITY.md`. It allows only
-  the reviewed exceptions recorded there, each limited to one rule and the elements it names. axe only flags focusable content
+  the reviewed exception recorded there, limited to one rule and the elements it names. axe only flags focusable content
   inside `aria-hidden` for manual review, so a separate test asserts there is none.
 - **Lighthouse** gates SEO and best practices at a score of 1 and total transfer size at 200 KB. It does not gate accessibility,
   which the axe tests cover more strictly, or the performance score, which is too noisy across single CI runs to threshold.

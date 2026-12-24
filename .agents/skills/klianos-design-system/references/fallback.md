@@ -33,8 +33,7 @@ Knowing these tells you how much work your feature needs.
    heading, and meta line align:
     ```css
     #expertise > div > div:first-child,
-    #work > div > div:first-child,
-    #education > div > div:first-child,
+    #experience > div > div:first-child,
     #talks > div > div:first-child { … }
     ```
     (and the same for its `> p` rule), plus a column layout for a grid of cards.
@@ -52,7 +51,7 @@ Write for the old engines, not the build target. You can use block flow, floats,
 inside the single `@supports not (all: revert-layer) { … }` block, because an unlayered rule outside it would override the
 modern design in every current browser.
 
-Two-column cards in the fallback, following the idiom `#expertise` and `#education` already use (flex-wrap plus
+Two-column cards in the fallback, following the idiom `#expertise` already uses (flex-wrap plus
 `justify-content: space-between`, with widths from `calc` instead of `gap`):
 
 ```css
@@ -84,7 +83,7 @@ gate, rather than starting new media blocks.
 Fallback selectors use `>`, `+`, `~`, `:first-child`, and `:nth-child`. Adding a wrapper `div`, changing a `p` to a `div`, or
 reordering siblings can silently break a rule for a different part of the page. After a structural edit, search `fallback.css`
 for the ids and element chains around your change. The `.hidden`/`.sr-only`/`aria-hidden` rules and their link exception have to
-stay together. After an edit, check that the header name, the hero icon links, and the mobile copy of a work entry still show.
+stay together. After an edit, check that the header name, the hero icon links, and the company, role, and duration of a work entry still show.
 
 ## Check
 

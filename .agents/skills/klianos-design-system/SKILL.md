@@ -120,10 +120,10 @@ fluid sizing; it was tuned for one name.
       `focus-visible` outline, and `overflow-x-auto`, like the About code panel.
 - **Touch targets:** standalone links are at least `min-h-11` (44 px), icon-only buttons `size-11`, and list rows `min-h-16`.
 - **One markup, responsive classes.** Prefer one element with responsive utilities. Duplicating content as a `md:hidden` copy plus
-  a `hidden md:block` copy is a last resort, used in work entries, and every duplicate also needs handling in `fallback.css`,
+  a `hidden md:block` copy is a last resort, and every duplicate also needs handling in `fallback.css`,
   because old browsers otherwise show both.
-- **Navigation is full.** The header nav is a plain row of five mono links that must fit at 360 px with no menu, because a menu
-  would need JS. Adding a sixth link probably breaks that. Ask before adding one, and test at 320 and 360.
+- **Navigation is full.** The header nav is a plain row of four mono links that must fit at 360 px with no menu, because a menu
+  would need JS. Another link may break that. Ask before adding one, and test at 320 and 360.
 - **Sticky header:** anchor targets clear it through `scroll-pt-24` on `<html>`. A new section with an `id` gets that
   automatically. Don't add your own offsets.
 
