@@ -1238,8 +1238,9 @@
                         </div>
                     </div>
 
-                    <!-- Every role is a native <details>, no JavaScript. Company links sit outside the card summaries, so they are always reachable. -->
-                    <ul class="mt-8 grid gap-3 md:mt-12 md:gap-5 lg:grid-cols-12 lg:[&:has(>li:first-child_[open])]:items-start">
+                    <!-- Every role is a native <details>, no JavaScript. Company links sit outside the card summaries, so they are always reachable.
+                         The cards keep their own height (items-start), so opening or closing one never resizes the other. -->
+                    <ul class="mt-8 grid gap-3 md:mt-12 md:gap-5 lg:grid-cols-12 lg:items-start">
                         <!-- KEYES -->
                         <li
                             class="group/row flex flex-col overflow-hidden rounded-3xl border border-line bg-surface transition-colors duration-300 hover:border-accent/40 lg:col-span-7 print:break-inside-avoid"
@@ -1311,7 +1312,7 @@
                                 <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">WebdriverIO</li>
                                 <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">IndexedDB</li>
                             </ul>
-                            <p class="mt-auto px-6 pt-3 pb-4 md:px-9 md:pb-6">
+                            <p class="px-6 pt-3 pb-4 md:px-9 md:pb-6">
                                 <a
                                     class="inline-flex min-h-11 items-center gap-1.5 font-mono text-sm text-muted transition hover:text-accent"
                                     href="https://www.keyes.eu"
@@ -1374,7 +1375,7 @@
                                 </li>
                                 <li class="rounded-md border border-line text-muted px-2.5 py-1 font-mono text-xs">Build tooling</li>
                             </ul>
-                            <p class="mt-auto px-6 pt-3 pb-4 md:px-9 md:pb-6">
+                            <p class="px-6 pt-3 pb-4 md:px-9 md:pb-6">
                                 <a
                                     class="inline-flex min-h-11 items-center gap-1.5 font-mono text-sm text-muted transition hover:text-accent"
                                     href="https://www.vimachem.com/"

@@ -104,6 +104,33 @@ test('open work entries keep their content inside the entry at 320px', async ({ 
     }
 });
 
+// Side by side, stretched cards follow each other's height, also halfway through the open/close animation, so sample every frame.
+test('opening or closing a feature card never resizes the other one', async ({ page }) => {
+    for (const width of [1024, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto('/');
+        const cards = page.locator('#experience ul > li:has(> details)');
+        await expect(cards).toHaveCount(2);
+        for (const clicked of [1, 1, 0, 0]) {
+            const result = await cards.evaluateAll(async (els, i) => {
+                const height = el => Math.round(el.getBoundingClientRect().height);
+                const [card, other] = [els[i], els[1 - i]];
+                const before = height(card);
+                const others = new Set([height(other)]);
+                card.querySelector('summary').click();
+                const start = performance.now();
+                while (performance.now() - start < 600) {
+                    await new Promise(requestAnimationFrame);
+                    others.add(height(other));
+                }
+                return { toggled: height(card) !== before, others: [...others] };
+            }, clicked);
+            expect(result.toggled, `card ${clicked + 1} should open or close at ${width}px`).toBe(true);
+            expect(result.others, `other card's heights while toggling card ${clicked + 1} at ${width}px`).toHaveLength(1);
+        }
+    }
+});
+
 // Text that is laid out but can't be seen, because it or an ancestor has opacity 0 or visibility: hidden. Playwright's
 // toBeVisible() counts opacity 0 as visible, so it can't catch a resting state that only an animation would have revealed.
 function invisibleText(page) {
